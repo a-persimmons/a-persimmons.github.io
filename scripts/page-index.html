@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>静态页目录 · 柿子</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--bg:#f8f8f6;--paper:white;--ink:#242723;--muted:#686e69;--line:#e5e6e1;--accent:#bd481c;--soft:#fff0e6;--hover:#fafaf7}
+@media(prefers-color-scheme:dark){:root{--bg:#161817;--paper:#202320;--ink:#f4f4ee;--muted:#adb4ad;--line:#373b36;--accent:#ffa078;--soft:#452d22;--hover:#2a2e29}}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(1100px,92%);margin:auto;padding:30px 0 80px}
+header,section,nav,.tools,.switch,label,.entry,.link,.meta,.brand{display:flex;align-items:center;gap:12px}
+header,section{justify-content:space-between}
+.brand{font-weight:700;font-size:16px;letter-spacing:.4px;gap:8px}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button,input,select{font:inherit;background:none;color:inherit;border:0;padding:0;min-width:0}
+button{display:inline-grid;place-items:center;border-radius:7px;width:34px;height:34px;flex:none}
+svg{width:18px;height:18px;flex:none}
+button:hover,button[aria-pressed=true],.glyph{color:var(--accent);background:var(--soft)}
+header a,nav,.meta,small,.tools,.labels{color:var(--muted);font-size:13px}
+a:hover,nav button:hover{color:var(--accent)}
+h1{font-size:clamp(28px,4vw,36px);margin:0;letter-spacing:-1px}
+section{margin:48px 0 24px;flex-wrap:wrap}
+#count{font-size:14px;color:var(--accent);margin-left:12px;font-weight:600}
+label,select,.switch,#results:not(.grid),.grid .entry{background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.tools{gap:8px}
+label,select{padding:0 12px;height:42px}
+label{gap:8px}
+label:focus-within{border-color:var(--accent)}
+input{outline:none;width:215px;color:var(--ink);font-size:14px}
+select{cursor:pointer}
+.switch{gap:2px;padding:3px}
+nav{min-height:32px;margin-bottom:12px;flex-wrap:wrap;gap:10px;overflow-wrap:anywhere}
+nav button{width:auto;height:auto;display:flex;gap:6px;max-width:100%;text-align:left}
+nav strong{color:var(--ink)}
+.entry,.labels{padding:14px 20px;gap:16px}
+.labels{display:flex;font-weight:500;font-size:12px}
+.entry{border-top:1px solid var(--line)}
+.entry:hover{background:var(--hover)}
+.link,.labels>span:first-child{flex:1;min-width:0}
+.link{overflow-wrap:anywhere;font-size:15px;font-weight:550}
+small{display:block;font-weight:400;margin-top:2px;font-size:12px}
+.glyph{width:38px;height:42px;display:grid;place-items:center;border-radius:9px;flex:none}
+.glyph svg{width:21px;height:21px}
+.folder{color:#bf8422;background:#ffedc6}
+.meta,.labels{font-variant-numeric:tabular-nums;gap:16px}
+.date{width:100px}
+.size{width:85px;text-align:right}
+.copy,.labels span:last-child{width:34px;color:var(--muted)}
+.grid:not([hidden]){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.grid .entry{display:grid;grid-template-columns:1fr auto;gap:16px;padding:18px}
+.grid .link{grid-column:1/-1;align-self:start}
+.grid .meta{align-self:end;height:34px;gap:6px}
+.grid .copy{align-self:end}
+.grid .labels{display:none}
+#empty{text-align:center;padding:52px 10px;color:var(--muted)}
+#notice{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);padding:10px 18px;border-radius:10px;background:var(--ink);color:var(--bg)}
+#notice:empty{display:none}
+@media(max-width:760px){
+section{margin:28px 0 18px}.tools{width:100%;flex-wrap:wrap}label{flex:1 1 170px}input{width:100%;font-size:16px}
+.entry{padding:14px 12px;gap:6px}.labels,.entry .meta{display:none}.grid .meta{display:flex}
+.entry:first-of-type{border:0}.link{font-size:14px;gap:10px}.glyph{width:32px;height:36px}}
+</style>
+<main>
+<header><div class="brand"><svg style="width:34px;height:34px" viewBox="0 0 36 36" aria-hidden="true"><path fill="#f26a32" d="M3 18C3 8 11 8 18 10 27 7 33 11 33 19 33 28 26 32 18 32S3 28 3 18"/><path fill="#48734c" d="M17 9l1-6 3 1-1 5q5-3 10 0l-8 3 2 4-7-3-7 3 3-5-7-2q5-3 11 0"/></svg>柿子的小站</div><a href="/">返回博客 ↗</a></header>
+<section>
+<div><h1>静态页目录<span id="count"></span></h1></div>
+<div class="tools">
+<label><span id="searchIcon"></span><input id="q" type="search" placeholder="搜索标题、文件名或路径" aria-label="全局搜索"></label>
+<select id="sort" aria-label="排序方式"><option value="time">最近更新</option><option value="name">名称排序</option><option value="size">文件最大</option></select>
+<div class="switch"><button id="list" aria-label="列表视图" title="列表视图"></button><button id="grid" aria-label="卡片视图" title="卡片视图"></button></div>
+</div>
+</section>
+<nav aria-label="当前位置"></nav>
+<div id="results"></div>
+<div id="empty" hidden>没有找到匹配的页面</div>
+<div id="notice" role="status"></div>
+</main>
+<script>
+const pages = /*PAGES*/[];
+const $ = s => document.querySelector(s);
+const paths = {
+ list:'M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11',
+ grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+ search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6',
+ folder:'M2 6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z',
+ file:'M5 2h9l5 5v15H5zM14 2v6h5M10 12l-2 2 2 2m4-4 2 2-2 2',
+ copy:'M9 9h12v12H9zM5 15H3V3h12v2'
+};
+function icon(name){
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ svg.setAttribute('viewBox','0 0 24 24');
+ svg.setAttribute('aria-hidden','true');
+ svg.innerHTML='<path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="'+paths[name]+'"/>';
+ return svg;
+}
+function el(tag,cls='',text=''){
+ const node=document.createElement(tag); node.className=cls; node.textContent=text; return node;
+}
+let grid=false,timer;
+const query=$('#q'),results=$('#results'),nav=$('nav');
+$('#searchIcon').append(icon('search'));
+for(const name of ['grid','list']){
+ const btn=$('#'+name); btn.append(icon(name));
+ btn.onclick=()=>{grid=name==='grid';render()};
+}
+function go(dir){
+ query.value='';
+ location.hash=encodeURIComponent(dir);
+ render();
+}
+function breadcrumb(text,dir){
+ const a=el('button','',text);a.onclick=()=>go(dir);nav.append(a);
+}
+function bytes(size){
+ return size<1024?size+' B':size<1048576?(size/1024).toFixed(1)+' KB':(size/1048576).toFixed(1)+' MB';
+}
+async function copy(url){
+ try{
+  await navigator.clipboard.writeText(url);
+  $('#notice').textContent='已复制链接';
+  clearTimeout(timer);timer=setTimeout(()=>$('#notice').textContent='',1800);
+ }catch{prompt('请复制页面链接',url)}
+}
+function entry(item,search){
+ const row=el('div','entry'), link=el('a','link'),glyph=el('span','glyph');
+ const folder=item.folder;
+ glyph.append(icon(folder?'folder':'file'));
+ if(folder)glyph.classList.add('folder');
+ const title=el('span','',item.title);
+ title.append(el('small','',folder?item.count+' 个页面':search?item.path:item.path.split('/').pop()));
+ link.append(glyph,title);
+ link.href=folder?'#'+encodeURIComponent(item.path):item.url;
+ if(!folder){link.target='_blank';link.rel='noopener'}
+ const meta=el('div','meta');
+ meta.append(el('span','date',new Date(item.time*1000).toLocaleDateString('sv-SE',{timeZone:'Asia/Shanghai'})),el('span','size',bytes(item.size)));
+ const button=el('button','copy');
+ button.title='复制链接';button.setAttribute('aria-label','复制链接 '+item.path);
+ button.append(icon('copy'));button.onclick=()=>copy(link.href);
+ row.append(link,meta,button);return row;
+}
+function render(){
+ let dir='';
+ try{dir=decodeURIComponent(location.hash.slice(1))}catch{}
+ if(!dir.endsWith('/')||!pages.some(p=>p.path.startsWith(dir)))dir='';
+ const term=query.value.trim().toLowerCase();
+ nav.replaceChildren();breadcrumb('全部页面','');
+ const folders=new Map(),files=[];
+ let total=0;
+ if(term)nav.append(' / ',el('strong','','全局搜索'));
+ else{
+  let sub='';
+  for(const name of dir.split('/').filter(Boolean)){sub+=name+'/';nav.append(' / ');breadcrumb(name,sub)}
+ }
+ for(const p of pages){
+  if(term){
+   if(!(p.title+' '+p.path).toLowerCase().includes(term))continue;
+   files.push(p);
+  }else{
+   if(!p.path.startsWith(dir))continue;
+   const rest=p.path.slice(dir.length);
+   if(!rest.includes('/'))files.push(p);
+   else{
+    const name=rest.split('/')[0];
+    if(!folders.has(name))folders.set(name,{folder:true,title:name,path:dir+name+'/',count:0,time:0,size:0});
+    const f=folders.get(name);f.count++;f.size+=p.size;f.time=Math.max(f.time,p.time);
+   }
+  }
+  total++;
+ }
+ $('#count').textContent=total+' 页';
+ $('#empty').hidden=total>0;
+ results.hidden=!total;
+ results.classList.toggle('grid',grid);
+ $('#grid').setAttribute('aria-pressed',grid);$('#list').setAttribute('aria-pressed',!grid);
+ const key=$('#sort').value;
+ const compare=(a,b)=>(key==='name'?0:b[key]-a[key])||a.title.localeCompare(b.title,'zh-CN',{numeric:true});
+ const labels=el('div','labels');
+ labels.append(el('span','','名称'),el('span','date',key==='time'?'更新时间 ↓':'更新时间'),el('span','size','大小'),el('span'));
+ results.replaceChildren(labels,...[...[...folders.values()].sort(compare),...files.sort(compare)].map(p=>entry(p,term)));
+}
+query.oninput=render;$('#sort').onchange=render;
+window.onhashchange=()=>{query.value='';render()};
+render();
+</script>
+</html>
