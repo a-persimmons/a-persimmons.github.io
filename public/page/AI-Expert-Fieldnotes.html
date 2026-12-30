@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>高手怎样用 AI · 行业与岗位索引</title>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>高手怎样用 AI · 工作模式、行业与岗位索引</title>
 <style>
 [hidden]{display:none!important}
 *{box-sizing:border-box}html{--bg:#f5f4f0;--ink:#192839;--muted:#57657a;--paper:#fff;--line:#dedfdc;--a:#214f9a;--b:#a3411b;--soft:#eef3fb;--quote:#fff1e4;scroll-padding-top:16px}
@@ -25,9 +25,36 @@ article{overflow-wrap:anywhere}.meta small{margin-left:auto}.meta .pin{flex-shri
 @media(max-width:780px){#sectors,#joblist,.finder{grid-template-columns:repeat(2,minmax(0,1fr))}.finder input{grid-column:1/-1}.desk{padding:13px}#sectors button{padding:8px;flex-wrap:wrap;font-size:13px}.deskinfo{gap:4px}.control select{max-width:47%}#joblist button{padding:7px}#joblist b{font-size:13px}#sectors button small{font-size:11px}nav strong:before{display:none}}
 @media(max-width:370px){nav{font-size:12px;gap:6px}nav strong{font-size:13px}#sectors button{font-size:12px}}
 @media print{#jobs,.topics,#shelf{display:none}}
+#models{scroll-margin-top:6px}#models h2{letter-spacing:-.03em}
+#modelGrid{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+#modelGrid button,#modelItems button,.worktags button{display:inline-flex;align-items:center;gap:9px;text-align:left;padding:8px 12px;font-size:14px;line-height:1.45}
+#modelGrid small,#modelItems small{font:12px ui-monospace,monospace;color:var(--muted)}
+#modelGrid button[aria-pressed=true],#modelItems button[aria-pressed=true],#modelRead{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+#models button[aria-pressed=true] small{color:inherit}
+#modelPanel{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:18px 20px;margin:10px 0 16px}
+#modelItems,.worktags,#preview{display:flex;gap:6px;flex-wrap:wrap}
+#modelItems{margin:15px 0}#modelItems button,.worktags button{font-size:13px;border-radius:7px;background:var(--soft);padding:6px 10px;color:var(--a);border:1px solid transparent}
+#modelItems button.blank{color:var(--muted);border:1px dashed var(--line);background:var(--paper)}
+#modelItems button:hover,.worktags button:hover{border-color:currentColor}
+.worktags{margin:10px 0 8px}.worktags button{padding:4px 8px;font-size:12px}.worktags small{color:var(--muted)}
+#modelPanel p,#modelPanel details,#modelPanel summary,#modelLog{font-size:14px;color:var(--muted)}
+#modelPanel summary{background:transparent;font-weight:500;padding:10px 0 0}
+#modelLog{max-height:240px;overflow:auto}#modelLog p{padding:7px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+#modelPanel .head{justify-content:flex-start}#modelPanel .head a{font-size:14px}
+#modelRead{font-weight:600}#modelInfo{margin-right:auto;font-size:15px}
+#modelRead:disabled{opacity:.55;cursor:default}
+#preview{margin-top:12px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#preview button{padding:8px 12px;text-align:left;line-height:1.6;overflow-wrap:anywhere}
+#preview button small{display:block;color:var(--b);font-weight:600;font-size:12px}
+#modelStatus:empty,#jobMode:empty{display:none}#modelStatus,#jobMode{color:var(--b);font-weight:500;font-size:14px}
+#modelStatus{display:block;margin-top:6px}#modelClear{font-size:13px}
+#models select{max-width:245px}#modelPanel select{max-width:210px}
+@media(max-width:780px){#preview{grid-template-columns:1fr;gap:6px}#modelGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#modelGrid button{justify-content:space-between;font-size:13px;padding:8px;gap:3px}#modelPanel{padding:13px}#modelItems button{padding:5px 8px}#models .head h2{font-size:23px}#modelInfo{width:100%}#models select{max-width:100%;width:100%}#modelPanel .head{gap:8px}#models>.head{gap:6px}#modelPanel details{margin-top:4px}}
+@media(max-width:500px){nav{height:auto;min-height:58px;gap:8px}nav a[href="#compare"]{display:none}.hero a{margin-right:12px}#modelGrid button{font-size:12.5px}#modelClear{padding:5px 9px}}
+@media print{#models{display:none}}
 </style></head>
-<body><nav><strong>人物研究室</strong><a href="#jobs">岗位</a><a href="#catalog">人物</a><a href="#compare">对照读</a><button id="night">深色</button></nav>
-<main><div class="hero"><div><div class="kicker" id="stats">FIELD NOTES</div><h1>高手怎样用 AI</h1><p>台风预报出现分歧时，首席预报员看什么？调香师如何从成千上万个配方中选出值得打样的几个？沿着他们的文章、访谈、演示和公开项目，看看哪些工作交给了 AI，哪些判断仍由本人把关。</p><a href="#jobs">按行业找岗位　↓</a>　　<a href="#catalog">翻开人物档案　↓</a></div>
+<body><nav><strong>人物研究室</strong><a href="#models">模式</a><a href="#jobs">岗位</a><a href="#catalog">人物</a><a href="#compare">对照读</a><button id="night">深色</button></nav>
+<main><div class="hero"><div><div class="kicker" id="stats">FIELD NOTES</div><h1>高手怎样用 AI</h1><p>自由职业者怎么给客户报价？一个人做产品，谁来接手售后？从个人工作室到企业团队，沿着本人文章、访谈和项目记录，看看哪些工作交给了 AI，哪些判断仍由本人把关。</p><a href="#models">按工作模式　↓</a>　<a href="#jobs">按行业找岗位　↓</a>　<a href="#catalog">翻开人物档案　↓</a></div>
 <svg viewBox="0 0 426 260" role="img" aria-label="三张叠放的资料卡，上面标有摘录、批注和放大镜"><defs><pattern width="16" height="16" id="dot" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#6681a3"/></pattern></defs><path fill="url(#dot)" d="M0 0H426V260H0Z"/><rect x="80" y="40" width="238" height="173" rx="9" fill="#709dd4" transform="rotate(-14 200 125)"/><rect x="116" y="44" width="232" height="177" rx="9" fill="#f49958" transform="rotate(13 230 130)"/><g transform="rotate(-3 200 120)"><rect x="85" y="29" width="236" height="183" rx="8" fill="#fff5de" stroke="#142e50" stroke-width="3"/><g fill="#142e50"><path d="M109 53h31l-7 25h-24zm39 0h31l-7 25h-24z"/><path d="M110 111h177v5H110zm0 18h149v5H110zm0 18h116v5H110zm0 18h155v5H110z"/></g><path d="M105 131h147" stroke="#ff9958" stroke-width="15" opacity=".65"/><text x="225" y="73" font-family="monospace" font-size="14" fill="#142e50">NOTES / 01</text></g><g stroke="#142e50" stroke-width="22" stroke-linecap="round"><path d="M318 183L383 238"/></g><path d="M318 183L383 238" stroke="#f6b376" stroke-linecap="round" stroke-width="12"/><circle cx="281" cy="151" r="56" fill="#cce5ef" stroke="#142e50" stroke-width="9"/><circle cx="281" cy="151" r="56" fill="none" stroke="#fff5de" stroke-width="3"/><g fill="none" stroke-width="7"><path d="M241 136h79m-79 19h65m-57 19h60" stroke="#142e50"/><path d="M239 155h70" stroke="#ed7439" stroke-width="17" opacity=".65"/></g><path d="M360 17v38m-19-19h38M35 180v26m-13-13h26" stroke="#ffbd7b" stroke-width="4"/></svg></div>
 <section id="loading" role="status">
  <p id="message">正在读取岗位和人物档案…</p>
@@ -36,26 +63,38 @@ article{overflow-wrap:anywhere}.meta small{margin-left:auto}.meta .pin{flex-shri
  <noscript>请启用 JavaScript 后查看档案。</noscript>
 </section>
 <div id="content" hidden>
+<section id="models">
+ <div class="head"><h2>工作与经营模式</h2><button id="modelClear">清除模式</button></div>
+ <p class="intro" id="modelText"></p>
+ <div id="modelGrid" role="group" aria-label="选择工作与经营模式"></div>
+ <div id="modelPanel" hidden>
+  <p id="modelDesc"></p>
+  <div id="modelItems" role="group" aria-label="选择细分方向"></div>
+  <div class="head"><strong id="modelInfo" aria-live="polite"></strong><select id="also" aria-label="交叉筛选第二种工作模式"></select><a href="#jobs">叠加行业或岗位 ↓</a><button id="modelRead">查看档案 ↓</button></div>
+  <div id="preview"></div>
+  <details><summary>如何归类 · 查看本类检索记录</summary><p id="modelNote"></p><div id="modelLog"></div></details>
+ </div>
+</section>
 <section id="jobs">
- <div class="head"><h2>按行业找岗位</h2><button id="clearJobs">清除选择</button></div>
- <p class="intro"><span id="counts"></span> 各类数字为「关联岗位 / 全部岗位」，跨行业同名岗位在总数里只计一次。</p>
+ <div class="head"><h2>按行业找岗位</h2><button id="clearJobs">清除岗位条件</button></div>
+ <p class="intro"><span id="counts"></span> 各类数字为「关联岗位 / 全部岗位」，跨行业同名岗位在总数里只计一次。<span id="modelStatus"></span></p>
  <div id="sectors"></div>
  <div class="desk" id="desk">
  <div class="head"><strong id="sectorTitle">全部行业与职能</strong><a href="#jobs">切换行业 ↑</a></div>
  <div class="finder"><input id="jobSearch" type="search" placeholder="查岗位或人名，如数据库、造价、土豆姐" aria-label="查找岗位和人物"><select id="family" aria-label="岗位组"><option value="">全部岗位组</option></select><select id="coverage" aria-label="收录状态"><option value="">所有岗位</option><option value="work">有本人工作实践</option><option value="more">仅补充或阅读</option><option value="empty">暂无档案</option></select></div>
- <div class="deskinfo"><span id="jobcount" aria-live="polite"></span><button id="viewIndustry">查看全部匹配档案 ↓</button></div>
+ <div class="deskinfo"><span id="jobcount" aria-live="polite"></span><button id="viewIndustry">查看匹配档案 ↓</button></div>
  <div id="joblist"></div><div id="pager"></div>
  <div id="detailJob" hidden></div>
  <details id="method"><summary>目录来源与检索记录</summary>
  <div class="body"><p>以 <a href="https://www.liepin.com/city-sh/companylist/" target="_blank" rel="noopener">猎聘公司行业</a> 为行业参考，结合 <a href="https://www.zhipin.com/" target="_blank" rel="noopener">BOSS 直聘职位类型</a>、<a href="https://www.liepin.com/city-jinan/" target="_blank" rel="noopener">猎聘职位导航</a> 和 <a href="https://www.zhaopin.com/" target="_blank" rel="noopener">智联招聘职位目录</a> 整理。编辑重新组合了行业与职能，并补充案例中的具体工种。岗位名用于索引，可能是工作方向或近似职能，不等同于人物正式职称。</p>
- <p>共 <span id="groupCount"></span> 个岗位组，每组用代表性岗位组合检索，部分方向再用英文职称、作者名和工具名追查。下面可查本轮中文检索词。并未逐个查遍所有称谓。「组内检索」表示只覆盖到所属组，「含岗位名」表示检索式直接含有这个岗位名。空位只说明本页没有收录。</p>
+ <p>共 <span id="groupCount"></span> 个岗位组，先按组查找，再按岗位名分别做中英文检索。下方保留各组记录，逐项检索词与返回数量存于 JSON 的 searchReview。选中工作模式后，空位仅表示当前筛选下没有已归类的材料。</p>
  <p>优先收录本人文章、项目、演讲及能确认本人操作的采访。厂商与媒体页面通过标签区分。旧版团队研究、合作报道和个人阅读单独保留。新增导读依据可读正文、逐字稿或公开仓库整理，未独立复现实验或核定成效。原版按既有材料重新归类。</p>
  <div id="log"></div></div></details>
  </div>
 </section>
 <details class="topics"><summary>专题选读　·　按工作难题找案例</summary><div class="routes" id="routes"></div>
 </details><section id="catalog"><div class="head"><h2>人物档案</h2><input id="query" type="search" placeholder="搜索人名、领域、场景或工具…" aria-label="搜索人物资料"></div>
-<p class="intro">先看本人发布或受访演示。团队材料与个人阅读另列，可在下方切换。单击卡片的行业与岗位可回到目录。</p>
+<p class="intro">先看本人发布或受访演示。团队材料与个人阅读另列，可在下方切换。单击模式标签或岗位可回到目录。<br><a id="jobMode" href="#models"></a></p>
 <div class="tabs" id="shelf"><button data-mode="work">岗位实践</button><button data-mode="self">本人发布</button><button data-mode="talk">访谈与演示</button><button data-mode="new">本次新增</button><button data-mode="plus">补充资料</button><button data-mode="read">阅读实践</button><button data-mode="all">全部档案</button></div>
 <div id="scope" hidden></div><div class="control"><span id="status" aria-live="polite"></span><select id="domain" aria-label="细分领域"><option value="">全部细分方向</option></select><select id="filter" aria-label="资料类型"><option value="">全部材料</option><option>中文</option><option>英文</option><option>访谈</option><option>演示</option><option>本人</option><option>采访</option><option>研究</option><option>团队</option><option>一线案例</option><option>合作案例</option><option>厂商访谈</option><option value="repo">仓库与协议</option></select><button id="stars">☆ 收藏</button><button id="expand">全部展开</button><button id="reset">重置</button></div>
 <div class="grid" id="profiles"></div><p hidden id="empty">没有匹配的档案。可以换个关键词或重置筛选。</p></section>
@@ -129,7 +168,7 @@ function card(r){
  return c;
 }
 
-function init({industries,profiles,aliases={},topics=[],comparisons=[],updated}){
+function init({industries,profiles,aliases={},topics=[],comparisons=[],updated,workModes}){
  const cats=industries.map(d=>d.name);
  const groups=[],jobs=Object.create(null),alias=Object.assign(Object.create(null),aliases);
  industries.forEach((d,i)=>d.groups.forEach(g=>{
@@ -187,8 +226,84 @@ function init({industries,profiles,aliases={},topics=[],comparisons=[],updated})
  $('counts').textContent=total+' 个岗位名中，';
  add($('counts'),'b',direct+' 个有本人工作实践');
  $('counts').append('，'+(filled-direct)+' 个只有补充或阅读资料，'+(names.length-filled)+' 个暂留空。');
- const rows=cards.map((c,i)=>norm([c.textContent,c.dataset.name,records[i][1],alias[records[i][1]]||'',cats[records[i][0]-1],...jobs[records[i][1]].map(g=>groups[g][1])].join(' ')));
- const visibleJobs=j=>byJob.get(j).filter(i=>!sector||records[i][0]===sector);
+ const families=workModes?.groups||[];
+ const modeIndex=new Map(),familyIndex=new Map();
+ families.forEach((f,j)=>f.items.forEach(t=>{
+  if(modeIndex.has(t.id))throw Error('重复的模式编号 '+t.id);
+  modeIndex.set(t.id,t);familyIndex.set(t.id,j);
+ }));
+ const tags=profiles.map(r=>r.modes||[]);
+ tags.forEach((a,i)=>{if(a.some(k=>!modeIndex.has(k)))throw Error('档案模式不存在 #'+profiles[i].id)});
+ let family=-1,leaf=0,second=-1;
+ const among=(i,j)=>j===-1||tags[i].some(k=>familyIndex.get(k)===j);
+ const modeMatch=i=>(leaf?tags[i].includes(leaf):among(i,family))&&among(i,second);
+ const modeTotal=(fn)=>tags.reduce((n,_,i)=>n+Number(fn(i)),0);
+ const modeLabel=()=>family<0?'':[families[family].name,leaf?modeIndex.get(leaf).name:''].filter(Boolean).join(' / ')+(second<0?'':' ∩ '+families[second].name);
+ const modeWords=i=>tags[i].flatMap(k=>[modeIndex.get(k).name,modeIndex.get(k).en,families[familyIndex.get(k)].name]).join(' ');
+ const chips=families.map((f,j)=>{
+  const b=btn($('modelGrid'),f.name,()=>changeMode(j));
+  b.dataset.family=j;add(b,'small',modeTotal(i=>among(i,j)));return b
+ });
+ $('models').hidden=!families.length;
+ $('modelText').textContent=families.length+' 类 · '+modeIndex.size+' 个方向。数字为全部档案数，同一人可有多种模式。选一类后可交叉筛选，也可按行业继续找。';
+ $('modelNote').textContent=workModes?.method||'';
+ cards.forEach((c,i)=>{
+  if(!families.length)return;
+  const w=add(c,'div','','worktags');c.querySelector('.bio').before(w);
+  if(!tags[i].length)add(w,'small','工作与经营模式待确认');
+  for(const k of tags[i]){
+   const j=familyIndex.get(k),t=modeIndex.get(k);
+   let b=btn(w,t.name,()=>{setSector(0);changeMode(j,k);$('models').scrollIntoView()});
+   b.title=families[j].name+' · '+t.name;b.dataset.tag=k;
+  }
+ });
+ function displayMode(){
+  chips.forEach((b,j)=>b.setAttribute('aria-pressed',family===j));
+  $('modelPanel').hidden=family<0;$('modelClear').disabled=family<0;
+  $('jobMode').textContent=family<0?'':'正在筛选　'+modeLabel();
+  $('modelStatus').textContent=family<0?'':modeLabel()+'　·　下方行业计数已同步';
+  tabs.forEach((b,d)=>{
+   let items=names.filter(j=>within(j,d));
+   b.querySelector('small').textContent=items.filter(j=>byJob.get(j).some(i=>modeMatch(i)&&(!d||records[i][0]===d))).length+' / '+items.length
+  });
+  if(family<0)return;
+  let f=families[family];
+  $('modelDesc').textContent=f.description;
+  let panel=$('modelItems');panel.replaceChildren();
+  for(let t of [{id:0,name:'全部方向'},...f.items]){
+   let n=modeTotal(i=>(t.id?tags[i].includes(t.id):among(i,family))&&among(i,second));
+   let b=btn(panel,t.name,()=>changeMode(family,t.id,second));b.dataset.leaf=t.id;
+   add(b,'small',n);b.classList.toggle('blank',!n);b.setAttribute('aria-pressed',t.id===leaf)
+  }
+  let sel=$('also');sel.replaceChildren(new Option('叠加另一种模式…','-1'));
+  families.forEach((v,j)=>{if(j!==family)sel.add(new Option(v.name+' · '+modeTotal(i=>(leaf?tags[i].includes(leaf):among(i,family))&&among(i,j)),j))});sel.value=second;
+  $('modelLog').replaceChildren();
+  for(const t of f.items.filter(t=>!leaf||t.id===leaf)){
+   let el=add($('modelLog'),'p');add(el,'b',t.name);
+   for(const [q,n] of t.search||[])add(el,'div',q+'　·　返回 '+n+' 条')
+  }
+ }
+ function summarizeMode(){
+  if(family<0)return;
+  let a=matched.flatMap(visibleJobs).sort((i,k)=>Number(work(k))-Number(work(i))||Number(isNew(k))-Number(isNew(i))||i-k);
+  let n=modeTotal(i=>leaf?tags[i].includes(leaf):among(i,family));
+  let filtered=sector||$('family').value!==''||$('jobSearch').value||$('coverage').value;
+  $('modelInfo').textContent=a.length?(filtered?'当前岗位范围 · ':'')+a.length+' 份档案，'+a.filter(work).length+' 份本人工作实践':!n?'暂未收录符合标准的实践，保留空位。':filtered?'当前岗位范围没有匹配，可清除行业与岗位条件。':'该组合暂无档案，可更换叠加模式。';
+  $('modelRead').disabled=!a.length;$('preview').replaceChildren();
+  for(const i of a.slice(0,3)){
+   const r=profiles[i],b=btn($('preview'),'',()=>{reset();mode='all';subset=a;desc='模式选读';render();cards[i].querySelector('details').open=true;cards[i].scrollIntoView({block:'start'})});
+   add(b,'small',r.name+' · '+r.job);add(b,'span',r.title);
+  }
+ }
+ function changeMode(j=-1,t=0,other=-1){
+  family=j;leaf=t;second=other;displayMode();listJobs();applyCurrent();
+ }
+ function clearEverything(){family=-1;leaf=0;second=-1;setSector(0);displayMode();reset();render()}
+ $('modelClear').onclick=()=>changeMode();
+ $('modelRead').onclick=()=>$('viewIndustry').click();
+ $('also').onchange=()=>changeMode(family,leaf,+$('also').value);
+ const rows=cards.map((c,i)=>norm([c.textContent,modeWords(i),c.dataset.name,records[i][1],alias[records[i][1]]||'',cats[records[i][0]-1],...jobs[records[i][1]].map(g=>groups[g][1])].join(' ')));
+ const visibleJobs=j=>byJob.get(j).filter(i=>modeMatch(i)&&(!sector||records[i][0]===sector));
  const within=(j,d)=>!d||jobs[j].some(v=>groups[v][0]===d);
  const tabs=[0,...cats.map((_,i)=>i+1)].map(d=>{
   let a=names.filter(j=>within(j,d)),b=btn($('sectors'),d?cats[d-1]:'全部行业与职能',()=>{setSector(d);applyCurrent();$('desk').scrollIntoView()});
@@ -210,7 +325,7 @@ function init({industries,profiles,aliases={},topics=[],comparisons=[],updated})
    let y=jobs[j].filter(k=>selected.has(k));if(!y.length)return false;
    let ids=visibleJobs(j);
    if(u==='empty'&&ids.length||u==='work'&&!ids.some(work)||u==='more'&&(!ids.length||ids.some(work)))return false;
-   return !x||norm(j+' '+(alias[j]||'')).includes(x)||y.some(k=>search(k).includes(x))||ids.some(i=>norm(cards[i].dataset.name).includes(x))
+   return !x||norm(j+' '+(alias[j]||'')).includes(x)||y.some(k=>search(k).includes(x))||ids.some(i=>norm(cards[i].dataset.name+' '+modeWords(i)).includes(x))
   });
   const score=j=>{let t=visibleJobs(j);return (norm(j)===x?100:0)+(t.some(work)?10:t.length?2:0)+(t.some(i=>isNew(i))?1:0)}
   matched.sort((a,b)=>score(b)-score(a));
@@ -219,7 +334,7 @@ function init({industries,profiles,aliases={},topics=[],comparisons=[],updated})
   $('viewIndustry').disabled=!n;
   $('log').replaceChildren();
   relevant.filter(i=>!x||matched.some(j=>jobs[j].includes(i))).forEach(i=>{let [d,title,query,extra]=groups[i],v=add($('log'),'div',cats[d-1]+' / '+title+'　·　'+(extra?'扩展分组':'招聘目录'));add(v,'small',query||'未单独检索')});
-  draw()
+  draw();summarizeMode()
  }
  function draw(){
   let l=$('joblist'),p=$('pager');l.replaceChildren();p.replaceChildren();
@@ -228,7 +343,7 @@ function init({industries,profiles,aliases={},topics=[],comparisons=[],updated})
    let a=visibleJobs(j),has=a.some(work),b=btn(l,'',()=>choose(j));
    b.dataset.role=j;b.className=!a.length?'missing':!has?'alt':'';b.setAttribute('aria-pressed',j===picked);
    add(b,'b',j);let names=a.map(i=>cards[i].dataset.name).join('、');
-   add(b,'small',a.length?(has?'':'补充 · ')+names:(exact(j)?'暂无档案 · 已按名称查找':'暂无档案 · 仅查岗位组'));b.title=names||j
+   add(b,'small',a.length?(has?'':'补充 · ')+names:family>=0?'当前模式无匹配':(exact(j)?'暂无档案 · 已按名称查找':'暂无档案 · 仅查岗位组'));b.title=names||j
   });
   if(matched.length>per){
    let last=Math.ceil(matched.length/per)-1;
@@ -246,12 +361,13 @@ function init({industries,profiles,aliases={},topics=[],comparisons=[],updated})
   add(box,'strong',j+'　·　'+(ids.length?ids.length+' 份关联档案':'暂未收录'));
   for(let g of jobGroups(j)){let [d,n,q]=groups[g];add(box,'p',cats[d-1]+' / '+n);add(box,'p',q?'组内检索词　'+q:'未单独检索')}
   if(ids.length)btn(box,'阅读关联档案 ↓',()=>showSubset(ids,j));
-  else add(box,'p','此处留空。'+(exact(j)?'本轮组内查询包含该岗位名，尚未收录匹配案例。':'仅按所属岗位组的代表性职称检索，未在该组检索式中单列此岗位名。'));
+  else if(family>=0)add(box,'p','当前模式下没有匹配档案。清除工作模式可查看此岗位的其他资料。');else add(box,'p','此处留空。'+(exact(j)?'已经按岗位名查找，尚未收录匹配案例。':'仅按所属岗位组的代表性职称检索，未在该组检索式中单列此岗位名。'));
   reset();mode='all';subset=ids;desc=j;render();box.scrollIntoView({block:'nearest'})
  }
  function showSubset(ids,title){reset();mode='all';subset=ids;desc=title;render();$('catalog').scrollIntoView()}
  function applyCurrent(){
   reset();
+  if(family>=0)mode='all';
   if(sector||$('family').value!==''||$('jobSearch').value||$('coverage').value){
   mode=$('coverage').value==='work'?'work':'all';
   subset=matched.flatMap(visibleJobs);
@@ -260,33 +376,33 @@ function init({industries,profiles,aliases={},topics=[],comparisons=[],updated})
   render()
  }
  $('viewIndustry').onclick=()=>{showSubset(matched.flatMap(visibleJobs),[$('sectorTitle').textContent,$('family').value!==''?groups[+$('family').value][1]:'',$('jobSearch').value].filter(Boolean).join(' / '))};
- $('clearJobs').onclick=()=>{setSector(0);reset();render()};
+ $('clearJobs').onclick=()=>{setSector(0);applyCurrent()};
  $('jobSearch').oninput=$('family').onchange=$('coverage').onchange=()=>{listJobs();applyCurrent()};
  all('[data-job]').forEach(b=>b.onclick=()=>{let j=b.dataset.job;setSector(0);$('jobSearch').value=j;listJobs();choose(j);$('desk').scrollIntoView()});
  const allowed=(i,m)=>m==='work'?work(i):m==='new'?isNew(i):m==='all'||records[i][2]===({self:'本人发布',talk:'访谈与演示',plus:'补充资料',read:'阅读实践'})[m];
  function render(){
   let q=norm($('query').value),f=$('filter').value,h=$('domain').value;
-  let matches=(c,i)=>!(route&&!route.includes(profiles[i].id)||subset&&!subset.includes(i)||favs&&!marks.has(key(i))||f&&(f==='repo'?!c.querySelector('a[href*="github.com"]'):!c.dataset.kind.includes(f))||q&&!rows[i].includes(q)||h&&c.dataset.group!==h);
+  let matches=(c,i)=>modeMatch(i)&&!(route&&!route.includes(profiles[i].id)||subset&&!subset.includes(i)||favs&&!marks.has(key(i))||f&&(f==='repo'?!c.querySelector('a[href*="github.com"]'):!c.dataset.kind.includes(f))||q&&!rows[i].includes(q)||h&&c.dataset.group!==h);
   let a=cards.map(matches);
   cards.forEach((c,i)=>{let b=c.querySelector('.pin'),has=marks.has(key(i));b.textContent=has?'★':'☆';b.setAttribute('aria-pressed',has);c.style.order=route?route.indexOf(profiles[i].id):isNew(i)?0:1;c.hidden=!a[i]||!allowed(i,mode)});
   all('#shelf button').forEach(b=>{let m=b.dataset.mode;b.dataset.label??=b.textContent;let num=a.filter((x,i)=>x&&allowed(i,m)).length;b.textContent=b.dataset.label+' '+num;b.classList.toggle('active',mode===m);b.setAttribute('aria-pressed',mode===m)});
   $('stars').textContent='★ 收藏 '+marks.size;$('stars').classList.toggle('on',favs);
   $('empty').hidden=current().length>0;$('empty').textContent=subset&&subset.length===0?'当前岗位范围暂无档案。':'没有匹配档案。可切换到「全部档案」或重置筛选。';
   $('status').textContent=current().length+' / '+cards.length+' 份档案';
-  let box=$('scope');box.hidden=!(route||subset||favs);box.replaceChildren();if(!box.hidden){add(box,'span',route?'专题选读':favs?'我的收藏':desc);btn(box,'退出筛选 ×',()=>{reset();render()})}
+  let box=$('scope');box.hidden=!(route||subset||favs||family>=0);box.replaceChildren();if(!box.hidden){add(box,'span',[modeLabel(),route?'专题选读':favs?'我的收藏':desc].filter(Boolean).join(' · '));btn(box,'退出筛选 ×',clearEverything)}
   exp()
  }
  function reset(){route=null;favs=false;mode='work';subset=null;desc='';$('query').value=$('domain').value=$('filter').value='';cards.forEach(c=>c.querySelector('details').open=false)}
  cards.forEach((c,i)=>{c.querySelector('.pin').onclick=()=>{marks.has(key(i))?marks.delete(key(i)):marks.add(key(i));save('marks',[...marks]);render()};c.querySelector('details').ontoggle=exp})
  all('#shelf button').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;render()});
- $('stars').onclick=()=>{let v=!favs;reset();favs=v;mode='all';render()};
- $('reset').onclick=()=>{reset();setSector(0);render()};
+ $('stars').onclick=()=>{favs=!favs;mode='all';render()};
+ $('reset').onclick=clearEverything;
  $('domain').onchange=$('filter').onchange=()=>{if(!subset&&!route)mode='all';render()};
  $('query').oninput=()=>{if(!subset&&!route)mode='all';render()};
  $('expand').onclick=()=>{let a=current(),v=!a.every(d=>d.open);a.forEach(d=>d.open=v);exp()}
- all('[data-path]').forEach(b=>b.onclick=()=>{reset();mode='all';route=b.dataset.path.split(',').map(Number);render();current().forEach(d=>d.open=true);$('catalog').scrollIntoView()})
- setSector(0);
- 
+ all('[data-path]').forEach(b=>b.onclick=()=>{clearEverything();mode='all';route=b.dataset.path.split(',').map(Number);render();current().forEach(d=>d.open=true);$('catalog').scrollIntoView()})
+ setSector(0);displayMode();
+ const link=new URLSearchParams(location.search);const target=link.get('mode');if(target){const n=families.findIndex(f=>f.name===target||f.name.split(' · ')[0].toLowerCase()===target.toLowerCase());if(n>=0)changeMode(n);else if(modeIndex.has(+target))changeMode(familyIndex.get(+target),+target)}
  all('.copy').forEach(b=>b.onclick=async()=>{let p=b.parentNode.querySelector('p'),ok=false;try{await navigator.clipboard.writeText(p.textContent);ok=true}catch{let r=document.createRange();r.selectNodeContents(p);getSelection().removeAllRanges();getSelection().addRange(r);try{ok=document.execCommand('copy')}catch{}}b.textContent=ok?'已复制':'已选中，请手动复制'})
  render()
 }
