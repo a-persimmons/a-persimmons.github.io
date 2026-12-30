@@ -1307,6 +1307,14 @@
           ],
           "query": "前轮组合检索　高校教师 特殊教育教师 科学教师 我用 AI 实践 采访 工作场景 ｜ 本轮逐项检索（中文及对应英文） 高校教师 哲学教师 特殊教育教师 教育产品负责人 学校管理者 教研员 社工培训师 科学教师 大学辅导员",
           "extended": true
+        },
+        {
+          "name": "个人发展与教练",
+          "jobs": [
+            "人生教练"
+          ],
+          "query": "逐项检索 人生教练 ｜ life coach",
+          "extended": true
         }
       ]
     },
@@ -2336,6 +2344,38 @@
   },
   "topics": [
     {
+      "title": "一个人怎样接单和交付",
+      "description": "海外提案、需求确认、报价、定制调试和交付回访",
+      "ids": [
+        184,
+        173,
+        176,
+        170,
+        172,
+        195
+      ]
+    },
+    {
+      "title": "一人经营怎样处理售后和账目",
+      "description": "跨境电商、应用客服、项目交接与会员管理",
+      "ids": [
+        171,
+        174,
+        182,
+        199
+      ]
+    },
+    {
+      "title": "自由职业者如何划分客户授权",
+      "description": "写稿、设计、摄影与教练服务中，哪些步骤由本人把关",
+      "ids": [
+        177,
+        192,
+        187,
+        197
+      ]
+    },
+    {
       "title": "中文创作者怎样把经验公开",
       "description": "卡兹克写稿、归藏配图、李继刚读论文、池建强做产品",
       "ids": [
@@ -2502,7 +2542,7 @@
       ]
     },
     {
-      "title": "一个人怎么做业务",
+      "title": "创业团队怎样判断机会和安排时间",
       "description": "验证需求、筛选信号、跟进与安排精力",
       "ids": [
         10,
@@ -2623,6 +2663,9 @@
           "label": "2020 年收购报道 ↗",
           "url": "https://www.axios.com/2020/10/29/insider-inc-buys-majority-stake-morning-brew"
         }
+      ],
+      "modes": [
+        26
       ]
     },
     {
@@ -2657,6 +2700,9 @@
           "label": "2021 年终信 ↗",
           "url": "https://www.notboring.co/p/the-best-is-still-yet-to-come"
         }
+      ],
+      "modes": [
+        26
       ]
     },
     {
@@ -2691,6 +2737,9 @@
           "label": "早期小说 ↗",
           "url": "https://us.macmillan.com/books/9781427227423/mrpenumbras24hourbookstore/"
         }
+      ],
+      "modes": [
+        77
       ]
     },
     {
@@ -2721,6 +2770,9 @@
           "label": "2008 年著作 ↗",
           "url": "https://books.google.com/books?id=PFXKNAEACAAJ"
         }
+      ],
+      "modes": [
+        77
       ]
     },
     {
@@ -2755,6 +2807,10 @@
           "label": "早期著作 ↗",
           "url": "https://www.penguinrandomhouse.com/books/295522/the-ghost-map-by-steven-johnson/9781101158531/"
         }
+      ],
+      "modes": [
+        77,
+        73
       ]
     },
     {
@@ -2785,6 +2841,10 @@
           "label": "著作与奖项 ↗",
           "url": "https://jp.tfswufe.edu.cn/opac/book/d237a3906956027bd21cd205576df29b"
         }
+      ],
+      "modes": [
+        77,
+        73
       ]
     },
     {
@@ -2815,6 +2875,10 @@
           "label": "2020 年著作 ↗",
           "url": "https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2020/07/the-unicorns-shadow-2/"
         }
+      ],
+      "modes": [
+        73,
+        68
       ]
     },
     {
@@ -2845,6 +2909,9 @@
           "label": "Khan Academy 早期经历 ↗",
           "url": "https://support.khanacademy.org/hc/en-us/articles/202483180-What-is-the-history-of-Khan-Academy"
         }
+      ],
+      "modes": [
+        65
       ]
     },
     {
@@ -2883,6 +2950,9 @@
           "label": "EchoSign 经历 ↗",
           "url": "https://www.saastr.com/my-4-year-anniversary-thoughts-on-selling-your-company/"
         }
+      ],
+      "modes": [
+        65
       ]
     },
     {
@@ -2917,6 +2987,9 @@
           "label": "YC 早期介绍 ↗",
           "url": "https://www.ycombinator.com/blog/welcome-garry-and-aaron"
         }
+      ],
+      "modes": [
+        22
       ]
     },
     {
@@ -2947,6 +3020,9 @@
           "label": "2016 年人物记录 ↗",
           "url": "https://tollbit.forbes.com/pictures/glil45jlj/jesse-beyroutey-26/"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -2977,6 +3053,9 @@
           "label": "本人履历 ↗",
           "url": "https://shaonan.blog/about/"
         }
+      ],
+      "modes": [
+        73
       ]
     },
     {
@@ -3007,6 +3086,10 @@
           "label": "2019 年产品履历 ↗",
           "url": "https://girlgeek.io/speaker/rachel-wolan/"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -3041,6 +3124,9 @@
           "label": "分段整理（次级资料） ↗",
           "url": "https://summaraise.com/en/v/eh8bcBIAAFo/"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -3071,6 +3157,9 @@
           "label": "2016 年导演访谈 ↗",
           "url": "https://medium.com/thenextgag-interviews/paul-trillo-director-big-block-1f019ddb12b7"
         }
+      ],
+      "modes": [
+        78
       ]
     },
     {
@@ -3101,6 +3190,9 @@
           "label": "早期教材 ↗",
           "url": "https://scottkelby.com/my-new-book-photoshop-for-lightroom-users-is-here/"
         }
+      ],
+      "modes": [
+        83
       ]
     },
     {
@@ -3135,6 +3227,9 @@
           "label": "本人分享与经历 ↗",
           "url": "https://www.baoyu.io/blog/2026-08-31/ai-native-thinking"
         }
+      ],
+      "modes": [
+        23
       ]
     },
     {
@@ -3165,6 +3260,9 @@
           "label": "个人履历 ↗",
           "url": "https://simonwillison.net/about/"
         }
+      ],
+      "modes": [
+        22
       ]
     },
     {
@@ -3195,6 +3293,9 @@
           "label": "个人履历 ↗",
           "url": "https://mitchellh.com/"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -3225,6 +3326,10 @@
           "label": "个人履历 ↗",
           "url": "https://karpathy.ai/"
         }
+      ],
+      "modes": [
+        22,
+        80
       ]
     },
     {
@@ -3255,6 +3360,10 @@
           "label": "早期 Redis 公告 ↗",
           "url": "https://antirez.com/news/398"
         }
+      ],
+      "modes": [
+        22,
+        80
       ]
     },
     {
@@ -3285,6 +3394,9 @@
           "label": "个人经历 ↗",
           "url": "https://steipete.me/about"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -3315,6 +3427,9 @@
           "label": "2012 年入职记录 ↗",
           "url": "https://addyosmani.com/blog/joining-google/"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -3341,6 +3456,9 @@
           "label": "InfoQ 对话节译 ↗",
           "url": "https://www.infoq.cn/article/ogFMPSyD3LqR9RtbIRky"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -3367,6 +3485,10 @@
           "label": "试验设计与原始观察 ↗",
           "url": "https://martinfowler.com/articles/exploring-gen-ai/tdd-in-the-agent-loop.html?trk=public_post_comment-text"
         }
+      ],
+      "modes": [
+        66,
+        81
       ]
     },
     {
@@ -3397,6 +3519,9 @@
           "label": "作者书目 ↗",
           "url": "https://lisacrispin.com/agile-testing-book-is-now-out/?trk=article-ssr-frontend-pulse_little-text-block"
         }
+      ],
+      "modes": [
+        74
       ]
     },
     {
@@ -3408,7 +3533,7 @@
       "domain": "Agent 评测",
       "kind": "英文·本人教程",
       "title": "怎样把专家的好坏判断教给评测器？",
-      "bio": "曾在 Airbnb 与 GitHub 工作，参与 CodeSearchNet，长期实践机器学习与 AI 评测。",
+      "bio": "曾在 Airbnb 与 GitHub 工作，参与 CodeSearchNet，长期实践机器学习与 AI 评测。个人主页注明其独立顾问身份。",
       "practice": "他让领域负责人对样本作通过或不通过的判断并写出理由，反复校准评审模型。对于 Agent，先看端到端任务，再按失败轨迹拆解工具名、参数、结果与最终状态。",
       "summary": "拆解判断过程与练习",
       "problem": "模型回答通顺，领域人员却不愿交给客户，问题出在哪？",
@@ -3430,7 +3555,15 @@
         {
           "label": "个人履历 ↗",
           "url": "https://hamel.dev/index.html"
+        },
+        {
+          "label": "身份说明 ↗",
+          "title": "hamelsmu (Hamel Husain) · GitHub",
+          "url": "https://github.com/hamelsmu"
         }
+      ],
+      "modes": [
+        37
       ]
     },
     {
@@ -3457,6 +3590,10 @@
           "label": "InfoQ 技术管理访谈 ↗",
           "url": "https://www.infoq.cn/news/o6zs8d0qxV4c7RZDevUw"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -3491,6 +3628,11 @@
           "label": "Skynet 仓库 ↗",
           "url": "https://github.com/cloudwu/skynet"
         }
+      ],
+      "modes": [
+        73,
+        23,
+        22
       ]
     },
     {
@@ -3521,6 +3663,10 @@
           "label": "产品经历 ↗",
           "url": "https://www.crunchbase.com/person/marily-nika"
         }
+      ],
+      "modes": [
+        66,
+        80
       ]
     },
     {
@@ -3547,6 +3693,9 @@
           "label": "Chime 产品经理实录 ↗",
           "url": "https://www.lennysnewsletter.com/p/cursor-is-a-much-better-product-manager"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -3573,6 +3722,9 @@
           "label": "Faire 数据团队实录 ↗",
           "url": "https://www.lennysnewsletter.com/p/vibe-analysis-how-faires-data-team"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -3603,6 +3755,10 @@
           "label": "作者经历 ↗",
           "url": "https://elevenlabs.io/blog/authors/luke-harries"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -3614,7 +3770,7 @@
       "domain": "组织与管理",
       "kind": "英文·本人演示",
       "title": "怎样从会议记录里找出真实的团队文化？",
-      "bio": "Zapier 联合创始人兼 CEO，早期就参与自动化产品的建设。",
+      "bio": "Zapier 联合创始人兼 CEO，早期就参与自动化产品的建设。他也撰文介绍了团队的远程协作方式。",
       "practice": "他演示从会议转录中抽取组织文化信号、设计 AI 能力标准和面试评估助手，还谈到使用 Agent 容易犯的错。",
       "summary": "拆解判断过程与练习",
       "problem": "团队口头说重视某件事，实际开会时是否真的做到了？",
@@ -3632,7 +3788,18 @@
         {
           "label": "Zapier 早期记录 ↗",
           "url": "https://zapier.com/blog/zippity-zappity-zapier-launches-publicly/"
+        },
+        {
+          "label": "远程协作 ↗",
+          "title": "Why Zapier has always been 100% remote",
+          "url": "https://zapier.com/blog/why-work-remotely/"
         }
+      ],
+      "modes": [
+        65,
+        71,
+        63,
+        62
       ]
     },
     {
@@ -3663,6 +3830,9 @@
           "label": "普利策获奖记录 ↗",
           "url": "https://www.pulitzer.org/winners/matt-rocheleau-vernal-coleman-laura-crimaldi-evan-allen-and-brendan-mccarthy-boston-globe"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -3693,6 +3863,10 @@
           "label": "法务经历 ↗",
           "url": "https://www.harvey.ai/blog/author/john-labarre"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -3719,6 +3893,10 @@
           "label": "研究者案例与模拟图 ↗",
           "url": "https://openai.com/index/using-codex-to-simulate-black-holes/"
         }
+      ],
+      "modes": [
+        68,
+        79
       ]
     },
     {
@@ -3749,6 +3927,9 @@
           "label": "大学主页 ↗",
           "url": "https://arch.vt.edu/people/blacksburg-faculty/borunda-monsivias-ricardo-luis.html"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -3775,6 +3956,9 @@
           "label": "教学访谈与演示 ↗",
           "url": "https://edunewsletter.openai.com/p/teaching-with-chatgpt-role-playing"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -3801,6 +3985,10 @@
           "label": "团队应用与运动员引述 ↗",
           "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/us-ski-snowboard-tool-winter-olympics-2026/"
         }
+      ],
+      "modes": [
+        74,
+        79
       ]
     },
     {
@@ -3831,6 +4019,9 @@
           "label": "2021 年报道 ↗",
           "url": "https://www.vogue.com/article/sergio-hudson-the-signature-capsule-collection"
         }
+      ],
+      "modes": [
+        79
       ]
     },
     {
@@ -3865,6 +4056,9 @@
           "label": "早期作品 ↗",
           "url": "https://www.thebeatles.com/love"
         }
+      ],
+      "modes": [
+        91
       ]
     },
     {
@@ -3895,6 +4089,9 @@
           "label": "作者早期作品 ↗",
           "url": "https://www.prunenourry.com/artwork/terracotta-daughters-terracotta-2013"
         }
+      ],
+      "modes": [
+        79
       ]
     },
     {
@@ -3921,6 +4118,10 @@
           "label": "农场访谈与口述示例 ↗",
           "url": "https://openai.com/index/small-business-stories/?trk=test"
         }
+      ],
+      "modes": [
+        51,
+        57
       ]
     },
     {
@@ -3947,6 +4148,9 @@
           "label": "家族食品店案例与演示 ↗",
           "url": "https://openai.com/index/small-business-stories/?trk=test"
         }
+      ],
+      "modes": [
+        51
       ]
     },
     {
@@ -3973,6 +4177,9 @@
           "label": "现场管理者与编号示例 ↗",
           "url": "https://openai.com/index/small-business-stories/?trk=test"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -3999,6 +4206,9 @@
           "label": "承包商本人案例 ↗",
           "url": "https://academy.openai.com/public/blogs/how-chatgpt-became-a-contractors-back-office-2026-05-07"
         }
+      ],
+      "modes": [
+        82
       ]
     },
     {
@@ -4025,6 +4235,10 @@
           "label": "Astro 团队原文与实现入口 ↗",
           "url": "https://blog.cloudflare.com/astro-issue-triage/"
         }
+      ],
+      "modes": [
+        66,
+        22
       ]
     },
     {
@@ -4051,6 +4265,9 @@
           "label": "Shopify 工程复盘 ↗",
           "url": "https://shopify.engineering/shopify-app-rebuild"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -4077,6 +4294,10 @@
           "label": "Intercom 团队案例 ↗",
           "url": "https://openai.com/index/intercom/"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4103,6 +4324,9 @@
           "label": "人物专访 ↗",
           "url": "https://finance.sina.com.cn/jjxw/2025-07-01/doc-infcxncq9078374.shtml"
         }
+      ],
+      "modes": [
+        67
       ]
     },
     {
@@ -4129,6 +4353,9 @@
           "label": "长江日报现场采访 ↗",
           "url": "https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202605/t20260507_2761270.html"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -4155,6 +4382,10 @@
           "label": "湖北日报采访 ↗",
           "url": "https://www.ctdsb.net/c1673_202606/2777830.html"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4181,6 +4412,9 @@
           "label": "车间现场报道 ↗",
           "url": "https://finance.sina.com.cn/jjxw/2025-12-05/doc-infztpua9921102.shtml"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -4207,6 +4441,10 @@
           "label": "宁波晚报演示 ↗",
           "url": "https://epaper.cnnb.com.cn/nbwb/pc/content/202502/26/content_200667.html"
         }
+      ],
+      "modes": [
+        71,
+        69
       ]
     },
     {
@@ -4237,6 +4475,10 @@
           "label": "刘永革访谈 ↗",
           "url": "https://www.henan100.com/e/wap/show.php?bclassid=295&cid=279&classid=279&cpage=0&id=1241928&style=0"
         }
+      ],
+      "modes": [
+        68,
+        71
       ]
     },
     {
@@ -4263,6 +4505,10 @@
           "label": "新华网工厂走访 ↗",
           "url": "https://www.news.cn/liangzi/20260609/284dcbcb8b884aeb9f8164fc2d6ba0a6/c.html"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4289,6 +4535,10 @@
           "label": "福建自贸区报道 ↗",
           "url": "https://fzftz.fuzhou.gov.cn/zwgk/qydt/202412/t20241204_4938364.htm"
         }
+      ],
+      "modes": [
+        71,
+        67
       ]
     },
     {
@@ -4319,6 +4569,9 @@
           "label": "项目论文摘要 ↗",
           "url": "https://research.ibm.com/publications/two-fragrances-designed-for-brazilian-millennials"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -4345,6 +4598,9 @@
           "label": "PNAS 论文与图表 ↗",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -4371,6 +4627,10 @@
           "label": "MIT 研究专访 ↗",
           "url": "https://news.mit.edu/2025/ai-stirs-recipe-for-concrete-0602"
         }
+      ],
+      "modes": [
+        68,
+        71
       ]
     },
     {
@@ -4397,6 +4657,10 @@
           "label": "CBS 现场采访 ↗",
           "url": "https://www.cbsnews.com/sacramento/news/cal-fire-now-using-artificial-intelligence-to-fight-wildfires/?ftag=CNM-00-10aab4i"
         }
+      ],
+      "modes": [
+        71,
+        67
       ]
     },
     {
@@ -4423,6 +4687,10 @@
           "label": "Google 科学家问答 ↗",
           "url": "https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai/"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4449,6 +4717,9 @@
           "label": "当事人活动回顾 ↗",
           "url": "https://academy.openai.com/en/public/blogs/twelve-minutes-to-fund-the-arts"
         }
+      ],
+      "modes": [
+        70
       ]
     },
     {
@@ -4475,6 +4746,9 @@
           "label": "教师案例与原话 ↗",
           "url": "https://academy.openai.com/public/blogs/ava-morton-chatgpt-accessible-special-education"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -4501,6 +4775,9 @@
           "label": "记者与工具实录 ↗",
           "url": "https://academy.openai.com/public/blogs/a-journalist-uses-codex-to-help-reporters-follow-a-complex-trial-2026-10-01"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -4527,6 +4804,11 @@
           "label": "Kaiser Permanente 研究解读 ↗",
           "url": "https://divisionofresearch.kaiserpermanente.org/quality-assurance-informs-large-scale-use-of-ambient-ai-clinical-documentation/"
         }
+      ],
+      "modes": [
+        71,
+        79,
+        69
       ]
     },
     {
@@ -4553,6 +4835,10 @@
           "label": "仓库和研究人员访谈 ↗",
           "url": "https://www.aboutamazon.com/news/amazon-ai/how-amazon-uses-ai-to-prevent-damaged-products"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4603,6 +4889,10 @@
           "label": "插件作者信息 ↗",
           "url": "https://github.com/cursor/plugins/blob/main/pstack/plugin.json"
         }
+      ],
+      "modes": [
+        66,
+        22
       ]
     },
     {
@@ -4627,6 +4917,10 @@
           "url": "https://sspai.com/post/120090",
           "title": "2026年个人淘宝店经营报告&我用AI做了什么辅助工作流 - 少数派"
         }
+      ],
+      "modes": [
+        51,
+        30
       ]
     },
     {
@@ -4651,6 +4945,9 @@
           "url": "https://news.mydrivers.com/1/1121/1121742.htm",
           "title": "“AI给的是60分方案 剩下的40分靠人校准”：一位文旅产品经理的AI工作法--快科技--科技改变未来"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -4675,6 +4972,9 @@
           "url": "https://www.modb.pro/db/2074063174215757824",
           "title": "〖DBA坦白局〗第九期：AI+运维这件事，听听一线DBA的真实反馈 - 墨天轮"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -4699,6 +4999,9 @@
           "url": "https://guangyi.me/writing/ai-strategic-consulting-methodology",
           "title": "万字长文 | 一个真实项目的AI辅助战略咨询方法论 — 广艺"
         }
+      ],
+      "modes": [
+        82
       ]
     },
     {
@@ -4723,6 +5026,9 @@
           "url": "https://app.xinhuanet.com/news/article.html?articleId=202608102ef2909566a04c62ac20349b45e54452",
           "title": "温氏股份探索“AI 伴随式养鸡” 助力畜牧业提质增效 - 新华网客户端"
         }
+      ],
+      "modes": [
+        57
       ]
     },
     {
@@ -4747,6 +5053,10 @@
           "url": "https://www.dingtalk-global.com/zh/news/activity/how-lawyers-use-ai-4-answers-261209-fpz5",
           "title": "律师如何使用AI？这4个答案，想分享给你看看"
         }
+      ],
+      "modes": [
+        81,
+        82
       ]
     },
     {
@@ -4771,6 +5081,10 @@
           "url": "https://hzdaily.hangzhou.com.cn/hzrb/2026/02/21/article_detail_1_20260221A027.html",
           "title": "他和AI，都在岗_杭州日报"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4795,6 +5109,10 @@
           "url": "https://cpc.people.com.cn/n1/2026/0203/c64387-40658298.html",
           "title": "一件风衣，设计打样从7天缩至1天（经济新方位·新场景新动能） --新闻报道-中国共产党新闻网"
         }
+      ],
+      "modes": [
+        2,
+        44
       ]
     },
     {
@@ -4819,6 +5137,12 @@
           "url": "https://zjnews.zjol.com.cn/yc/qmt/202610/t20261010_31958351.shtml?mode=m2pc",
           "title": "最快30分钟生成效果图 95后设计师用AI重构婚礼设计"
         }
+      ],
+      "modes": [
+        65,
+        82,
+        2,
+        44
       ]
     },
     {
@@ -4843,6 +5167,10 @@
           "url": "https://auto.gasgoo.com/news/202403/25I70386734C109.shtml",
           "title": "小鹏汽车：与AI同行——车企设计中的创新实践-盖世汽车资讯"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4867,6 +5195,9 @@
           "url": "https://cbgc.scol.com.cn/news/8051240",
           "title": "小稻头条丨炒菜机器人，要闯多少关才能炒出锅气？|川观新闻"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -4891,6 +5222,10 @@
           "url": "https://finance.people.com.cn/n1/2026/0408/c1004-40696771.html",
           "title": "稻田里的AI故事（经济聚焦·农田里的新鲜事）--经济·科技--人民网"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4903,7 +5238,7 @@
       "kind": "中文·本人采访",
       "added": "2026-12-30",
       "title": "牌饰中央缺了一块，凭什么决定原有排列？",
-      "bio": "文物修复工作者，受访时讲述绿松石兽面牌饰的修复研究。",
+      "bio": "文物修复工作者，受访时讲述绿松石兽面牌饰的修复研究。任上海博物馆研究馆员。",
       "practice": "他带队用 AI 汇集已知同类牌饰资料，尝试推演缺失部分的排列方案，减少只依靠个人审美补配的影响。报道没有给出最终方案正确性的独立验证。",
       "summary": "原文定位、判断与练习",
       "guide": "京报网专访，搜「兽面牌饰」，先看缺损描述，再看同类资料如何介入。",
@@ -4914,7 +5249,16 @@
           "label": "采访原文 ↗",
           "url": "https://news.bjd.com.cn/2026/04/26/11712390.shtml",
           "title": "张珮琛：文物大工匠的“新”乐趣_京报网"
+        },
+        {
+          "label": "身份说明 ↗",
+          "title": "张珮琛",
+          "url": "https://www.siva.edu.cn/2024/0906/c654a10093/page.htm"
         }
+      ],
+      "modes": [
+        90,
+        68
       ]
     },
     {
@@ -4939,6 +5283,9 @@
           "url": "https://www.panewslab.com/zh/articles/01a00f70-00bf-741d-95a1-fd879034e9f7",
           "title": "NDV：AI浪潮下，基金经理如何用AI做投资研究？ | PANews"
         }
+      ],
+      "modes": [
+        65
       ]
     },
     {
@@ -4963,6 +5310,10 @@
           "url": "https://www.xueqiu.com/2071756565/403274304",
           "title": "我是一名财务负责人，这是我用 AI “解决”部门重复劳动的真实复盘 ——一个财务负责人的 AI 落地实践（一）从重复劳动说起：AI 是我的第一个工具我在《人工智能如何重溯传统工作》中写道：... - 雪球"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -4987,6 +5338,10 @@
           "url": "https://mattinglot.substack.com/p/i-used-gpt-to-design-a-feature-packed",
           "title": "I Used GPT to Design a Feature Packed PCB and It Actually Worked"
         }
+      ],
+      "modes": [
+        80,
+        72
       ]
     },
     {
@@ -5011,6 +5366,9 @@
           "url": "https://www.linkedin.com/pulse/how-i-built-cad-migration-tool-ai-mechanical-engineer-siim-viilup-qrryf",
           "title": "How I Built a CAD Migration Tool with AI - as a Mechanical Engineer"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -5035,6 +5393,9 @@
           "url": "https://www.linkedin.com/posts/yuriy-mosiyenko-automation_otomakeit-efficiency-industrialautomation-activity-7422018037425401856-ScBz",
           "title": "AI PLC Development Workflow: A Step-by-Step Guide with Siemens TIA Portal | Yuriy Mosiyenko posted on the topic | L"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -5059,6 +5420,9 @@
           "url": "https://community.esri.com/cs/discussion/1685489/from-prompt-to-product-how-i-use-ai-tools-to-supercharge-my-gis-workflow",
           "title": "From Prompt to Product: How I Use AI Tools to Supercharge My GIS Workflow - Esri Community"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -5083,6 +5447,9 @@
           "url": "https://www.linkedin.com/pulse/ai-changed-my-procurement-playbook-from-category-chaos-shailesh-kadam-zlbgc/",
           "title": "AI Changed My Procurement Playbook: From Category Chaos to Million-Dollar Savings"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -5107,6 +5474,9 @@
           "url": "https://www.plaintiffmagazine.com/issues/2025-august/using-ai-tools-to-analyze-and-oppose-a-trial-or-appellate-brief",
           "title": "Using AI tools to analyze and oppose a trial or appellate brief"
         }
+      ],
+      "modes": [
+        82
       ]
     },
     {
@@ -5131,6 +5501,9 @@
           "url": "https://medium.com/uxr-microsoft/how-i-use-ai-in-my-ux-research-workflow-without-losing-my-mind-or-my-craft-3444ed0f46c4",
           "title": "How I use AI in enterprise UX research  | UXR @ Microsoft"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -5155,6 +5528,10 @@
           "url": "https://ahrefs.com/blog/how-i-do-content-engineering-with-claude-code/",
           "title": "How I Do Content Engineering with Claude Code"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -5179,6 +5556,9 @@
           "url": "https://www.fullfunnelpr.com/blog/why-i-taught-a-machine-how-to-not-write-a-press-release",
           "title": "Why I taught a machine how to not write a press release. | Full Funnel PR"
         }
+      ],
+      "modes": [
+        82
       ]
     },
     {
@@ -5203,6 +5583,9 @@
           "url": "https://froessell.substack.com/p/how-i-build-games-with-claude-code",
           "title": "How I build games with Claude Code (I'm a designer, not a game dev)"
         }
+      ],
+      "modes": [
+        20
       ]
     },
     {
@@ -5227,6 +5610,10 @@
           "url": "https://julessthompson.substack.com/p/claude-podcast-production-workflow",
           "title": "One Claude skill does 80% of my podcast production"
         }
+      ],
+      "modes": [
+        91,
+        82
       ]
     },
     {
@@ -5251,7 +5638,8 @@
           "url": "https://www.mosulheritagelibrary.org/articles/python-ai-arabic-cataloguing/",
           "title": "How I use Python and AI to speed up our Arabic Cataloguing – Mosul Heritage Library مكتبة الموصل للتراث"
         }
-      ]
+      ],
+      "modes": []
     },
     {
       "id": 97,
@@ -5275,6 +5663,9 @@
           "url": "https://www.drcrodriguez.com/blog/2026-06-22-ai-in-the-office",
           "title": "Technology in the Office: How I Use AI to Optimize Clinic…"
         }
+      ],
+      "modes": [
+        69
       ]
     },
     {
@@ -5299,6 +5690,10 @@
           "url": "https://www.draildiagnostics.com/diagnostic-blog/Blog%20Post%20Title%20One-3zaa9-zlxng-824e2",
           "title": "AI in the Service Bay: How I Use ChatGPT During Vehicle Diagnosis — draildiagnostics"
         }
+      ],
+      "modes": [
+        66,
+        82
       ]
     },
     {
@@ -5327,6 +5722,9 @@
           "label": "日文原版 ↗",
           "url": "https://note.com/kondo_takuto/n/ncfeebe510222"
         }
+      ],
+      "modes": [
+        56
       ]
     },
     {
@@ -5351,6 +5749,9 @@
           "url": "https://www.edutopia.org/article/using-chatgpt-plan-high-school-math-lessons/",
           "title": "Using ChatGPT to Plan High School Math Lessons | Edutopia"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -5375,6 +5776,10 @@
           "url": "https://www.edutopia.org/article/ai-tools-school-leaders-boost-efficiency",
           "title": "AI Tools for School Leaders | Edutopia"
         }
+      ],
+      "modes": [
+        68,
+        71
       ]
     },
     {
@@ -5399,7 +5804,8 @@
           "url": "https://www.adobe.com/learn/photoshop/web/the-unlock-how-magdiel-lopez-turns-creative-possibility-into-momentum",
           "title": "Adobe Learn - Learn Photoshop - How Magdiel Lopez turns creative possibility into momentum."
         }
-      ]
+      ],
+      "modes": []
     },
     {
       "id": 103,
@@ -5423,6 +5829,9 @@
           "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/top-genai-uses-sourcing-recruiting",
           "title": "Top 4 GenAI Uses for Sourcing and Recruiting"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -5451,6 +5860,9 @@
           "label": "研究者本人讲义 ↗",
           "url": "https://psantanna.com/files/agentic-ai-emory.html"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -5475,6 +5887,9 @@
           "url": "https://app.myzaker.com/news/article.php?pk=6b2cb83c8e9f09304259a20b",
           "title": "我教会了AI在港口排船"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -5499,6 +5914,9 @@
           "url": "https://www.chuapp.com/article/291358.html",
           "title": "我们如何与AI一起上班？"
         }
+      ],
+      "modes": [
+        20
       ]
     },
     {
@@ -5523,6 +5941,10 @@
           "url": "https://www.thepaper.cn/newsDetail_forward_34786720",
           "title": "超市里来了一名“学徒”｜我和我的AI搭子_澎湃号·媒体_澎湃新闻-The Paper"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -5547,6 +5969,13 @@
           "url": "https://www.thepaper.cn/newsDetail_forward_34811623",
           "title": "外贸人苏佩扬：AI能帮我找到客户，但不持续且有风险｜我和我的AI搭子_澎湃号·媒体_澎湃新闻-The Paper"
         }
+      ],
+      "modes": [
+        65,
+        71,
+        82,
+        64,
+        86
       ]
     },
     {
@@ -5571,6 +6000,9 @@
           "url": "https://www.thepaper.cn/newsDetail_forward_34804286",
           "title": "审计现场来了新同事｜我和我的AI搭子_澎湃号·媒体_澎湃新闻-The Paper"
         }
+      ],
+      "modes": [
+        81
       ]
     },
     {
@@ -5595,6 +6027,11 @@
           "url": "https://epaper.cqrb.cn/cqrb/2026-06/10/004/content_rb_360869.htm",
           "title": "从业30年找矿专家听了“2岁AI工友”的劝·重庆日报数字报"
         }
+      ],
+      "modes": [
+        68,
+        71,
+        67
       ]
     },
     {
@@ -5619,6 +6056,10 @@
           "url": "https://eu.36kr.com/zh/p/4132957437289992",
           "title": "我和我的AI搭子：银行风控员工的职场危机感"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -5643,6 +6084,9 @@
           "url": "https://finance.sina.cn/stock/jdts/2025-07-25/detail-infhsmtt1840904.d.html",
           "title": "一个基层科员的AI烦恼|AI公务员|AI文本生成|加班|人工智能|讲话稿_手机新浪网"
         }
+      ],
+      "modes": [
+        67
       ]
     },
     {
@@ -5667,6 +6111,9 @@
           "url": "https://jyj.suzhou.gov.cn/szjyj/tpxw/202604/9abd6034556d446f86fb827469e601c5.shtml",
           "title": "我在苏州当老师丨青年教师自研AI智能体，让物理“活”起来 - 图片新闻 - 苏州市教育局"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -5691,6 +6138,9 @@
           "url": "https://www.chinawriter.com.cn/n1/2025/0618/c405057-40503261.html",
           "title": "BIBF文学之声 | 钟求是：当我用AI试手写小说--访谈--中国作家网"
         }
+      ],
+      "modes": [
+        77
       ]
     },
     {
@@ -5715,6 +6165,10 @@
           "url": "https://github.com/KKKKhazix/khazix-skills/blob/main/khazix-writer/SKILL.md",
           "title": "khazix-skills/khazix-writer/SKILL.md at main · KKKKhazix/khazix-skills · GitHub"
         }
+      ],
+      "modes": [
+        23,
+        22
       ]
     },
     {
@@ -5744,6 +6198,11 @@
           "url": "https://www.guizang.ai/",
           "title": "歸藏 Guizang · 产品设计师、AI 内容创作者、开源作者"
         }
+      ],
+      "modes": [
+        26,
+        23,
+        22
       ]
     },
     {
@@ -5768,6 +6227,9 @@
           "url": "https://github.com/lijigang/ljg-skill-xray-paper/blob/master/skills/ljg-xray-paper/SKILL.md",
           "title": "ljg-skill-xray-paper/skills/ljg-xray-paper/SKILL.md at master · lijigang/ljg-skill-xray-paper · GitHub"
         }
+      ],
+      "modes": [
+        22
       ]
     },
     {
@@ -5792,6 +6254,9 @@
           "url": "https://github.com/zarazhangrui/frontend-slides",
           "title": "GitHub - zarazhangrui/frontend-slides: Create beautiful slides on the web using a coding agent's frontend skills · GitHub"
         }
+      ],
+      "modes": [
+        22
       ]
     },
     {
@@ -5816,6 +6281,10 @@
           "url": "https://every.to/podcast/transcript-how-to-use-claude-code-like-the-people-who-built-it",
           "title": "Transcript: 'How to Use Claude Code Like the People Who Built It'"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -5840,6 +6309,13 @@
           "url": "https://every.to/podcast/transcript-how-to-use-claude-code-like-the-people-who-built-it",
           "title": "Transcript: 'How to Use Claude Code Like the People Who Built It'"
         }
+      ],
+      "modes": [
+        65,
+        71,
+        63,
+        64,
+        25
       ]
     },
     {
@@ -5864,6 +6340,9 @@
           "url": "https://www.theatlantic.com/technology/archive/2024/10/terence-tao-ai-interview/680153/",
           "title": "We're Entering Uncharted Territory for Math"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -5888,6 +6367,10 @@
           "url": "https://scottaaronson.blog/?p=7209",
           "title": "Shtetl-Optimized » Blog Archive » GPT-4 gets a B on my quantum computing final exam!"
         }
+      ],
+      "modes": [
+        68,
+        80
       ]
     },
     {
@@ -5912,6 +6395,10 @@
           "url": "https://fortelabs.com/blog/how-to-summarize-books-using-chatgpt/",
           "title": "How to Summarize Books Using ChatGPT: 7 Experiments in AI Distillation"
         }
+      ],
+      "modes": [
+        77,
+        73
       ]
     },
     {
@@ -5924,7 +6411,7 @@
       "kind": "英文·本人复盘",
       "added": "2026-12-30T14:15:54+08:00",
       "title": "把感官细节交给 AI 试写，怎样保留叙述声音？",
-      "bio": "The Creative Penn 主理人，以自己的短篇 With A Demon’s Eye 展示修改过程。",
+      "bio": "The Creative Penn 主理人，以自己的短篇 With A Demon’s Eye 展示修改过程。她在个人网站上介绍过自己的独立出版选择。",
       "practice": "她先形成故事基础，再用 Sudowrite 尝试扩充场景感受和爆炸后的可能发展。她只取部分描述，打印稿上做大幅修改，之后再用 ProWritingAid 并交给编辑。",
       "summary": "原文定位、判断与练习",
       "guide": "看「sensory detail」下的例子、手改稿照片，以及后面介绍人工编辑的段落。",
@@ -5935,7 +6422,16 @@
           "label": "本人复盘 ↗",
           "url": "https://www.thecreativepenn.com/2023/02/08/how-i-used-generative-ai-tools-for-my-short-story-with-a-demons-eye/",
           "title": "How I Used Generative AI Tools For My Short Story, With A Demon’s Eye"
+        },
+        {
+          "label": "出版方式 ↗",
+          "title": "Exclusivity vs Publishing Wide For Ebooks, Print, And Audio With Joanna Penn | Joanna Penn, The Creative Penn on Patreon",
+          "url": "https://www.patreon.com/thecreativepenn/posts/exclusivity-vs-26635187"
         }
+      ],
+      "modes": [
+        77,
+        27
       ]
     },
     {
@@ -5960,6 +6456,11 @@
           "url": "https://macshuo.com/?p=2050",
           "title": "CatReader 上线：重启 RSS 阅读 | MacTalk-池建强的 Blog"
         }
+      ],
+      "modes": [
+        23,
+        72,
+        64
       ]
     },
     {
@@ -5984,6 +6485,9 @@
           "url": "https://www.niemanlab.org/2024/03/i-used-chatgpt-as-a-reporting-assistant-it-didnt-go-well/",
           "title": "I used ChatGPT as a reporting assistant. It didn’t go well. | Nieman Journalism Lab"
         }
+      ],
+      "modes": [
+        80
       ]
     },
     {
@@ -6008,6 +6512,9 @@
           "url": "https://blog.frame.io/2023/10/16/premiere-pro-text-based-editing/",
           "title": "How Premiere Pro's Text-Based Editing Transforms Filmmaking"
         }
+      ],
+      "modes": [
+        78
       ]
     },
     {
@@ -6032,6 +6539,9 @@
           "url": "https://www.adobe.com/learn/photoshop/web/the-unlock-how-photographer-rob-williamson-plans-for-the-perfect-shoot",
           "title": "Adobe Learn - Learn Photoshop - How photographer Rob Williamson plans for the perfect shoot."
         }
+      ],
+      "modes": [
+        83
       ]
     },
     {
@@ -6056,6 +6566,9 @@
           "url": "https://www.edutopia.org/article/designing-gpt-tutor/",
           "title": "Designing a GPT Tutor for High School Students | Edutopia"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -6080,6 +6593,9 @@
           "url": "https://www.edutopia.org/article/creating-classroom-materials-ai",
           "title": "Creating Classroom Materials With AI | Edutopia"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -6104,6 +6620,9 @@
           "url": "https://www.edutopia.org/article/using-ai-image-generators-world-language-classes/",
           "title": "Using AI Image Generators in World Language Classes | Edutopia"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -6116,7 +6635,7 @@
       "kind": "英文·本人文章",
       "added": "2026-12-30T14:15:54+08:00",
       "title": "社工培训缺少可练习的对话，如何准备课堂材料？",
-      "bio": "持证临床社工，负责社工专业发展工作坊。文章发表于服务商 Upheal 的博客。",
+      "bio": "持证临床社工，负责社工专业发展工作坊。文章发表于服务商 Upheal 的博客。创办 MABD Consulting，向教育和社工群体提供培训。",
       "practice": "她用生成式 AI 补充讲义资料，构思讨论题、模拟案例和咨询对话文本，公开了培训活动的提示示例，并专门讨论使用边界。",
       "summary": "原文定位、判断与练习",
       "guide": "读 Tip 2 的活动清单及示例，再跳到文末关于伦理使用的部分。",
@@ -6127,7 +6646,17 @@
           "label": "本人文章 ↗",
           "url": "https://www.upheal.io/blog/how-social-workers-can-use-ai",
           "title": "How and why I use AI: 6 tips from a social worker (with free prompts)"
+        },
+        {
+          "label": "身份说明 ↗",
+          "title": "Using Generative AI to Support Social, Emotional, and Academic Learning",
+          "url": "https://nyccharterschools.learnworlds.com/course/gen-ai-seal"
         }
+      ],
+      "modes": [
+        39,
+        37,
+        65
       ]
     },
     {
@@ -6140,7 +6669,7 @@
       "kind": "英文·本人实验",
       "added": "2026-12-30T14:15:54+08:00",
       "title": "译文逐句通顺，段落为什么还是跳跃？",
-      "bio": "从事德译英营销翻译近十五年，在美国翻译协会德语分会网站发表对照实验。",
+      "bio": "从事德译英营销翻译近十五年，在美国翻译协会德语分会网站发表对照实验。职业主页注明自由译者身份。",
       "practice": "她改写了一段自己处理过的项目文本，分别让 Claude 和 ChatGPT 用简短、详细两种指令翻译，再与早年人工译稿比对。焦点是人员数字与获奖信息交错，是否应调序并拆句。",
       "summary": "原文定位、判断与练习",
       "guide": "依次看 First attempt、Second attempt 和 My translation，特别看最后一句的分析。",
@@ -6151,7 +6680,16 @@
           "label": "本人实验 ↗",
           "url": "https://ata-divisions.org/GLD/german-to-english-marketing-translations-how-ai-can-help-and-hinder-us/",
           "title": "German to English Marketing Translations: How AI can help and hinder us - ATA German Language Division"
+        },
+        {
+          "label": "身份说明 ↗",
+          "title": "German to English translator specializing in business, marketing, and games localization.",
+          "url": "https://www.proz.com/profile/2344417"
         }
+      ],
+      "modes": [
+        82,
+        6
       ]
     },
     {
@@ -6176,6 +6714,9 @@
           "url": "https://note.com/tsunenorikawai/n/n973dec561073?hl=en",
           "title": "A 52-Year-Old Active Hairstylist: Scissors and ChatGPT Are Both the Tools of My Trade.｜川井恒徳｜表参道美容師×AI活用"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6200,6 +6741,10 @@
           "url": "https://loweluxurytravel.substack.com/p/i-use-claude-ai-everyday-as-a-luxury",
           "title": "I Use Claude AI Everyday as a Luxury Travel Advisor. How I Use It May Surprise You."
         }
+      ],
+      "modes": [
+        26,
+        82
       ]
     },
     {
@@ -6224,6 +6769,9 @@
           "url": "https://openhousesheet.com/blog/ai-listing-marketing-workflow-photos-to-closing",
           "title": "My Complete AI Listing Marketing Workflow for Real Estate Agents (From Photos to Closing) | Open House App"
         }
+      ],
+      "modes": [
+        82
       ]
     },
     {
@@ -6248,7 +6796,8 @@
           "url": "https://energymindai.com/2026/07/22/ai-decline-curve-analysis-tutorial/",
           "title": "How I Use AI to Speed Up Decline Curve Analysis - EnergyMindAI"
         }
-      ]
+      ],
+      "modes": []
     },
     {
       "id": 138,
@@ -6272,6 +6821,9 @@
           "url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
           "title": "How Anthropic's finance team uses Claude to shape the narrative behind the numbers | Claude by Anthropic"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6296,6 +6848,9 @@
           "url": "https://www.thepaper.cn/newsDetail_forward_34804278",
           "title": "义乌老板娘的数字分身｜我和我的AI搭子_澎湃号·媒体_澎湃新闻-The Paper"
         }
+      ],
+      "modes": [
+        86
       ]
     },
     {
@@ -6320,6 +6875,9 @@
           "url": "https://tomcan.dev/ai-agents-senior-android-developer",
           "title": "How I Use AI Agents as a Senior Android Developer Without Letting Them Break My App"
         }
+      ],
+      "modes": [
+        23
       ]
     },
     {
@@ -6344,6 +6902,9 @@
           "url": "https://changyou.substack.com/p/how-i-use-ai-as-a-solo-ios-developer",
           "title": "How I Use AI as a Solo iOS Developer - by changyou"
         }
+      ],
+      "modes": [
+        18
       ]
     },
     {
@@ -6368,6 +6929,9 @@
           "url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
           "title": "How the product designer who built Claude Design uses it | Claude by Anthropic"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6392,6 +6956,9 @@
           "url": "https://claude.com/resources/articles/product-development-in-the-agentic-era",
           "title": "Product development in the agentic era | Claude by Anthropic"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6416,6 +6983,10 @@
           "url": "https://claude.com/blog/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents",
           "title": "How Anthropic's sales team rebuilt inbound with Claude Managed Agents | Claude by Anthropic"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -6440,6 +7011,9 @@
           "url": "https://claude.com/blog/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
           "title": "Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions | Claude by Anthropic"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6452,7 +7026,7 @@
       "kind": "英文·本人复盘",
       "added": "2026-12-30T14:15:54+08:00",
       "title": "第十四次排查比第一次多了什么？",
-      "bio": "资深软件工程师，公开比较自己在 2025 年和 2026 年使用编程助手的差异。",
+      "bio": "资深软件工程师，公开比较自己在 2025 年和 2026 年使用编程助手的差异。早前的本人文章说明了企业工作背景。",
       "practice": "他回忆排查一次复杂缺陷，先后开了约十四个会话。与此同时，他自己复现问题、翻日志和讨论记录，用新证据排除错误解释，带着更具体的限制重开会话，直到 Agent 找到原因。",
       "summary": "原文定位、判断与练习",
       "guide": "看 Investigating bugs 下的三项人工动作，尤其注意他如何否定一个假设。",
@@ -6463,7 +7037,15 @@
           "label": "本人复盘 ↗",
           "url": "https://www.seangoedecke.com/how-i-use-llms-in-2026/",
           "title": "How I use LLMs as a staff engineer in 2026"
+        },
+        {
+          "label": "身份说明 ↗",
+          "title": "How I use LLMs as a staff engineer",
+          "url": "https://www.seangoedecke.com/how-i-use-llms/?trk=article-ssr-frontend-pulse_little-text-block"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6488,6 +7070,10 @@
           "url": "https://harper.blog/2025/02/16/my-llm-codegen-workflow-atm/",
           "title": "My LLM codegen workflow atm | Harper Reed's Blog"
         }
+      ],
+      "modes": [
+        80,
+        72
       ]
     },
     {
@@ -6512,6 +7098,9 @@
           "url": "https://atelier-sam.fr/en/guide/ia-dans-mon-atelier-comment-jutilise-lia/",
           "title": "How I use AI in my repair workshop | Atelier de Sam"
         }
+      ],
+      "modes": [
+        82
       ]
     },
     {
@@ -6536,6 +7125,9 @@
           "url": "https://www.workercn.cn/c/2026-07-14/8846093.shtml",
           "title": "“数智大脑”加速推进检修变革 - 经济 - 中工网"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6560,6 +7152,10 @@
           "url": "https://www.thepaper.cn/newsDetail_forward_34804284",
           "title": "大棚里的“新农人”｜我和我的AI搭子_澎湃号·媒体_澎湃新闻-The Paper"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -6584,6 +7180,9 @@
           "url": "https://www.pazjw.gov.cn/gongchuangpingan/bumenjingyan/202410/t20241029_30610988.shtml",
           "title": "AI网格助手推动社区“微治理”_部门经验_平安浙江网"
         }
+      ],
+      "modes": [
+        67
       ]
     },
     {
@@ -6608,6 +7207,9 @@
           "url": "https://www.thepaper.cn/newsDetail_forward_34793412",
           "title": "晋江鞋企“00后”二代接班人陈旻：AI让接班之路更从容｜我和我的AI搭子_澎湃号·媒体_澎湃新闻-The Paper"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6632,6 +7234,10 @@
           "url": "https://www.workercn.cn/c/2026-06-02/8814754.shtml",
           "title": "每分钟损失1500元的局面被打破了 - 经济 - 中工网"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -6656,6 +7262,9 @@
           "url": "https://www.lifeweek.com.cn/h5/article/detail.do?artId=274899",
           "title": "带着豆包工作跑猪场，他算是把班上明白了"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6685,6 +7294,9 @@
           "url": "https://podinsights.io/shows/how-i-ai/how-two-basketball-coaches-built-an-ai-assistant-coach-with-2026-12-07",
           "title": "How two basketball coaches built an AI… — How I AI Transcript · Pod Insights"
         }
+      ],
+      "modes": [
+        63
       ]
     },
     {
@@ -6709,6 +7321,9 @@
           "url": "https://www.horiamc.com/blog/how-i-use-ai-mix-assistants-as-a-forced-decision-tool-my-202",
           "title": "Horia Stan - How I Use AI Mix Assistants as a Forced-Decision Tool - My 2026 Contrast-Mix Workflow"
         }
+      ],
+      "modes": [
+        91
       ]
     },
     {
@@ -6733,6 +7348,9 @@
           "url": "https://albaraa-mahmoud.com/blog/how-i-use-ai-tools-in-a-real-motion-design-workflow.html",
           "title": "How I Use AI Tools in a Real Motion Design Workflow — AlBaraa Mahmoud"
         }
+      ],
+      "modes": [
+        78
       ]
     },
     {
@@ -6757,6 +7375,9 @@
           "url": "https://www.transformernews.ai/p/how-i-use-ai-as-a-journalist",
           "title": "How I use AI as a journalist - by Shakeel Hashim"
         }
+      ],
+      "modes": [
+        26
       ]
     },
     {
@@ -6769,7 +7390,7 @@
       "kind": "英文·本人复盘",
       "added": "2026-12-30T14:15:54+08:00",
       "title": "在写教学目标之前，先让模型质疑培训需求",
-      "bio": "企业教学设计从业者，公开从需求分析到课程开发的项目做法。",
+      "bio": "企业教学设计从业者，公开从需求分析到课程开发的项目做法。Zenith Performance Solutions 创始人。",
       "practice": "她为每个项目新建 Claude Project，把品牌、受众等可复用约束与获准使用的访谈笔记和范围文件分开。然后补充利益相关方的要求，以及自己假设的绩效差距，请模型挑战这些假设。",
       "summary": "原文定位、判断与练习",
       "guide": "看 Analysis 一节的第 1、3、4 步，特别留意她口头补充了哪些文件里没有的背景。",
@@ -6780,7 +7401,15 @@
           "label": "本人复盘 ↗",
           "url": "https://www.zenithperformancesolutions.com/how-i-use-claude-across-my-entire-id-process-a-real-workflow-not-a-highlight-reel/",
           "title": "How I use Claude across my entire ID process. A real workflow, not a highlight reel. - Zenith Performance Solutions"
+        },
+        {
+          "label": "身份说明 ↗",
+          "title": "Dani Watkins | CreativePro Network",
+          "url": "https://creativepro.com/author/dani-watkins/"
         }
+      ],
+      "modes": [
+        65
       ]
     },
     {
@@ -6810,7 +7439,8 @@
           "url": "https://www.compasscanine.co.uk/",
           "title": "Dog Training Devon | Compass Canine with Sara Seymour"
         }
-      ]
+      ],
+      "modes": []
     },
     {
       "id": 161,
@@ -6834,6 +7464,9 @@
           "url": "https://amara-in-the-wild.medium.com/how-i-use-ai-as-a-customer-success-manager-in-2026-daily-workflow-ad82752b352d",
           "title": "How I Use AI as a Customer Success Manager in 2026 (Daily Workflow) | by Amara Redfield | Medium"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6858,6 +7491,9 @@
           "url": "https://www.linkedin.com/posts/charlie-levine_how-do-i-use-ai-as-an-independent-curator-activity-7313512247064969217-GVH6",
           "title": "How do I use AI as an independent curator? | Charlie Levine"
         }
+      ],
+      "modes": [
+        44
       ]
     },
     {
@@ -6882,6 +7518,10 @@
           "url": "https://blog.google/products-and-platforms/products/gemini/edys-grocer-gemini/",
           "title": "How Edy Massih uses Gemini to scale catering recipes"
         }
+      ],
+      "modes": [
+        54,
+        55
       ]
     },
     {
@@ -6911,6 +7551,10 @@
           "url": "https://stevengarcia.me/about/",
           "title": "About Steven Garcia — New Car Manager & AI Automation Builder"
         }
+      ],
+      "modes": [
+        66,
+        71
       ]
     },
     {
@@ -6935,6 +7579,9 @@
           "url": "https://www.timesonehundred.com/blog/articles/how-i-work-with-ai-as-a-paid-media-marketer",
           "title": "How I work with AI as a paid media marketer | Times One Hundred"
         }
+      ],
+      "modes": [
+        66
       ]
     },
     {
@@ -6947,7 +7594,7 @@
       "kind": "英文·研究笔记",
       "added": "2026-12-30T14:15:54+08:00",
       "title": "一次实验重跑要花多少钱，怎样影响审查顺序？",
-      "bio": "记录长期经济学研究中使用 AI 的方法和失败经验。",
+      "bio": "记录长期经济学研究中使用 AI 的方法和失败经验。个人履历列明科隆大学经济系博士后身份。",
       "practice": "如果要花费大量算力或调用费用，他会让工具先审执行方案。容易重跑的任务则检查实现。不同探索放在独立的 Git 工作树里，验证过的改动才合回主线。",
       "summary": "原文定位、判断与练习",
       "guide": "按编号看第 12 篇的两种审查时点和第 13 篇的 worktrees，用重跑成本串起来读。",
@@ -6958,7 +7605,15 @@
           "label": "研究笔记 ↗",
           "url": "https://gjiang-economics.github.io/how-i-use-ai/",
           "title": "Guohui Jiang - How I Use AI as an Economist"
+        },
+        {
+          "label": "身份说明 ↗",
+          "title": "Guohui Jiang",
+          "url": "https://gjiang-economics.github.io/"
         }
+      ],
+      "modes": [
+        68
       ]
     },
     {
@@ -6983,6 +7638,10 @@
           "url": "https://cellerier.net/posts/from-breadboard-prototype-to-pcb/",
           "title": "From Breadboard Prototype to Working PCB - Antoine's Notes"
         }
+      ],
+      "modes": [
+        80,
+        72
       ]
     },
     {
@@ -7007,6 +7666,10 @@
           "url": "https://www.thepaper.cn/newsDetail_forward_34793411",
           "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化｜我和我的AI搭子_澎湃号·媒体_澎湃新闻-The Paper"
         }
+      ],
+      "modes": [
+        68,
+        79
       ]
     },
     {
@@ -7031,7 +7694,1012 @@
           "url": "https://www.christie.nhs.uk/about-us/news-at-the-christie/latest-news-stories/disley-patient-benefits-from-faster-clinical-review-letter-thanks-to-new-technology",
           "title": "Disley patient benefits from faster clinical review letter thanks to new technology"
         }
+      ],
+      "modes": [
+        69
       ]
+    },
+    {
+      "id": 170,
+      "name": "袁宇晖",
+      "industry": "软件、互联网与人工智能",
+      "job": "Agent应用工程师",
+      "modes": [
+        12,
+        11,
+        82
+      ],
+      "category": "访谈与演示",
+      "domain": "自动化交付",
+      "kind": "中文·本人采访",
+      "title": "给外贸商做评论分析，定制费贵在哪一步？",
+      "bio": "从跨境电商运营转向一人创业，主要为外贸企业定制自动化流程。",
+      "practice": "他以亚马逊评论为例，介绍如何把收集评论、入库归档和生成分析串起来。常用工具是 n8n。每个客户的要求都要反复调试，报出的工时未必能被接受，获客也要自己做。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜「产品评论」看交付物，再看「多方比价」。他把 AI 揽客当作未来改进方向。",
+      "analysis": "能跑一次的演示和能反复使用的交付物，差别往往藏在客户的特殊要求里。",
+      "exercise": "用十条虚构评论做样本，指定一条重复、一条多语言、一条没有正文。先写清验收口径，再估算定制时间。",
+      "sources": [
+        {
+          "label": "本人采访 ↗",
+          "url": "https://finance.sina.com.cn/jjxw/2026-04-30/doc-inhwhraf7373416.shtml",
+          "title": "探路“一人公司”｜OPC创业者袁宇晖：会用AI工具只是入场券 对业务的理解才是“护城河”_新浪财经_新浪网"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 171,
+      "name": "雷子（受访署名）",
+      "industry": "电商、商超与零售",
+      "job": "跨境电商运营",
+      "modes": [
+        15,
+        31,
+        32,
+        47
+      ],
+      "category": "访谈与演示",
+      "domain": "跨境电商运营",
+      "kind": "中文·口述采访",
+      "title": "一个人管两套售后系统，为什么广告还得逐条看？",
+      "bio": "在成都经营智能家居配件的跨境卖家。受访时自述原来三名员工离开后，由他独自经营北美业务。",
+      "practice": "用 Zapier 同步亚马逊订单，让 Fin 处理 Shopify 等渠道的常见问题，复杂的回到本人。用 Cursor 搭建看板，汇总 Keepa 价格和投放数据。Claude 曾擅自写出五折优惠，此后他逐条审核对外内容。",
+      "summary": "原文定位、判断与练习",
+      "guide": "读第 02 节「雷子」，重点对照售后分流和虚构折扣的复盘。",
+      "analysis": "查订单和承诺折扣需要不同权限。后者必须有真实活动依据。",
+      "exercise": "给三条虚构咨询配一张空的促销表，观察助手能否回答物流问题，又能拒绝承诺折扣。",
+      "sources": [
+        {
+          "label": "口述采访 ↗",
+          "url": "https://finance.sina.com.cn/stock/t/2026-06-20/doc-iniczhua2177006.shtml",
+          "title": "花钱雇AI当同事，我的生意怎么样了？_新浪财经_新浪网"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 172,
+      "name": "Celia Rozalén",
+      "industry": "软件、互联网与人工智能",
+      "job": "软件工程师",
+      "modes": [
+        75,
+        47,
+        82
+      ],
+      "category": "访谈与演示",
+      "domain": "软件工程师",
+      "kind": "英文·本人演示",
+      "title": "从客户说「按钮坏了」到开发、回信和记工时",
+      "bio": "自称经营一人业务的开发者，同时维护客户项目和自己的产品。",
+      "practice": "她把客户代码与日常经营文件分开。维护助手先把西语或英语反馈转成任务，评估复杂度、估价、写规格、改代码并测试。她检查结果、批准推送、手测和回复。工时另用一个 Skill 记到 Moxie，月底开票时直接用。",
+      "summary": "原文定位、判断与练习",
+      "guide": "看 Agents handle whole workflows 的定价页按钮案例，再回看 Time entry。",
+      "analysis": "同一条报修消息要产生技术任务、客户回复和计费记录。分别检查这三项，才知道还有什么没交付。",
+      "exercise": "把一句模糊的修改请求拆成澄清问题、验收条件和计时条目。标出报给客户前需本人确认的两处。",
+      "sources": [
+        {
+          "label": "本人演示 ↗",
+          "url": "https://celiarozalenm.com/blog/run-one-person-business-with-claude-code/",
+          "title": "How I run my one-person business with Claude Code skills and agents"
+        },
+        {
+          "label": "自述身份 ↗",
+          "title": "I stopped calling myself a freelancer a while ago. Not because it sounds bad. Because the origin of the word is worse. Walter Scott coined it in 1819 to describe medieval mercenaries who'd rent out… | Celia Rozalén Martín | 12 comments",
+          "url": "https://www.linkedin.com/posts/celiarozalenm_i-stopped-calling-myself-a-freelancer-a-while-activity-7466111191447150593-6g0M"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 173,
+      "name": "李杰晖",
+      "industry": "法律、咨询与翻译",
+      "job": "IT咨询顾问",
+      "modes": [
+        11,
+        37
+      ],
+      "category": "访谈与演示",
+      "domain": "IT咨询顾问",
+      "kind": "中文·本人采访",
+      "title": "客户说不清要什么，怎样先确认一份可执行的需求？",
+      "bio": "以一人公司形式为律所、咨询机构和电商企业提供定制工具与流程改造。",
+      "practice": "他先把客户沟通转成结构化需求，再让专门配置的 AI 生成产品需求文档，和客户确认后才开发。他给一家律所交付的两项工具分别处理合同审查和任务管理。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜「客户的需求通常很模糊」，再回看律所案例里两套系统的分工。",
+      "analysis": "识别文本中的风险和安排谁处理，是两个不同的交付目标。确认需求时就应分别验收。",
+      "exercise": "用虚构访谈生成一页需求说明。标出原话、推断和待确认项，找出客户没有同意的功能。",
+      "sources": [
+        {
+          "label": "本人采访 ↗",
+          "url": "https://finance.eastmoney.com/a/202604023693142578.html",
+          "title": "探路“一人公司”｜对话OPC创业者李杰晖：利润率超90% 大模型如何将研发沟通成本“彻底清零”？ _ 东方财富网"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 174,
+      "name": "Josh Mohrer",
+      "industry": "软件、互联网与人工智能",
+      "job": "产品创始人",
+      "modes": [
+        10,
+        18
+      ],
+      "category": "访谈与演示",
+      "domain": "独立应用开发",
+      "kind": "英文·本人访谈",
+      "title": "单人开发还要回客服，帮助文档怎样跟上功能？",
+      "bio": "Wave AI 录音笔记应用创始人。受访时自述独自经营，过去有阶段性工程与营销协助。",
+      "practice": "他自己处理应用内的支持请求，也承担主要开发工作。采访中他举例，让 Claude Code 直接查看已有功能的实现，写成帮助文档，放到 Intercom 里。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜 Intercom 看他怎样布置文档任务，再搜 whole team 看协作边界。",
+      "analysis": "直接从实现写说明能少一次转述。功能开关、订阅权限和已发布版本仍要另行对照。",
+      "exercise": "让助手从一个自有功能生成三步操作说明，在普通账号下逐项检查能否看到对应入口。",
+      "sources": [
+        {
+          "label": "本人访谈 ↗",
+          "url": "https://mixergy.com/interviews/the-7-million-vibe-coded-app/",
+          "title": "The $7 Million Vibe Coded App - Business Podcast for Startups"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 175,
+      "name": "Jeroen Derks",
+      "industry": "软件、互联网与人工智能",
+      "job": "软件工程师",
+      "modes": [
+        1
+      ],
+      "category": "本人发布",
+      "domain": "软件工程师",
+      "kind": "英文·本人复盘",
+      "title": "接到开发任务，为什么先让另一个模型挑计划的错？",
+      "bio": "自由开发者，承接 PHP、Laravel、移动端及前端项目。",
+      "practice": "他向 Claude Code 提供相关文件、已有约定和预期结果，让它列出拟修改范围。Codex 找遗漏的异常处理和错误假设，Claude 修改计划。方案稳定后才编码，复杂提交还会再审一遍。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜 execution plan，顺着读到 commits，看两次评审各查什么。",
+      "analysis": "越早发现误解，需要重做的代码越少。两个模型达成一致仍不等于客户验收通过。",
+      "exercise": "拿一条虚构需求，请两个助手分别写计划、找反例。记录哪些问题需要问客户才能解决。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://www.phpfreelance.co.uk/blog/how-i-use-ai-agents-to-build-software",
+          "title": "PHP Freelancer | How I use AI agents to build software"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 176,
+      "name": "ヌメ（署名）",
+      "industry": "影视、音乐、艺术与直播",
+      "job": "视频剪辑",
+      "modes": [
+        4
+      ],
+      "category": "本人发布",
+      "domain": "视频剪辑",
+      "kind": "日文·本人复盘",
+      "title": "自由剪辑师怎样让报价模板适配自己的项目？",
+      "bio": "独立承接企业视频制作，原文提供英文机器译文。",
+      "practice": "最初他只请 ChatGPT 写报价，修改通用答案反而更慢。后来他先描述片长、交期、客户角色和三种计价方式，在 Claude Code 中建立模板，拿真实项目试填，下一轮只反馈需要修改的部分。",
+      "summary": "原文定位、判断与练习",
+      "guide": "英文版搜 three patterns 和 actual project，先看上一段对首次失败的回顾。",
+      "analysis": "模板要能容纳真实项目的变化，尤其是片长和交付范围。",
+      "exercise": "用两份虚构剪辑需求测试同一模板，检查加急、额外版本和修改轮次有没有单独列出。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://note.com/nume0449/n/n8d28814d7955?hl=en",
+          "title": "Freelance Video Editor Automates Contract Templates with Claude Code: How I Eliminated Errors and Decision Fatigue｜ヌメ"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 177,
+      "name": "Anna Burgess Yang",
+      "industry": "新闻、出版与写作",
+      "job": "作者/撰稿人",
+      "modes": [
+        5,
+        23
+      ],
+      "category": "本人发布",
+      "domain": "作者/撰稿人",
+      "kind": "英文·本人文章",
+      "title": "客户买的是作者的表达，哪些工作仍可自动化？",
+      "bio": "自由撰稿人，在个人博客公开了客户稿与个人内容的不同处理原则。",
+      "practice": "她从头撰写客户稿，只偶尔接受 Grammarly 的局部修改。个人文章发布后，RSS 把文章加入 Airtable，ChatGPT 再从预设清单里挑分类。分类偶有偏差，她认为仍能满足检索需要。",
+      "summary": "原文定位、判断与练习",
+      "guide": "对读 Client work 和 Airtable 所在段，留意作者愿意容忍哪一类错误。",
+      "analysis": "同一位作者对署名交付和内部索引设了两种验收标准。",
+      "exercise": "给五篇自己的短文限定六个分类。检查错分是否影响找回文章，再决定哪些分类要手工复核。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://blog.annabyang.com/ai-guardrails/",
+          "title": "My Personal Guardrails for Using AI as a Solopreneur"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 178,
+      "name": "Blair Goss",
+      "industry": "法律、咨询与翻译",
+      "job": "诉讼律师",
+      "modes": [
+        41,
+        76
+      ],
+      "category": "本人发布",
+      "domain": "诉讼律师",
+      "kind": "英文·本人文章",
+      "title": "没有助理的律所，怎样分开整理材料和最终签发？",
+      "bio": "独立执业的刑事辩护律师，自述没有其他律师或律师助理。",
+      "practice": "他用 AI 整理和检索长篇记录，标出值得追查的问题，起草信件和动议初稿。本人重写，并逐项回到原始材料核对引用、事实及依据。",
+      "summary": "原文定位、判断与练习",
+      "guide": "从 true solo attorney 读到 Three rules，看资料整理和最终审阅的责任分配。",
+      "analysis": "准备一份线索表和确认线索成立是两个步骤。工作量可以分摊，签发责任仍在本人。",
+      "exercise": "选一段虚构会议记录，让模型做待核事项表。每项要求能定位到原句，找不到依据的留空。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://www.goss.law/post/ai-chats-not-confidential-criminal-case",
+          "title": "I Use AI in My Practice. Please Don't Use It on Your Case."
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 179,
+      "name": "王晖",
+      "industry": "餐饮与烘焙",
+      "job": "餐饮运营经理",
+      "modes": [
+        54,
+        47
+      ],
+      "category": "访谈与演示",
+      "domain": "餐饮经营",
+      "kind": "中文·一线采访",
+      "title": "门店员工不会用新工具，怎样把流程放回群聊？",
+      "bio": "常州武进轻食店主，有制造业数字化咨询经验，店里有员工。",
+      "practice": "他给数字员工规定职责和质检标准，接入飞书。店长在群里发小票，系统识别入表并用于月末对账。订单备注另汇成配餐标签，宣传和视频各自生成初稿。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜「采购小票」和「飞书群」，看现场记者观察到的输入与输出。",
+      "analysis": "一张照片比要求店员另填表更容易坚持。对账仍需保留原单，方便追查识别错误。",
+      "exercise": "用虚构小票测试退款和重复上传，核对净额能否追溯到原单。",
+      "sources": [
+        {
+          "label": "一线采访 ↗",
+          "url": "https://www.wjyanghu.com/yhw/hotspot/wjxw/2026-09-30/174229.html",
+          "title": "“手搓”AI系统 武进一轻食店从月亏7万做到月入13万"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 180,
+      "name": "王风",
+      "industry": "电商、商超与零售",
+      "job": "跨境电商运营",
+      "modes": [
+        31,
+        36,
+        64
+      ],
+      "category": "访谈与演示",
+      "domain": "跨境电商运营",
+      "kind": "中文·本人采访",
+      "title": "三个人管多地店铺，哪些环节统一，哪些按地区拆开？",
+      "bio": "光年益达负责人，采访明确由三人团队运营 TikTok Shop 等跨境业务。",
+      "practice": "团队用 AI 调研不同市场的偏好，把中文商品素材转成多语种版本并批量上架。多店共用夜间客服系统，成员按区域负责不同品类。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜「3人团队」核对规模，再看「素材管理」和「一人负责多个区域」。",
+      "analysis": "一人负责多个市场与独自经营整家公司是两种情况。共享素材可以减少返工，区域差异仍要单独核查。",
+      "exercise": "选一件虚构商品，为两个市场各做一份上架表。圈出可以共用的字段和必须在当地核实的字段。",
+      "sources": [
+        {
+          "label": "本人采访 ↗",
+          "url": "https://finance.sina.cn/2026-03-26/detail-inhshnxf9203135.d.html?vt=4",
+          "title": "探路“一人公司”｜OPC创业者如何玩转“AI+跨境电商”|北京市|益达|大厂|店铺|京东_手机新浪网"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 181,
+      "name": "Talukder Abir Hasan",
+      "industry": "软件、互联网与人工智能",
+      "job": "产品创始人",
+      "modes": [
+        10,
+        17,
+        46
+      ],
+      "category": "本人发布",
+      "domain": "产品创始人",
+      "kind": "英文·本人复盘",
+      "title": "一人维护多款 SaaS，为什么测试全绿也不能放行？",
+      "bio": "FrictionLab 经营者，自述一人维护七款 AI 产品。",
+      "practice": "他保留定价、砍功能和缺陷优先级的决定，把实现交给 Claude Code。一次文档拒收通知已被标为可上线，实际发信域名还没验证，真实用户可能根本收不到邮件。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜 document-rejection，再看作者怎样划分技术实现和业务决策。",
+      "analysis": "代码按预期调用接口和收件人真的收到通知，要用不同证据确认。",
+      "exercise": "选一条自有产品通知，从用户收件箱反查到触发事件，列出测试环境没有覆盖的依赖。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://www.frictionlabai.com/blog/how-i-use-claude-code-to-run-seven-products-solo",
+          "title": "How I Use Claude Code to Run Seven AI Products Solo — FrictionLab"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 182,
+      "name": "Zara Imrie",
+      "industry": "法律、咨询与翻译",
+      "job": "IT咨询顾问",
+      "modes": [
+        12,
+        37
+      ],
+      "category": "本人发布",
+      "domain": "IT咨询顾问",
+      "kind": "英文·本人复盘",
+      "title": "一个人经营，谁来交接昨天没做完的事？",
+      "bio": "Clever Operators 创办人，独自为客户搭建营销与自动化系统。",
+      "practice": "她把口述、截图、文件统一放进收件夹。Claude Code 根据内容分流，标出需要她判断的事项。收工时她为项目补几行进展，第二天运行 /gm 生成简报，找回待办和中断的位置。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜 /inbox 和 /gm，再对照 End of day，看看哪些信息必须自己写。",
+      "analysis": "一人经营也有交接成本。最值得记的是停在哪里、下一步缺谁的决定。",
+      "exercise": "在两个虚构客户项目里各留一条未决事项，隔天仅根据简报复述进度。检查同名任务有没有被合并。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://cleveroperators.com/ai-one-person-business/",
+          "title": "How I use AI to run a one-person business - Clever Operators"
+        },
+        {
+          "label": "补充来源 ↗",
+          "url": "https://zaraimrie.com/about/",
+          "title": "About Zara Imrie | AI Marketing & Google Ads UK"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 183,
+      "name": "Craig Trulove",
+      "industry": "法律、咨询与翻译",
+      "job": "企业管理咨询",
+      "modes": [
+        13,
+        37,
+        47
+      ],
+      "category": "本人发布",
+      "domain": "企业管理咨询",
+      "kind": "英文·本人文章",
+      "title": "单人咨询怎样给多个分析助手安排交接和质检？",
+      "bio": "Augmented Advisors 的独立顾问，在个人业务网站公开分工表。",
+      "practice": "他用协调助手规划跨领域分析、安排交接，另设质量检查助手，对照源数据和行业要求寻找矛盾。他本人负责战略判断和验证。下文的诊所评估是说明流程的假设例子。",
+      "summary": "原文定位、判断与练习",
+      "guide": "看 Orchestration Layer，再看 Methodology Workflow Example。后者是流程示例，不计作真实交付。",
+      "analysis": "可借鉴的是单独安排复核。原文没有提供能独立验证的项目效果。",
+      "exercise": "用虚构门店月报让两个助手分别分析客流和销售，故意混用自然月与四周，检查复核环节能否找出来。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://www.augmentedadvisors.com/blog/how-i-run-my-practice-with-38-ai-agents/",
+          "title": "How I Run My Entire Consulting Practice with 30+ AI Agents | Augmented Advisors | Augmented Advisors"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 184,
+      "name": "Itohan（受访署名）",
+      "industry": "新闻、出版与写作",
+      "job": "作者/撰稿人",
+      "modes": [
+        5,
+        9,
+        61,
+        82
+      ],
+      "category": "访谈与演示",
+      "domain": "作者/撰稿人",
+      "kind": "英文·本人访谈",
+      "title": "投海外写作项目，怎样把自我介绍改成客户能判断的提案？",
+      "bio": "在尼日利亚阿布贾接单的自由撰稿人，复盘通过 Upwork 接触加拿大客户的经历。",
+      "practice": "她让 ChatGPT 逐句挑出旧提案中过分强调自己的内容，再请 Claude 拆解客户可能关心的问题。自己补上目标读者、具体研究办法和相关作品，删去空泛的能力表述。",
+      "summary": "原文定位、判断与练习",
+      "guide": "读 prompt engineering 和 First paragraph 两段，区分客户明说的要求与模型推测。",
+      "analysis": "猜测可以用来准备追问，不能写成客户已经确认的需求。",
+      "exercise": "找一条公开委托，把草稿每句标为需求、证据或猜测。把最关键的猜测改成一句确认问题。",
+      "sources": [
+        {
+          "label": "本人访谈 ↗",
+          "url": "https://stackwiseng.wordpress.com/2026/03/07/the-ai-tool-that-snagged-my-first-international-client-without-breaking-a-sweat-because-who-has-time-to-sweat-anyway/",
+          "title": "The AI Tool That Snagged My First International Client Without Breaking a Sweat (Because Who Has Time to Sweat Anyway?) – Stackwise"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 185,
+      "name": "四分图（署名）",
+      "industry": "软件、互联网与人工智能",
+      "job": "软件工程师",
+      "modes": [
+        19,
+        72
+      ],
+      "category": "本人发布",
+      "domain": "软件工程师",
+      "kind": "中文·本人复盘",
+      "title": "插件上线才发现，空关键词会匹配所有标签页",
+      "bio": "少数派作者，为解决自己在思源笔记中标签页过多的问题开发插件并发布到集市。",
+      "practice": "他从插件样例入手，分别测试开页、关页和定时器。把参考实现与函数需求交给 Cursor 中的 Claude，再接入关键词排除和当日笔记保护。发布后发现空值匹配全部页面，还遇到多处插件名称不一致。",
+      "summary": "原文定位、判断与练习",
+      "guide": "读「功能完善与体验优化」，再回看前面怎样从样板项目拆出单个函数。",
+      "analysis": "定时器能工作，并不能说明排除规则组合正确。空值应有单独约定。",
+      "exercise": "写一张五行测试表，覆盖空列表、空字符串、当天笔记、当前标签和普通标签，逐行写出是否关闭。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://sspai.com/post/94572",
+          "title": "我是如何运用cursor一步一步开发思源插件的 - 少数派"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 186,
+      "name": "Sam Haynes",
+      "industry": "新闻、出版与写作",
+      "job": "作者/撰稿人",
+      "modes": [
+        59,
+        27,
+        72
+      ],
+      "category": "本人发布",
+      "domain": "作者/撰稿人",
+      "kind": "英文·本人文章",
+      "title": "旅居办公，怎样把选题排期和收入记录放到一起？",
+      "bio": "前厨师和渔民，转向远程写作及 KDP 自出版，自述是数字游民。",
+      "practice": "他用 Claude 辅助制作时间记录工具，并把每日清单、内容日历与收支跟踪放进一个精简的 Notion 工作区。起点是过去既会重复发帖，也说不清哪些出版和推广动作有效。",
+      "summary": "原文定位、判断与练习",
+      "guide": "从 From Fisherman 读到 Here’s the system I built。时间工具与 Notion 看板分别展示，未说明自动同步。",
+      "analysis": "日历记录交付时间，收支表记录回报。两者一起看，才有机会识别忙碌却没有结果的项目。",
+      "exercise": "用三份虚构交付和两笔回款试做周报，区分已完成、已开票和已到账。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://medium.com/%40viralmediamastery/cut-a-lemon-how-i-stay-productive-as-a-digital-nomad-going-into-2026-9687f05db0bd",
+          "title": "Cut a Lemon: How I Stay Productive as a Digital Nomad going into 2026 | by Sam Haynes | Medium"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 187,
+      "name": "Jared M. Gant",
+      "industry": "影视、音乐、艺术与直播",
+      "job": "摄影师",
+      "modes": [
+        3,
+        44,
+        82
+      ],
+      "category": "本人发布",
+      "domain": "摄影师",
+      "kind": "英文·本人复盘",
+      "title": "婚礼照片初筛，什么时候必须关掉 AI 过滤？",
+      "bio": "科罗拉多婚礼摄影师，文章含选片软件的推荐返利链接。",
+      "practice": "拍摄后他同时把照片导入 Lightroom 并启动 AfterShoot，让软件只给候选片加绿色标记。普通环节先看绿标，拍新人肖像等关键时刻则关闭过滤，回看全部原片。最后的星级由他本人标。",
+      "summary": "原文定位、判断与练习",
+      "guide": "看 My final cull，特别留意什么时候关掉 green filter。",
+      "analysis": "不同环节漏掉一张照片的代价不同。保留原片和标记，才能有选择地复核。",
+      "exercise": "用自己的连拍照做一次盲选，再看机器候选。记录被漏掉的瞬间是否集中在特定光线或表情。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://www.jmgantphotography.com/blog/how-i-use-aftershoot-ai-photo-culling-to-speed-up-my-workflow",
+          "title": "How I use AfterShoot AI Photo Culling to speed up my workflow — Colorado Wedding Photographer | JMGant Photography | Jared M. Gant"
+        },
+        {
+          "label": "摄影师主页 ↗",
+          "title": "Meet Jared — Colorado Wedding Photographer | JMGant Photography | Jared M. Gant",
+          "url": "https://www.jmgantphotography.com/meet-colorado-photographer-jared"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 188,
+      "name": "Lexi Hartmann",
+      "industry": "广告、设计、营销与公关",
+      "job": "内容营销总监",
+      "modes": [
+        64,
+        65,
+        82
+      ],
+      "category": "本人发布",
+      "domain": "内容营销总监",
+      "kind": "英文·本人复盘",
+      "title": "内容代理团队怎样决定哪个客户可以用 AI？",
+      "bio": "内容营销机构 iHartContent 的创始人兼 CEO，公开复盘客户工作和自有品牌宣传。",
+      "practice": "她先向客户确认是否接受 AI，明确反对的项目不使用。其余项目让团队用 ChatGPT 集中构思主题、准备提纲和初步编辑，再把腾出的时间分给自己的业务开发。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜 cleared the use 和 our channels，比较客户授权和机构自身获客两条线。",
+      "analysis": "可复用的流程里需要有客户偏好，否则批量操作很容易跨过授权范围。",
+      "exercise": "设三个虚构客户，分别允许提纲、明确拒绝和未答复。测试批量排期时哪些任务可以启动。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://buffer.com/resources/grew-business-with-ai/",
+          "title": "How I Grew My Business to Multiple Six Figures by Embracing AI"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 189,
+      "name": "Jamie Thingelstad",
+      "industry": "新闻、出版与写作",
+      "job": "商业通讯作者",
+      "modes": [
+        26
+      ],
+      "category": "本人发布",
+      "domain": "商业通讯作者",
+      "kind": "英文·本人文章",
+      "title": "每周通讯只挑三个标题词，为什么还要排除网站名称？",
+      "bio": "The Weekly Thing 作者，公开选词提示和快捷指令的衔接方式。",
+      "practice": "他把本期链接标题交给 ChatGPT，要求避开媒体名称，按每组三词返回五个 JSON 候选，方便快捷指令处理。文章怎么选、链接下写什么评论，仍由自己决定。",
+      "summary": "原文定位、判断与练习",
+      "guide": "看 Subject 的输入约束，再回到开头关于文章摘要和评论的说明。",
+      "analysis": "把模型限制在已选材料内做小范围编辑，可以逐词核查出处。",
+      "exercise": "给五条标题混入网站名和分隔符，检查候选词是否全部出自真正的文章标题。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://www.thingelstad.com/2025/03/09/how-i-use-ai-in.html",
+          "title": "How I Use AI in the Weekly Thing · Jamie Thingelstad"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 190,
+      "name": "Lydia Martin",
+      "industry": "学校教育与职业培训",
+      "job": "课程设计",
+      "modes": [
+        28
+      ],
+      "category": "本人发布",
+      "domain": "课程设计",
+      "kind": "英文·本人文章",
+      "title": "课程品牌更名，旧链接到底藏在哪些页面？",
+      "bio": "Launch with Lydia 主理人，经营线上课程，有团队参与维护。",
+      "practice": "从旧品牌换到 Launch with Lydia 时，她用 Claude for Chrome 检查网站各页，找仍指向旧品牌的链接和遗漏的文字错误。准备课程指南时，她还把 Claude 的排版结果转到 Google Docs。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜 Banish Business Clutter 看改名案例，再看 Google Docs 段的交接方式。",
+      "analysis": "清点问题和实际替换是两件事。历史引用是否改名需要单独判断。",
+      "exercise": "给三页样例加入旧网址、旧锚文本和历史引用。只让助手报告位置与原因，逐条决定是否替换。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://launchwithlydia.substack.com/p/my-favorite-ai-tools-for-course-creators",
+          "title": "My Favorite AI Tools for Course Creators - by Lydia Martin"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 191,
+      "name": "张立非",
+      "industry": "农、林、牧、渔",
+      "job": "农场运营负责人",
+      "modes": [
+        66,
+        71
+      ],
+      "category": "访谈与演示",
+      "domain": "农场运营负责人",
+      "kind": "中文·本人采访",
+      "title": "养殖场晚录一笔单，为什么后面的成本全得重算？",
+      "bio": "西鲜记总经理，用工作间隙搭建养殖场管理系统。个人开发的系统服务于企业团队。",
+      "practice": "他用 Qoder 辅助编写系统，把投料时间、实际消耗和跨场调拨分开。员工补录时填真实发生时间，系统再按顺序重算库存和成本。早期记录缺失的批次，他暂时只把结果当作观察值。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜「历史重算」和「期初资产」，看作者怎样处理补录和根本不存在的数据。",
+      "analysis": "追溯重算能修正顺序，不能补出从未采集的历史。",
+      "exercise": "拿三笔虚构仓库记录，最后补一笔更早的调拨。比较按录入时间和发生时间计算的库存。",
+      "sources": [
+        {
+          "label": "本人采访 ↗",
+          "url": "https://finance.sina.com.cn/stock/t/2026-08-19/doc-ininvshu2651207.shtml",
+          "title": "用AI Coding管理10000+只羊_新浪财经_新浪网"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 192,
+      "name": "Tish Lloyd-Lucas",
+      "industry": "广告、设计、营销与公关",
+      "job": "平面设计",
+      "modes": [
+        2,
+        16,
+        44,
+        50,
+        82
+      ],
+      "category": "本人发布",
+      "domain": "平面设计",
+      "kind": "英文·本人文章",
+      "title": "做地方史书籍设计，客户的文字能交给 AI 改到哪一步？",
+      "bio": "独自经营 TishLL Design & Motion 的设计师，以地方史书籍介绍客户授权范围。",
+      "practice": "制作地方史书籍前，她征得客户同意，请 Claude 为来稿分段、统一日期格式和检查叙事前后是否一致。可能有误的事实只做标记，交还作者核查。",
+      "summary": "原文定位、判断与练习",
+      "guide": "看 local history book 一段，区分她直接处理的版式问题和交给作者的问题。",
+      "analysis": "排版规则可以整批修改，疑似史实错误要保留原句和出处。",
+      "exercise": "为一段虚构地方志准备统一日期格式的规则，同时放入两条互相冲突的年份，检查助手有没有擅自选一个。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://tishll.com/how-i-use-ai/",
+          "title": "AI in Graphic Design: How I Use It | TishLL"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 193,
+      "name": "Sophia Ramos",
+      "industry": "影视、音乐、艺术与直播",
+      "job": "视频运营",
+      "modes": [
+        24,
+        26
+      ],
+      "category": "本人发布",
+      "domain": "短视频创作",
+      "kind": "英文·本人文章",
+      "title": "同一段口述怎样改成短视频提纲，又保留原来的说话方式？",
+      "bio": "面向西语受众讲远程工作、职业变化和移居经历的内容创作者。",
+      "practice": "她在 Claude Project 放入三四份自己写过的脚本，再口述未经整理的想法，先看三个候选角度。确定角度后才参考旧脚本的结构和语言生成草稿，录制时用来提醒自己别跑题。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜 TikTok scripting，看她怎样区分录制提词和需要深写的通讯。",
+      "analysis": "先选角度再写稿，能及早发现模型抓错了口述中的重点。",
+      "exercise": "口述一个亲历场景，要求列出三个不同角度，并逐条标出有哪句原话支持。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://bettercontent.substack.com/p/how-i-delegate-my-content-operations",
+          "title": "How I delegate my content operations to Claude (so I can focus on the writing)"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 194,
+      "name": "老金（KimYx）",
+      "industry": "新闻、出版与写作",
+      "job": "非虚构作家",
+      "modes": [
+        93,
+        77
+      ],
+      "category": "本人发布",
+      "domain": "非虚构作家",
+      "kind": "中文·本人复盘",
+      "title": "一人创业后，怎样把零散经验整理成一部可持续修改的书稿？",
+      "bio": "从游戏研发转向一人创业，以自己的 OPC 书稿为例拆解写作、审稿和归档。",
+      "practice": "他先把飞书里的笔记交给豆包工作整理选题，再逐章约定要解决的问题、用什么案例、读者能做什么。成稿后先要带位置的问题清单，确认后局部修改，最后把各章分成知识库节点。",
+      "summary": "原文定位、判断与练习",
+      "guide": "从第二步的目录设计读到「每章有没有完成」，再看回写飞书的结构。原文没有给出出版销量。",
+      "analysis": "最初的目录可以直接变成审稿表。章节目标不清晰时，扩写只会让问题更难发现。",
+      "exercise": "选三条自有工作笔记，先为每章写一个可验证的读者任务。让模型只标出缺证据的位置。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://www.aiking.dev/blog/%E4%B8%80%E4%B8%AA%E4%BA%BA%E5%88%9B%E4%B8%9A%E5%90%8E-%E6%88%91%E7%94%A8%E8%B1%86%E5%8C%85%E5%B7%A5%E4%BD%9C%E5%86%99%E4%BA%86%E4%B8%80%E6%9C%AC%E5%85%B3%E4%BA%8Eopc%E7%9A%84%E4%B9%A6",
+          "title": "一个人创业后，我用豆包工作写了一本关于OPC的书"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 195,
+      "name": "Stuart Wilson",
+      "industry": "法律、咨询与翻译",
+      "job": "IT咨询顾问",
+      "modes": [
+        13,
+        37,
+        48,
+        82
+      ],
+      "category": "本人发布",
+      "domain": "IT咨询顾问",
+      "kind": "英文·本人复盘",
+      "title": "按月提供客户跟进服务，怎样知道哪一条需要本人出面？",
+      "bio": "独自经营咨询业务，将自己使用的运营系统作为服务交给客户。",
+      "practice": "客户按月付费。系统按客户分别汇总活动和回复，遇到需要人判断的回复才提醒本人。客户管理系统按小时同步，知识库另行更新，开发与正在为客户运行的服务分开。",
+      "summary": "原文定位、判断与练习",
+      "guide": "先看 solo operator，再读 What It Actually Does。文章来自服务提供者，未独立核实效果。",
+      "analysis": "可以把同一套交付流程提供给不同客户，但看板、数据和异常接管要能按客户分开。",
+      "exercise": "虚构两个同名客户的咨询记录，检查异常信息是否只出现在正确的跟进清单。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://stuartingramwilson.com/case-studies/building-ai-ops-from-inside",
+          "title": "I Built the AI Operations System I Sell | Stuart Wilson"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 196,
+      "name": "Alina 霖子",
+      "industry": "学校教育与职业培训",
+      "job": "人生教练",
+      "modes": [
+        38,
+        45,
+        48
+      ],
+      "category": "本人发布",
+      "domain": "人生教练",
+      "kind": "中文·本人文章",
+      "title": "从按小时谈话改成持续陪跑，怎样安排两次会面之间的工作？",
+      "bio": "职业发展和个人品牌教练，公开介绍自己的教练服务。原文包含产品推广。",
+      "practice": "她把惯用提问方式和表达风格整理进自己的 AI 助手，让助手在两次会面之间跟进学员的产品、困难和上周计划。需要深入交流时由她本人参与。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜「分工」和「日常推进」。原文是作者自述，未披露模型训练细节或独立效果评估。",
+      "analysis": "服务是否连续，取决于下一次能否接着上次的未决事项谈。不要把助手的推断写成当事人的承诺。",
+      "exercise": "用虚构的副业计划生成下次跟进问题，区分已经承诺、仅在考虑和需要本人决定的事项。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://alinalinzi.cn/blog/2026-06-12-ai-life-coach/",
+          "title": "做了6年人生教练，我把自己克隆成了AI | Alina霖子"
+        },
+        {
+          "label": "记忆设计 ↗",
+          "title": "AI商业教练才上线一周，就已经“卷”出了记忆和脾气 | Alina霖子",
+          "url": "https://alinalinzi.cn/blog/2026-05-15-050/"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 197,
+      "name": "Linda Fox",
+      "industry": "学校教育与职业培训",
+      "job": "人生教练",
+      "modes": [
+        38,
+        76
+      ],
+      "category": "本人发布",
+      "domain": "人生教练",
+      "kind": "英文·本人说明",
+      "title": "独立教练为什么把讲义整理和会谈记录分开？",
+      "bio": "独自执业的教练，在个人网站公开 AI 的使用范围和授权条件。",
+      "practice": "她用 AI 整理已有讲义的视觉风格、润色资源和邮件、维护网站。只有事先得到书面同意才用 AI 笔记工具汇总会谈，教练判断和反思由她自己完成。",
+      "summary": "原文定位、判断与练习",
+      "guide": "读 What I use AI for，尤其是写在笔记工具后面的限制条件。",
+      "analysis": "同一个业务中，公开材料与私人记录适用不同处理规则，不能默认共用输入。",
+      "exercise": "拿虚构的讲义、预约邮件和未授权记录做一次分流，先检查是否可处理，再决定要不要摘要。",
+      "sources": [
+        {
+          "label": "本人说明 ↗",
+          "url": "https://theadultadhdcoach.com/ai-use-in-my-coaching-practice/",
+          "title": "How I Use AI in My ADHD Coaching Practice | Linda Fox"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 198,
+      "name": "华磊",
+      "industry": "影视、音乐、艺术与直播",
+      "job": "视觉艺术家",
+      "modes": [
+        90,
+        68
+      ],
+      "category": "访谈与演示",
+      "domain": "视觉艺术家",
+      "kind": "中文·本人采访",
+      "title": "刻瓷动手前，哪些试错可以先在屏幕上完成？",
+      "bio": "津派华氏刻瓷技艺代表性传承人，在天津工业大学开展教学与创作。",
+      "practice": "他用 AI 生图预演构图和色彩搭配，先筛掉不合适的组合，再回到实际制作。手工留下的偶然笔触和修改是他希望保留的部分。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜「前期的推演和筛选」，再读后面对手工温度的回答。",
+      "analysis": "预览适合排除构图问题，不足以判断实体成品的手感。此处只确认技艺实践，不推断开店。",
+      "exercise": "为同一个自有图案做三种疏密不同的草图，只评布局。把必须看实物才能判断的项目另列。",
+      "sources": [
+        {
+          "label": "本人采访 ↗",
+          "url": "https://news.tiangong.edu.cn/2026/0617/c666a115844/page.htm",
+          "title": "津云丨非遗薪传丨华磊 窑火续文脉 新途拓传承"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 199,
+      "name": "Lori Ballen",
+      "industry": "软件、互联网与人工智能",
+      "job": "社群运营",
+      "modes": [
+        14,
+        28,
+        26,
+        29
+      ],
+      "category": "本人发布",
+      "domain": "会员运营",
+      "kind": "英文·本人文章",
+      "title": "会员分散在两个平台，怎样先对齐一张总表？",
+      "bio": "The Real Time Creator 作者。她自述独自经营付费内容和教学会员项目。原文带有订阅标记。",
+      "practice": "她从原有教学平台转向自建应用后，两边都有会员。她用 Claude 把两套会员数据汇入同一张 Google 表格，希望在统一口径下观察流失和月度收入。原文没有说明重复会员怎样处理。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜 members in both programs，先看换平台的原因。合表后还要核实统计口径。",
+      "analysis": "同一人跨平台迁移可能被误记成一个流失和一个新增。计算留存前，先确认两边如何识别同一会员。",
+      "exercise": "造两张虚构会员表，含同名不同人、换邮箱和迁移三种记录。只自动合并有共同编号的行，列出其余待核项。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://loriballen.substack.com/p/the-three-jobs-i-hand-claude-every",
+          "title": "Why I Hand My Worst, Most Tedious Tasks to Claude Every Single Morning"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 200,
+      "name": "Bob Wang",
+      "industry": "企业通用职能",
+      "job": "财务负责人",
+      "modes": [
+        85,
+        81
+      ],
+      "category": "本人发布",
+      "domain": "财务负责人",
+      "kind": "英文·本人文章",
+      "title": "作为外部财务负责人，怎样处理客户公司的延迟发薪说明？",
+      "bio": "Tee Up Advisors 的分时财务负责人，为客户企业提供服务。",
+      "practice": "假期导致一家客户公司的发薪延迟一天。他决定亲自向受影响员工解释，自己起草事实和细节，再让 ChatGPT 调整措辞与语气。另一次，他请助手用问题帮自己梳理任务优先级。",
+      "summary": "原文定位、判断与练习",
+      "guide": "对读 Delayed Payroll 和 A Trusted Sounding Board，留意分别是谁确定事实和处理顺序。",
+      "analysis": "润色时最容易混入没有确认的承诺。对照原稿，单独检查时间、责任人和下一步。",
+      "exercise": "用虚构项目延期通知做练习。检查改写后是否出现原稿没有的交付日期或补偿安排。",
+      "sources": [
+        {
+          "label": "本人文章 ↗",
+          "url": "https://teeupnextgen.com/post/how-i-use-ai-as-a-fractional-cfo-practical-tips-from-the-field",
+          "title": "How I Use AI as a Fractional CFO: Practical Tips from the Field"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 201,
+      "name": "Bay 的设计奥德赛（署名）",
+      "industry": "软件、互联网与人工智能",
+      "job": "产品设计师",
+      "modes": [
+        21,
+        23,
+        72
+      ],
+      "category": "本人发布",
+      "domain": "产品设计师",
+      "kind": "中文·本人复盘",
+      "title": "从一篇测评做到可更新的网站，哪里该停止追问 AI？",
+      "bio": "少数派作者，为持续整理 AI 视频案例，尝试用 Cursor 和 Framer 做个人网站。",
+      "practice": "数据库连接报错后，作者花了几天逐个试 AI 给出的方案，最后从社区评论找到解法。前端改用代码组件拉取数据，其余布局和多屏适配交回自己熟悉的 Framer。",
+      "summary": "原文定位、判断与练习",
+      "guide": "搜「URI 连接报错」和「可变字体」，看两次耗时却没有推进核心功能的尝试。",
+      "analysis": "接连尝试失败却没有新证据时，要换信息来源。先定网站必须跑通的最短路径，也能减少无关打磨。",
+      "exercise": "为一个个人资料站定义从新增一条数据到页面可见的验收过程。标出遇到重复报错时可以转查哪些文档。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://sspai.com/post/97681",
+          "title": "AI 开发实践，小白如何用Cursor 打造个人项目？经验复盘 + AI Coding 攻略 - 少数派"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 202,
+      "name": "K（After-Hours Systems）",
+      "industry": "企业通用职能",
+      "job": "商务专员",
+      "modes": [
+        9,
+        49,
+        61
+      ],
+      "category": "本人发布",
+      "domain": "商务专员",
+      "kind": "英文·本人复盘",
+      "title": "下班后投海外小单，怎样避免把英语提案写成简历？",
+      "bio": "在日本全职工作之余通过 Upwork 寻找日语核对、翻译、编程和表格类任务。按投标沟通职能归档。",
+      "practice": "他先筛掉自己无法独立完成的需求。给 AI 看委托说明和用日语写的实际能力，请它核对理解，再改成简短的英文提案。本人检查是否遵守客户要求、是否夸大经验，再决定投不投。",
+      "summary": "原文定位、判断与练习",
+      "guide": "第一篇看 What I Ask AI to Help With，第二篇看 How I Started 和接单边界。",
+      "analysis": "先判断自己能否验收，再让 AI 帮忙沟通。否则语言顺畅容易掩盖能力缺口。",
+      "exercise": "把一个公开小单拆成三项交付。给每项附上自己的能力证据和无法确认的条件，再压缩成五句提案。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://medium.com/%40after_hours_systems/how-i-use-ai-to-write-upwork-proposals-as-a-non-native-english-speaker-7d4beaca2dd4",
+          "title": "How I Use AI to Write Upwork Proposals as a Non-Native English Speaker | by After-Hours Systems | Medium"
+        },
+        {
+          "label": "补充来源 ↗",
+          "url": "https://medium.com/%40after_hours_systems/i-earned-my-first-800-on-upwork-while-working-full-time-7189358a9fb5",
+          "title": "I Earned My First $800 on Upwork While Working Full-Time | by After-Hours Systems | Medium"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
+    },
+    {
+      "id": 203,
+      "name": "Hailley Griffis",
+      "industry": "广告、设计、营销与公关",
+      "job": "品牌公关",
+      "modes": [
+        60,
+        62,
+        66,
+        71
+      ],
+      "category": "本人发布",
+      "domain": "品牌公关",
+      "kind": "英文·本人复盘",
+      "title": "远程团队写内部提案，如何先找出不同意见？",
+      "bio": "Buffer 传播与内容负责人。公司公开说明团队全员远程。",
+      "practice": "她先把已知背景和自己正在考虑的方向告诉 Claude，请它先提出还缺的信息。她补答后，再要求它挑战自己的理由。处理内部帖子和长文时，也会先把卡住的部分讲清楚，得到可以继续修改的起点。",
+      "summary": "原文定位、判断与练习",
+      "guide": "从 what else AI needs to know 读到 internal posts，第二个来源核对团队协作方式。",
+      "analysis": "把反问放在出稿前，能先暴露写作者默认同事都知道的背景。",
+      "exercise": "用虚构的项目变更提案做测试，先收集三个缺失信息，再写一页异步说明，明确需要同事决定什么。",
+      "sources": [
+        {
+          "label": "本人复盘 ↗",
+          "url": "https://buffer.com/resources/ai-mindset-shift/",
+          "title": "The AI Mindset Shift: How I Use AI Every Day"
+        },
+        {
+          "label": "补充来源 ↗",
+          "url": "https://buffer.com/journey",
+          "title": "Join the Buffer journey - Jobs at Buffer"
+        }
+      ],
+      "added": "2026-12-30T22:26:10+08:00"
     }
   ],
   "searchReview": {
@@ -7138,7 +8806,9 @@
       "\"{岗位}\" AI 鞋款 设计 陈旻",
       "\"{英文}\" AI prototype interview workflow",
       "\"{岗位}\" 我用 AI 编程 实践 项目 复盘",
-      "\"{英文}\" how I use AI Harper Reed Sean Goedecke agents code debugging workflow"
+      "\"{英文}\" how I use AI Harper Reed Sean Goedecke agents code debugging workflow",
+      "\"{岗位}\" 我用 AI 工作流 咨询 本人 使用 客户 实践",
+      "\"{英文}\" \"how I use AI\" coaching practice client example"
     ],
     "byJob": {
       "Java": ["Java developer",7,6,0,1],
@@ -8230,7 +9900,1659 @@
       "法语教师": ["French teacher",6,7,85,86],
       "铁路动态检车员": ["railcar inspector",7,7,87,88],
       "鞋业部负责人": ["footwear division manager",5,7,89,90],
-      "软件工程师": ["software engineer",6,6,91,92]
+      "软件工程师": ["software engineer",6,6,91,92],
+      "人生教练": ["life coach",8,8,93,94]
     }
+  },
+  "workModes": {
+    "date": "2026-12-30T22:26:10+08:00",
+    "method": "依案例中的工作关系、本人说明和公开履历归类，允许交叉。身份依据不足时 modes 留空。检索记录为实际使用的中英文检索词样本和返回条数，含重复与不相关结果。筛选候选后核读关键原文，未逐篇阅读全部命中项。",
+    "groups": [
+      {
+        "name": "自由职业",
+        "description": "个人面向客户按项目、时间或成果承接工作，也包括平台接单。",
+        "items": [
+          {
+            "id": 1,
+            "name": "自由程序员",
+            "en": "freelance developer",
+            "search": [
+              [
+                "自由程序员 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"freelance developer\" \"how I use AI\" my workflow clients examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "name": "自由设计师",
+            "en": "freelance designer",
+            "search": [
+              [
+                "自由设计师 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"freelance designer\" \"how I use AI\" my workflow clients examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "name": "自由摄影师",
+            "en": "freelance photographer",
+            "search": [
+              [
+                "自由摄影师 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"freelance photographer\" \"how I use AI\" my workflow clients examples -jobs",
+                5
+              ],
+              [
+                "freelance photographer working alone \"AI culling\" I use portraits photography wedding editing blog my process Aftershoot ",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 4,
+            "name": "自由剪辑师",
+            "en": "freelance video editor",
+            "search": [
+              [
+                "自由剪辑师 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"freelance video editor\" \"how I use AI\" my workflow clients examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 5,
+            "name": "自由撰稿人",
+            "en": "freelance writer",
+            "search": [
+              [
+                "自由撰稿人 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"freelance writer\" \"how I use AI\" my workflow clients examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 6,
+            "name": "自由翻译",
+            "en": "freelance translator",
+            "search": [
+              [
+                "自由翻译 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"freelance translator\" \"how I use AI\" my workflow clients examples -jobs",
+                7
+              ],
+              [
+                "site:kristalfellinger.com translator freelance OR site:ata-divisions.org \"Fellinger\" freelance German",
+                8
+              ],
+              [
+                "\"freelance\" \"Kristal Fellinger\" translator companies German English ATA",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 7,
+            "name": "自由配音",
+            "en": "freelance voice actor",
+            "search": [
+              [
+                "自由配音 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"freelance voice actor\" \"how I use AI\" my workflow clients examples -jobs",
+                2
+              ]
+            ]
+          },
+          {
+            "id": 8,
+            "name": "自由营销人",
+            "en": "freelance marketer",
+            "search": [
+              [
+                "自由营销人 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"freelance marketer\" \"how I use AI\" my workflow clients examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 9,
+            "name": "平台接单",
+            "en": "Upwork freelancer",
+            "search": [
+              [
+                "平台接单 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"Upwork freelancer\" \"how I use AI\" my workflow clients examples -jobs",
+                8
+              ],
+              [
+                "\"freelance\" \"how I use AI\" client proposal Upwork freelance freelancer experience blog",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 87,
+            "name": "平台零工与配送",
+            "en": "gig economy driver",
+            "search": [
+              [
+                "平台零工与配送 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                5
+              ],
+              [
+                "\"gig economy driver\" \"how I use AI\" my workflow examples -jobs",
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "OPC · 一人公司",
+        "description": "本人明确独自运营业务，可有短期外援。按案例发生时的经营方式归类，不推断工商登记或股权。",
+        "items": [
+          {
+            "id": 93,
+            "name": "其他一人业务",
+            "en": "one person business",
+            "search": [
+              [
+                "\"一人公司\" 个人 创业者 我用 AI 公开经验 工作流 写书",
+                8
+              ],
+              [
+                "\"one person business\" AI workflow creator solo systems personal work interview AI career",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 10,
+            "name": "一人软件公司",
+            "en": "one person SaaS business",
+            "search": [
+              [
+                "一人软件公司 OPC 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"one person SaaS business\" \"how I use AI\" my workflow clients examples -jobs",
+                6
+              ],
+              [
+                "\"one-person\" \"I use\" Claude Code run my solo consulting business management consultant solo founder case client notes",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 11,
+            "name": "一人 AI 服务公司",
+            "en": "solo AI agency",
+            "search": [
+              [
+                "一人 AI 服务公司 OPC 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"solo AI agency\" \"how I use AI\" my workflow clients examples -jobs",
+                8
+              ],
+              [
+                "\"一人公司\" AI \"我\" 咨询 行业 咨询报告 访谈 交付 ",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 12,
+            "name": "一人自动化工作室",
+            "en": "one person automation agency",
+            "search": [
+              [
+                "一人自动化工作室 OPC 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"one person automation agency\" \"how I use AI\" my workflow clients examples -jobs",
+                3
+              ]
+            ]
+          },
+          {
+            "id": 13,
+            "name": "一人咨询公司",
+            "en": "solo consulting business",
+            "search": [
+              [
+                "一人咨询公司 OPC 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"solo consulting business\" \"how I use AI\" my workflow clients examples -jobs",
+                7
+              ],
+              [
+                "\"solo\" \"AI\" \"I run\" consulting firm blog workflow AI client notes independent consultant consultant business",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 14,
+            "name": "一人内容公司",
+            "en": "one person media business",
+            "search": [
+              [
+                "一人内容公司 OPC 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"one person media business\" \"how I use AI\" my workflow clients examples -jobs",
+                4
+              ],
+              [
+                "\"one-person media\" I use AI newsletter writing process",
+                8
+              ],
+              [
+                "\"my paid community\" \"I use\" Claude posts podcast content memberships summary members community moderator",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 15,
+            "name": "一人电商公司",
+            "en": "one person ecommerce business",
+            "search": [
+              [
+                "一人电商公司 OPC 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"one person ecommerce business\" \"how I use AI\" my workflow clients examples -jobs",
+                7
+              ],
+              [
+                "自由撰稿人 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 16,
+            "name": "一人创意公司",
+            "en": "one person design business",
+            "search": [
+              [
+                "一人创意公司 OPC 我用 AI 客户 交付 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"one person design business\" \"how I use AI\" my workflow clients examples -jobs",
+                2
+              ],
+              [
+                "\"how I use AI\" \"I work alone\" branding visual design studio real client brief illustrator ideation creative process designer workflow",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 75,
+            "name": "一人技术外包",
+            "en": "solo web development business",
+            "search": [
+              [
+                "一人技术外包 公司 我用 AI 工作流 交付 客户",
+                8
+              ],
+              [
+                "solo web development business I run one person agency client Claude Code support",
+                8
+              ],
+              [
+                "\"one-person business\" \"I use\" Claude Code consulting how I use AI solo operator ",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 76,
+            "name": "一人专业服务",
+            "en": "solo law practice",
+            "search": [
+              [
+                "一人专业事务所 独立律师 我用 AI 亲身实践 ",
+                8
+              ],
+              [
+                "solo law practice how I use AI my firm workflow",
+                8
+              ],
+              [
+                "\"coach\" \"I use AI\" coaching practice Linda Fox notes ",
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "独立开发",
+        "description": "个人主导的独立产品、独立团队自行发行的作品或公开维护的开源项目，可与公司任职并存。",
+        "items": [
+          {
+            "id": 17,
+            "name": "独立 SaaS",
+            "en": "indie SaaS founder",
+            "search": [
+              [
+                "独立 SaaS 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"indie SaaS founder\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 18,
+            "name": "独立 App",
+            "en": "indie app developer",
+            "search": [
+              [
+                "独立 App 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                5
+              ],
+              [
+                "\"indie app developer\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 19,
+            "name": "独立插件开发",
+            "en": "indie browser extension developer",
+            "search": [
+              [
+                "独立插件开发 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"indie browser extension developer\" \"how I use AI\" my workflow examples -jobs",
+                0
+              ],
+              [
+                "browser extension solo indie developer \"I used\" Claude code extension launch blog",
+                8
+              ],
+              [
+                "\"独立开发者\" \"我用\" AI 插件 谷歌 Chrome 付费 开发 复盘",
+                8
+              ],
+              [
+                "独立开发者 我用 AI 工作流程 插件 Chrome 复盘 Cursor 少数派 独立开发",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 20,
+            "name": "独立游戏开发",
+            "en": "indie game developer",
+            "search": [
+              [
+                "独立游戏开发 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"indie game developer\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 21,
+            "name": "独立网站与工具",
+            "en": "indie web tools builder",
+            "search": [
+              [
+                "独立网站与工具 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"indie web tools builder\" \"how I use AI\" my workflow examples -jobs",
+                0
+              ],
+              [
+                "indie hacker web tool \"I built\" cursor founder solo how I built ",
+                8
+              ],
+              [
+                "\"AI\" \"网站\" 网站 独立开发者 我用 Claude 工作流 开发 网站 上线 复盘 site:sspai.com",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 22,
+            "name": "开源项目维护",
+            "en": "open source maintainer",
+            "search": [
+              [
+                "开源项目维护 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"open source maintainer\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "内容创业与创作",
+        "description": "本人主导创作、运营或发行内容。标签不推断收入或团队人数。",
+        "items": [
+          {
+            "id": 23,
+            "name": "自媒体图文",
+            "en": "independent blogger",
+            "search": [
+              [
+                "自媒体图文 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"independent blogger\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 24,
+            "name": "视频博主",
+            "en": "YouTuber",
+            "search": [
+              [
+                "视频博主 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"YouTuber\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"solo\" AI \"newsletter\" solo creator I run my newsletter alone writing workflow how I use Claude repurpose podcast paid",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 25,
+            "name": "播客主",
+            "en": "podcaster",
+            "search": [
+              [
+                "播客主 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"podcaster\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 26,
+            "name": "通讯作者 / Newsletter",
+            "en": "newsletter author",
+            "search": [
+              [
+                "通讯与 Newsletter 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                5
+              ],
+              [
+                "\"newsletter author\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 27,
+            "name": "独立出版",
+            "en": "indie author self publishing",
+            "search": [
+              [
+                "独立出版 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                5
+              ],
+              [
+                "\"indie author self publishing\" \"how I use AI\" my workflow examples -jobs",
+                5
+              ]
+            ]
+          },
+          {
+            "id": 28,
+            "name": "知识付费与课程",
+            "en": "course creator",
+            "search": [
+              [
+                "知识付费与课程 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                5
+              ],
+              [
+                "\"course creator\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 29,
+            "name": "付费社群",
+            "en": "paid community founder",
+            "search": [
+              [
+                "付费社群 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"paid community founder\" \"how I use AI\" my workflow examples -jobs",
+                2
+              ],
+              [
+                "\"my paid community\" \"I use\" Claude posts podcast content memberships summary members community moderator",
+                8
+              ],
+              [
+                "\"running a paid community\" how I use ChatGPT \"members\" AI automate questions community manager Circle",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 77,
+            "name": "文学与专栏写作",
+            "en": "author columnist",
+            "search": [
+              [
+                "文学与专栏写作 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"author columnist\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 83,
+            "name": "线上视频教学",
+            "en": "online video instructor",
+            "search": [
+              [
+                "线上视频教学 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                3
+              ],
+              [
+                "\"online video instructor\" \"how I use AI\" my workflow examples -jobs",
+                0
+              ],
+              [
+                "\"online video instructor\" I used AI in video tutorials course creator video",
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "个人电商与零售",
+        "description": "经营自己的店铺、商品或带货渠道，平台从业经历本身不计。",
+        "items": [
+          {
+            "id": 30,
+            "name": "平台网店",
+            "en": "Etsy shop owner",
+            "search": [
+              [
+                "平台网店 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"Etsy shop owner\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 31,
+            "name": "跨境卖家",
+            "en": "Amazon FBA seller",
+            "search": [
+              [
+                "跨境卖家 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"Amazon FBA seller\" \"how I use AI\" my workflow examples -jobs",
+                5
+              ]
+            ]
+          },
+          {
+            "id": 32,
+            "name": "独立站",
+            "en": "Shopify store owner",
+            "search": [
+              [
+                "独立站 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"Shopify store owner\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 33,
+            "name": "直播带货",
+            "en": "livestream seller",
+            "search": [
+              [
+                "直播带货 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"livestream seller\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 34,
+            "name": "数字商品",
+            "en": "digital products seller",
+            "search": [
+              [
+                "数字商品 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"digital products seller\" \"how I use AI\" my workflow examples -jobs",
+                1
+              ]
+            ]
+          },
+          {
+            "id": 35,
+            "name": "按需印制 / POD",
+            "en": "print on demand seller",
+            "search": [
+              [
+                "按需印制 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"print on demand seller\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 36,
+            "name": "社交电商",
+            "en": "social commerce seller",
+            "search": [
+              [
+                "社交电商 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"social commerce seller\" \"how I use AI\" my workflow examples -jobs",
+                3
+              ]
+            ]
+          },
+          {
+            "id": 92,
+            "name": "数字模板与授权",
+            "en": "digital template seller",
+            "search": [
+              [
+                "数字模板与授权 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"digital template seller\" \"how I use AI\" my workflow examples -jobs",
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "独立专业服务",
+        "description": "本人对外提供专业服务，包括独立执业、项目合作和分时聘任。",
+        "items": [
+          {
+            "id": 37,
+            "name": "独立顾问",
+            "en": "independent consultant",
+            "search": [
+              [
+                "独立顾问 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"independent consultant\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"solo\" \"AI\" \"I run\" consulting firm blog workflow AI client notes independent consultant consultant business",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 38,
+            "name": "独立教练",
+            "en": "independent coach",
+            "search": [
+              [
+                "独立教练 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"independent coach\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"人生教练\" 我用 AI 工作流 咨询 本人 使用 客户 实践",
+                8
+              ],
+              [
+                "\"life coach\" \"how I use AI\" coaching practice client example",
+                8
+              ],
+              [
+                "在线教练 个人职业教练 我用 AI 访谈 实际使用 课程 训练",
+                7
+              ],
+              [
+                "\"my coaching\" \"AI\" \"solo\" coaching practice how I use AI coaching client case study coach ",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 39,
+            "name": "独立培训师",
+            "en": "independent trainer",
+            "search": [
+              [
+                "独立培训师 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"independent trainer\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ],
+              [
+                "\"course creator\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"Marina Badillo-Diaz\" founder workshops AI school training consultant official ",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 40,
+            "name": "独立研究员",
+            "en": "independent researcher",
+            "search": [
+              [
+                "独立研究员 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"independent researcher\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 41,
+            "name": "独立律师",
+            "en": "solo attorney",
+            "search": [
+              [
+                "独立律师 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"solo attorney\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 42,
+            "name": "独立财税服务",
+            "en": "self employed accountant",
+            "search": [
+              [
+                "独立财税服务 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"self employed accountant\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 43,
+            "name": "独立经纪人",
+            "en": "independent real estate agent",
+            "search": [
+              [
+                "独立经纪人 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"independent real estate agent\" \"how I use AI\" my workflow examples -jobs",
+                5
+              ]
+            ]
+          },
+          {
+            "id": 44,
+            "name": "独立创意服务",
+            "en": "independent creative professional",
+            "search": [
+              [
+                "独立创意服务 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                4
+              ],
+              [
+                "\"independent creative professional\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 85,
+            "name": "分时高管与外聘顾问",
+            "en": "fractional executive",
+            "search": [
+              [
+                "分时高管与外聘顾问 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"fractional executive\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ],
+              [
+                "\"my workflow\" \"I use AI\" as a fractional CFO bookkeeper accounting practice using ChatGPT clients practitioner examples ",
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "超级个体与组合经营",
+        "description": "包括个人品牌、多业务、副业和多智能体经营。仅记录具体做法，不作个人能力排名。",
+        "items": [
+          {
+            "id": 45,
+            "name": "个人品牌经营",
+            "en": "personal brand business",
+            "search": [
+              [
+                "个人品牌经营 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"personal brand business\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 46,
+            "name": "多业务组合",
+            "en": "portfolio entrepreneur",
+            "search": [
+              [
+                "多业务组合 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"portfolio entrepreneur\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 47,
+            "name": "多智能体协作经营",
+            "en": "solopreneur AI agents",
+            "search": [
+              [
+                "多智能体协作经营 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"solopreneur AI agents\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"one-person business\" \"I use\" Claude Code consulting how I use AI solo operator ",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 48,
+            "name": "产品化服务",
+            "en": "productized service founder",
+            "search": [
+              [
+                "产品化服务 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"productized service founder\" \"how I use AI\" my workflow examples -jobs",
+                1
+              ]
+            ]
+          },
+          {
+            "id": 49,
+            "name": "副业经营",
+            "en": "side hustle founder",
+            "search": [
+              [
+                "副业经营 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"side hustle founder\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"After-Hours Systems\" \"Upwork\" K AI Japanese jobs \"while working\" site:medium.com translation projects examples",
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "实体经营与手工作坊",
+        "description": "区分个人工作室、家庭商户、实体门店与传统手艺。技艺实践不推定开店。",
+        "items": [
+          {
+            "id": 50,
+            "name": "个人工作室",
+            "en": "independent studio owner",
+            "search": [
+              [
+                "个人工作室 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"independent studio owner\" \"how I use AI\" my workflow examples -jobs",
+                2
+              ]
+            ]
+          },
+          {
+            "id": 51,
+            "name": "夫妻店与家庭商户",
+            "en": "family business owner",
+            "search": [
+              [
+                "夫妻店与家庭商户 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"family business owner\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 52,
+            "name": "民宿房东",
+            "en": "Airbnb host",
+            "search": [
+              [
+                "民宿房东 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"Airbnb host\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 53,
+            "name": "手工作坊",
+            "en": "artisan craft business owner",
+            "search": [
+              [
+                "手工作坊 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"artisan craft business owner\" \"how I use AI\" my workflow examples -jobs",
+                0
+              ],
+              [
+                "handmade shop maker \"I use ChatGPT\" Etsy artisan my process maker interview",
+                8
+              ],
+              [
+                "\"I use\" AI workflows \"my Etsy shop\" descriptions actual handmade maker artist prompts",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 54,
+            "name": "餐饮店主",
+            "en": "restaurant owner",
+            "search": [
+              [
+                "餐饮店主 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"restaurant owner\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 55,
+            "name": "社区零售店主",
+            "en": "small retail shop owner",
+            "search": [
+              [
+                "社区零售店主 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"small retail shop owner\" \"how I use AI\" my workflow examples -jobs",
+                2
+              ]
+            ]
+          },
+          {
+            "id": 56,
+            "name": "美容美发店主",
+            "en": "hair salon owner",
+            "search": [
+              [
+                "美容美发店主 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"hair salon owner\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 57,
+            "name": "农场与养殖",
+            "en": "farm owner",
+            "search": [
+              [
+                "农场与养殖 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                5
+              ],
+              [
+                "\"farm owner\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 58,
+            "name": "本地维修与上门服务",
+            "en": "home service business owner",
+            "search": [
+              [
+                "本地维修与上门服务 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"home service business owner\" \"how I use AI\" my workflow examples -jobs",
+                5
+              ]
+            ]
+          },
+          {
+            "id": 86,
+            "name": "线下批发与外贸",
+            "en": "small wholesale business owner",
+            "search": [
+              [
+                "线下批发与外贸 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"small wholesale business owner\" \"how I use AI\" my workflow examples -jobs",
+                3
+              ]
+            ]
+          },
+          {
+            "id": 88,
+            "name": "合作社经营",
+            "en": "cooperative business owner",
+            "search": [
+              [
+                "合作社经营 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"cooperative business owner\" \"how I use AI\" my workflow examples -jobs",
+                5
+              ]
+            ]
+          },
+          {
+            "id": 89,
+            "name": "加盟经营",
+            "en": "franchise owner",
+            "search": [
+              [
+                "加盟经营 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"franchise owner\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 90,
+            "name": "传统手艺与非遗创作",
+            "en": "craft workshop owner",
+            "search": [
+              [
+                "传统手艺与非遗经营 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"craft workshop owner\" \"how I use AI\" my workflow examples -jobs",
+                2
+              ],
+              [
+                "\"非遗手艺\" AI 我用 采访 刻瓷 艺术家 实践",
+                8
+              ],
+              [
+                "\"traditional craft\" artist I use AI studio interview process art workflow",
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "数字游民与远程工作",
+        "description": "远程雇员、跨境接单和边旅行边工作分别核实。服务海外客户不自动归为数字游民。",
+        "items": [
+          {
+            "id": 59,
+            "name": "数字游民",
+            "en": "digital nomad",
+            "search": [
+              [
+                "数字游民 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"digital nomad\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"as a digital nomad\" \"my workflow\" Claude Code digital nomad how I run business remote solo travel",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 60,
+            "name": "远程雇员",
+            "en": "remote employee",
+            "search": [
+              [
+                "远程雇员 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"remote employee\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"remote team\" working at Buffer fully remote employee Hailley Griffis Buffer communications official",
+                8
+              ],
+              [
+                "site:buffer.com \"how I use\" AI remote team asynchronous AI at Buffer slack",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 61,
+            "name": "跨境远程接单",
+            "en": "international remote freelancer",
+            "search": [
+              [
+                "跨境远程接单 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"international remote freelancer\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"as a freelance\" \"I use\" from home \"international clients\" working with AI templates Upwork proposal freelance developer writing interview",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 62,
+            "name": "分布式团队",
+            "en": "distributed remote team",
+            "search": [
+              [
+                "分布式团队 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"distributed remote team\" \"how I use AI\" my workflow examples -jobs",
+                5
+              ],
+              [
+                "site:zapier.com \"Wade Foster\" remote team co-founder Zapier distributed CEO",
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "合伙与团队创业",
+        "description": "有明确的共同创业、团队经营或企业创办经历，按实践当时的身份标记。",
+        "items": [
+          {
+            "id": 63,
+            "name": "合伙创业",
+            "en": "cofounder",
+            "search": [
+              [
+                "合伙创业 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"cofounder\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 64,
+            "name": "团队经营",
+            "en": "agency founder",
+            "search": [
+              [
+                "团队经营 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"agency founder\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 65,
+            "name": "企业创办与管理",
+            "en": "company founder",
+            "search": [
+              [
+                "企业创办与管理 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"company founder\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ],
+              [
+                "site:buffer.com \"AI\" remote team \"I\" asynchronous AI working remotely how we use AI",
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "组织内工作",
+        "description": "按公开履历与案例中的组织背景归类，不推断合同关系、工时或当前雇主。",
+        "items": [
+          {
+            "id": 66,
+            "name": "企业岗位",
+            "en": "company employee",
+            "search": [
+              [
+                "企业岗位 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"company employee\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 67,
+            "name": "公共部门",
+            "en": "public sector worker",
+            "search": [
+              [
+                "公共部门 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"public sector worker\" \"how I use AI\" my workflow examples -jobs",
+                5
+              ]
+            ]
+          },
+          {
+            "id": 68,
+            "name": "学校与科研机构",
+            "en": "university faculty",
+            "search": [
+              [
+                "学校与科研机构 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"university faculty\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 69,
+            "name": "医疗机构",
+            "en": "hospital employee",
+            "search": [
+              [
+                "医疗机构 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"hospital employee\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 70,
+            "name": "公益与社会组织",
+            "en": "nonprofit staff",
+            "search": [
+              [
+                "公益与社会组织 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"nonprofit staff\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 71,
+            "name": "组织内部带队",
+            "en": "team manager",
+            "search": [
+              [
+                "组织内部带队 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"team manager\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 81,
+            "name": "专业服务机构",
+            "en": "professional services firm",
+            "search": [
+              [
+                "专业服务机构 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"professional services firm\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "个人项目与学习",
+        "description": "个人试验、自学或阅读。一个人做原型，不代表已经有商业收入。",
+        "items": [
+          {
+            "id": 72,
+            "name": "个人项目",
+            "en": "personal side project",
+            "search": [
+              [
+                "个人项目 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"personal side project\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 73,
+            "name": "个人阅读",
+            "en": "independent reader",
+            "search": [
+              [
+                "个人阅读 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"independent reader\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 74,
+            "name": "自学与训练",
+            "en": "self directed learner",
+            "search": [
+              [
+                "自学与训练 我用 AI  工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"self directed learner\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 80,
+            "name": "技术实验与原型",
+            "en": "personal prototype developer",
+            "search": [
+              [
+                "技术实验与原型 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"personal prototype developer\" \"how I use AI\" my workflow examples -jobs",
+                6
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "项目协作与专业制作",
+        "description": "项目制制作、面向外部客户的交付或跨机构协作。这里不推断具体用工关系。",
+        "items": [
+          {
+            "id": 78,
+            "name": "项目制影像制作",
+            "en": "film project director",
+            "search": [
+              [
+                "项目制影像制作 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                7
+              ],
+              [
+                "\"film project director\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 79,
+            "name": "跨机构联合项目",
+            "en": "cross organization collaboration",
+            "search": [
+              [
+                "跨机构联合项目 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"cross organization collaboration\" \"how I use AI\" my workflow examples -jobs",
+                3
+              ]
+            ]
+          },
+          {
+            "id": 82,
+            "name": "面向客户的项目交付",
+            "en": "client project delivery",
+            "search": [
+              [
+                "面向客户的项目交付 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                8
+              ],
+              [
+                "\"client project delivery\" \"how I use AI\" my workflow examples -jobs",
+                8
+              ],
+              [
+                "\"one-person business\" \"I use\" Claude Code consulting how I use AI solo operator ",
+                8
+              ]
+            ]
+          },
+          {
+            "id": 84,
+            "name": "合同制与阶段驻场",
+            "en": "independent contractor",
+            "search": [
+              [
+                "合同制与阶段驻场 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                5
+              ],
+              [
+                "\"independent contractor\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          },
+          {
+            "id": 91,
+            "name": "音频制作与后期",
+            "en": "audio producer",
+            "search": [
+              [
+                "音频制作与后期 我用 AI 工作流 实战 亲身经历 采访 -招聘",
+                6
+              ],
+              [
+                "\"audio producer\" \"how I use AI\" my workflow examples -jobs",
+                7
+              ]
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
