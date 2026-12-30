@@ -1,0 +1,802 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>高手怎样用 AI · 69 份跨行业实录</title>
+<style>
+*{box-sizing:border-box}html{--bg:#f5f4f0;--ink:#192839;--muted:#57657a;--paper:#fff;--line:#dedfdc;--a:#214f9a;--b:#a3411b;--soft:#eef3fb;--quote:#fff1e4;scroll-padding-top:16px}
+html.dark{color-scheme:dark;--bg:#121b26;--ink:#ecf1fa;--muted:#b0bdce;--paper:#1a2838;--line:#334457;--a:#97c0ff;--b:#ffaf7c;--soft:#223752;--quote:#423027}
+body{margin:0;font:16px/1.76 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}main,nav,footer{width:min(1190px,92%);margin:auto}button,input,select{font:inherit;font-size:14px;background:var(--paper);color:inherit;border:1px solid var(--line);padding:7px 13px;border-radius:8px;max-width:100%}button,summary,select{cursor:pointer}button:hover,input:focus,select:hover{border-color:var(--a)}a{color:var(--a);text-decoration:none}a:hover{text-decoration:underline}h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{line-height:1.33}nav,.meta,.head,.tabs,.control,.sources,.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}nav{height:70px;gap:22px;font-size:14px}nav strong{margin-right:auto;font-size:18px}nav strong:before{content:'◩';margin-right:9px;color:var(--b)}nav a{color:inherit}.hero{background:#142e50;color:#fcfcf2;border-radius:18px;display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:15px;padding:36px 4%;overflow:hidden}.hero svg{width:100%;max-height:255px}.kicker,.meta span,label{font:600 13px/1.65 ui-monospace,Consolas,monospace;letter-spacing:.06em;color:var(--a)}.hero .kicker{color:#ffc383}.hero h1{font-size:clamp(36px,4.9vw,66px);margin:11px 0 13px;letter-spacing:-.04em}.hero p{color:#d6e2f3;max-width:570px}.hero a{color:#ffca8e;font-size:14px;display:inline-block;margin-top:19px}.routes,.grid,.matrix{display:grid;gap:15px;margin:15px 0;grid-template-columns:repeat(3,minmax(0,1fr))}.routes button{padding:15px 18px;text-align:left;border-radius:13px}.routes b{font-size:16px;display:block;margin-bottom:4px}.routes span{float:right;color:var(--b);font-size:20px}.routes small{color:var(--muted);font-size:13px}section{margin:36px 0}.head{justify-content:space-between}h2{font-size:27px}.head input{width:310px}.tabs{gap:7px;margin:18px 0 12px}.tabs button{border-radius:30px;padding:6px 14px}.tabs .active,.on{color:var(--paper);background:var(--ink)}.control{font-size:14px;color:var(--muted);gap:7px}.control button,.control select{padding:4px 9px;font-size:13px}#status{margin-right:auto}.grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.meta small{color:var(--muted);font-size:13px}.meta button{padding:0 6px;line-height:1.3;border:0;color:var(--b);font-size:24px;margin-left:auto}article,.matrix>div{border-radius:15px;background:var(--paper);padding:clamp(18px,2.2vw,28px);border:1px solid var(--line);overflow-wrap:anywhere}article:target{border-color:var(--a)}h3{font-family:Georgia,"Noto Serif CJK SC",serif;font-size:29px;margin:14px 0 7px}h4{font-size:18px}.bio{font-size:14px;color:var(--muted);margin:9px 0 14px}.fact,.body{font-size:15px}.fact{border-top:1px solid var(--line);padding:13px 0}.fact b{color:var(--b);font-size:13px}.fact p{margin-top:3px}summary{list-style:none;border-radius:8px;background:var(--soft);color:var(--a);font-weight:600;font-size:14px;padding:9px 14px}summary::-webkit-details-marker{display:none}summary:after{content:"＋";float:right}details[open] summary:after{content:"−"}.body{padding-top:15px}.body p{margin:3px 0 15px}.insight,.prompt{background:var(--quote);border-radius:10px;padding:13px 16px;margin:0 0 13px}.insight label{color:var(--b)}.insight p,.prompt p{margin-bottom:0}.prompt{background:var(--soft)}.prompt p{clear:both;padding-top:6px}.copy{font-size:12px;float:right;padding:2px 10px}.sources{margin-top:15px;gap:4px 17px}.sources a{font-size:13px;font-weight:600}.sources a:first-child{font-size:14px}.matrix{grid-template-columns:repeat(2,1fr)}.matrix h4{margin:6px 0 9px}.matrix p{font-size:15px}.matrix button{margin-top:12px;color:var(--a)}footer,.intro{font-size:14px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:22px 0 40px}footer a{float:right}.intro{margin:9px 0 16px}#top{position:fixed;right:10px;bottom:14px;border-radius:30px;box-shadow:0 2px 9px #17294418;font-size:18px}#empty{padding:24px;background:var(--paper)}
+@media(max-width:850px){.hero{grid-template-columns:1.7fr 1fr}.routes{grid-template-columns:1fr;gap:7px}.routes button{padding:11px 16px}.grid,.matrix{grid-template-columns:1fr}.head input{width:100%}.hero p{font-size:14px}.grid{gap:12px}.control{gap:5px}}
+@media(max-width:600px){nav{height:58px;gap:9px;font-size:13px}nav strong{font-size:15px}nav button{padding:4px 7px}.hero{display:block;padding:25px 20px}.hero svg{display:none}.hero h1{font-size:clamp(30px,8.7vw,43px)}.hero .kicker{font-size:11px}.hero a{margin-top:10px}.routes b{font-size:15px}.tabs{gap:5px}.tabs button{font-size:13px;padding:5px 11px}.control #status{width:100%}h3{font-size:25px}.meta{gap:6px}.meta small{font-size:12px}.meta span{font-size:12px}section{margin:28px 0}.tools{gap:6px}.control select{max-width:45%}}
+@media print{.hero svg,nav,.routes,.control,.tabs,input,button,summary{display:none}*{color:black!important;background:white!important}.hero,.grid{display:block}article{break-inside:avoid;margin:14px 0}.sources a:after{content:attr(href);display:block;font-size:10px}}
+article{overflow-wrap:anywhere}.meta small{margin-left:auto}.meta .pin{flex-shrink:0}.meta{flex-wrap:wrap}.tabs button{font-size:14px}@media(max-width:600px){.tabs button{font-size:13px}.control select{max-width:48%}}</style></head>
+<body><nav><strong>人物研究室</strong><a href="#catalog">人物</a><a href="#compare">对照读</a><button id="night">深色</button></nav>
+<main><div class="hero"><div><div class="kicker">FIELD NOTES　 /　 69 份档案　·　50 个细分领域　·　121 个来源链接</div><h1>高手怎样用 AI</h1><p>台风预报出现分歧时，首席预报员看什么？调香师如何从成千上万个配方中选出值得打样的几个？沿着他们的文章、访谈、演示和公开项目，看看哪些工作交给了 AI，哪些判断仍由本人把关。</p><a href="#catalog">翻开人物档案　↓</a></div>
+<svg viewBox="0 0 426 260" role="img" aria-label="三张叠放的资料卡，上面标有摘录、批注和放大镜"><defs><pattern width="16" height="16" id="dot" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#6681a3"/></pattern></defs><path fill="url(#dot)" d="M0 0H426V260H0Z"/><rect x="80" y="40" width="238" height="173" rx="9" fill="#709dd4" transform="rotate(-14 200 125)"/><rect x="116" y="44" width="232" height="177" rx="9" fill="#f49958" transform="rotate(13 230 130)"/><g transform="rotate(-3 200 120)"><rect x="85" y="29" width="236" height="183" rx="8" fill="#fff5de" stroke="#142e50" stroke-width="3"/><g fill="#142e50"><path d="M109 53h31l-7 25h-24zm39 0h31l-7 25h-24z"/><path d="M110 111h177v5H110zm0 18h149v5H110zm0 18h116v5H110zm0 18h155v5H110z"/></g><path d="M105 131h147" stroke="#ff9958" stroke-width="15" opacity=".65"/><text x="225" y="73" font-family="monospace" font-size="14" fill="#142e50">NOTES / 01</text></g><g stroke="#142e50" stroke-width="22" stroke-linecap="round"><path d="M318 183L383 238"/></g><path d="M318 183L383 238" stroke="#f6b376" stroke-linecap="round" stroke-width="12"/><circle cx="281" cy="151" r="56" fill="#cce5ef" stroke="#142e50" stroke-width="9"/><circle cx="281" cy="151" r="56" fill="none" stroke="#fff5de" stroke-width="3"/><g fill="none" stroke-width="7"><path d="M241 136h79m-79 19h65m-57 19h60" stroke="#142e50"/><path d="M239 155h70" stroke="#ed7439" stroke-width="17" opacity=".65"/></g><path d="M360 17v38m-19-19h38M35 180v26m-13-13h26" stroke="#ffbd7b" stroke-width="4"/></svg></div>
+<div class="routes"><button data-path="52,53,54,68,58"><span>↗</span><b>老师傅如何传授经验</b><small>钢厂、电网、焊缝、仓库和口岸的现场判断</small></button><button data-path="51,60,56,63,62"><span>↗</span><b>拿到线索，怎样求证</b><small>从台风预报到考古调查，追踪证据和分歧</small></button><button data-path="59,57,65,55,64"><span>↗</span><b>有了初稿，谁来定稿</b><small>调香、织造、特教、病历和公益项目</small></button><button data-path="69,21,25,28,48,49"><span>↗</span><b>开发者怎样交付可靠代码</b><small>从快速试验、测试、评审到维护旧项目</small></button><button data-path="30,31,32,33,50"><span>↗</span><b>互联网公司怎样做产品</b><small>从发现需求到数据排查、获客和售后</small></button><button data-path="35,37,40,44,46"><span>↗</span><b>跨行看高手怎样判断对错</b><small>记者、科研人员、运动员、农场和仓库经营者</small></button><button data-path="1,9,18"><span>↗</span><b>怎样把老本行教给 AI</b><small>媒体创始人、销售负责人、资深开发者</small></button><button data-path="12,5,6,7,8"><span>↗</span><b>高手如何读书与学习</b><small>重读经典、串联笔记、追问与核查</small></button><button data-path="10,11,9,13"><span>↗</span><b>一个人怎么做业务</b><small>验证需求、筛选信号、跟进与安排精力</small></button></div>
+<section id="catalog"><div class="head"><h2>人物档案</h2><input id="query" type="search" placeholder="搜索人名、领域、场景或工具…" aria-label="搜索人物资料"></div>
+<p class="intro">优先收录已有代表作或行业经验的人。另收团队复盘和一线经营者案例，后者侧重具体做法，不代表行业排名。展开可看原文定位、判断依据和练习。资料类型按主要来源标注。</p>
+<div class="tabs"><button class="tab">全部</button><button class="tab">制造与能源</button><button class="tab">医疗健康</button><button class="tab">气象与应急</button><button class="tab">物流与贸易</button><button class="tab">农业与餐饮</button><button class="tab">教育与公益</button><button class="tab">考古与科研</button><button class="tab">建筑与施工</button><button class="tab">新闻与写作</button><button class="tab">艺术与设计</button><button class="tab">运动训练</button><button class="tab">商业与法律</button><button class="tab">软件开发</button><button class="tab">互联网业务</button></div>
+<div class="control"><span id="status" aria-live="polite"></span><select id="domain" aria-label="细分领域"><option value="">全部细分领域</option><option>内容与写作</option><option>阅读与教育</option><option>销售与创业</option><option>商业研究</option><option>产品与管理</option><option>影像与摄影</option><option>工程与研究</option><option>后端与架构</option><option>全栈开发</option><option>测试与质量</option><option>Agent 评测</option><option>研发管理</option><option>产品与需求</option><option>数据分析</option><option>增长与营销</option><option>组织与管理</option><option>调查新闻</option><option>法律与合同</option><option>天体物理</option><option>建筑与无障碍</option><option>哲学与人文</option><option>体育训练</option><option>服装与秀场</option><option>音乐制作</option><option>艺术与档案</option><option>农业与交接</option><option>餐饮与零售</option><option>仓储与回收</option><option>建筑施工</option><option>开源维护</option><option>移动开发</option><option>客户服务</option><option>气象预报</option><option>钢铁冶金</option><option>电力巡检</option><option>工业无损检测</option><option>医疗文书</option><option>古文字研究</option><option>纺织制造</option><option>口岸物流</option><option>香水研发</option><option>田野考古</option><option>建筑材料</option><option>森林消防</option><option>水文与防灾</option><option>公益筹资</option><option>特殊教育</option><option>庭审报道</option><option>门诊记录</option><option>仓储品控</option></select><select id="filter" aria-label="资料类型"><option value="">全部材料</option><option>中文</option><option>访谈</option><option>演示</option><option>本人</option><option>采访</option><option>研究</option><option>团队</option><option>一线案例</option><option>合作案例</option><option>厂商访谈</option><option value="repo">仓库与协议</option></select><button id="stars">☆ 收藏</button><button id="expand">全部展开</button><button id="reset">重置</button></div>
+<div class="grid"><article id="p1" data-group="内容与写作" data-kind="英文·现场演示" data-name="Alex Lieberman">
+ <div class="meta"><span>01　内容与写作</span> <small>英文·现场演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Alex Lieberman">☆</button></div>
+ <h3>Alex Lieberman</h3><h4>先让 AI 采访他，再让它写</h4><p class="bio">Morning Brew 联合创始人。2020 年 Insider 收购这家商业通讯的多数股权。</p>
+ <div class="fact"><b>公开做法</b><p>他先梳理原有工作流程，再用 Claude 扫描内部资料与外部话题，挑出值得写的信号。接着由一组采访角色把他的观点问出来，写作时参考 Markdown 风格文件，再用六种视角修订。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>内容团队拿到一个热点，最容易缺的恰恰是作者自己的观点。</p><label>判断与边界 · 编者观察</label><p>作者在采访环节提供亲历细节与立场。写作样本能约束语气，不能替他经历一件事。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把选题、采访、起草、审稿拆开做。素材薄弱时先补采访，反复改文风通常补不回缺失的事实。</p></div>
+ <label>原文从哪里看</label><p>09:00 看他画原流程，13:24 看六步设置，23:11 看现场演示。留意他在哪一步开始亲自回答。</p>
+ <label>迁移练习 · 编者设计</label><p>拿“我为什么不再盲目增加 RAG 的召回条数”试一次。先直接生成一版，再做采访后写第二版。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>先不要写文章。围绕这个选题每次问我一个问题，依次问真实场景、原来的判断、让我改主意的证据和仍未解决的问题。只有我说“材料够了”才给提纲，明确哪些观点来自我的回答。</p></div>
+ <label>如何检验</label><p>遮住署名，让同行选出哪一版含有可核查、别人很难凭空补出的细节。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/p/how-the-founder-of-morning-brew-built">访谈与演示 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.axios.com/2020/10/29/insider-inc-buys-majority-stake-morning-brew">2020 年收购报道 ↗</a></div></article><article id="p2" data-group="内容与写作" data-kind="英文·访谈演示" data-name="Packy McCormick">
+ <div class="meta"><span>02　内容与写作</span> <small>英文·访谈演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Packy McCormick">☆</button></div>
+ <h3>Packy McCormick</h3><h4>给自己的文章做一场口试</h4><p class="bio">长期撰写商业科技通讯 Not Boring。2021 年的年终信记录了他在生成式 AI 普及前怎样经营通讯。</p>
+ <div class="fact"><b>公开做法</b><p>他在 AI &amp; I 展示如何验证自己对复杂概念的理解、把材料放进 Claude Projects、制作交互图、编辑文章，并尝试搭一个给文章打分的工具。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>写一篇陌生行业的长文，术语会用了，机制未必懂。</p><label>判断与边界 · 编者观察</label><p>由作者决定自己的解释是否站得住脚，以及评分维度究竟代表什么。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把“我理解了”和“我写清楚了”分两次验证。前者要能做出预测，后者要让读者看出预测依赖哪些条件。</p></div>
+ <label>原文从哪里看</label><p>14:31 检查理解，18:26 看具体文章，35:04 看编辑，44:12 看评分工具。Every 的完整逐字稿可能要求订阅。</p>
+ <label>迁移练习 · 编者设计</label><p>选一篇自己写过的技术博客，给它做一份读者可能会追问的问题表。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>请先扮演第一次接触这个主题的读者，指出三次逻辑跳跃。再扮演领域专家，只追问最有可能推翻结论的一处隐含假设。不要改稿，也不要给总分。</p></div>
+ <label>如何检验</label><p>请一位真实读者复述核心机制。AI 打分只用来找值得复查的段落。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=AcgrFWKQdoQ">节目录像 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://every.to/podcast/how-packy-mccormick-finds-his-next-big-idea-301d7f56-f082-4554-8686-f7b9ad6fd78d">分段目录与逐字稿 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.notboring.co/p/the-best-is-still-yet-to-come">2021 年终信 ↗</a></div></article><article id="p3" data-group="内容与写作" data-kind="英文·本人实验" data-name="Robin Sloan">
+ <div class="meta"><span>03　内容与写作</span> <small>英文·本人实验</small><button class="pin" aria-pressed="false" aria-label="收藏 Robin Sloan">☆</button></div>
+ <h3>Robin Sloan</h3><h4>为什么他拒绝了所有 AI 修订？</h4><p class="bio">2012 年已出版小说《Mr. Penumbra’s 24-Hour Bookstore》，2016 年前后开始实验机器辅助写作。</p>
+ <div class="fact"><b>公开做法</b><p>早年他尝试用老科幻故事训练的模型补写文本。2025 年又写脚本，循环让 Claude 先提出修订计划再执行。他展示了原句与修改建议，认为改动抹平了最有趣的表达，没有一条达到他的采用标准。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>短篇小说里，一句不太规整的话可能正是叙述者的声音。</p><label>判断与边界 · 编者观察</label><p>作者拒绝了更常规、解释更充分的改法。文中他也承认，有时很难完全说清为何不喜欢。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>保留拒稿样本。对照修改前后丢掉的节奏、视角和留白，比只保存成功稿更能看出一个人的审美。</p></div>
+ <label>原文从哪里看</label><p>先看 2025 年文中 Opening line adjustment，再回看早期 Writing with the machine。</p>
+ <label>迁移练习 · 编者设计</label><p>选自己的 200 字故事，标出一句故意不直白的话，先不告诉模型。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>仅做编辑诊断。挑出两处你想改得更清楚的地方，分别列出改动能带来的收益，以及原来的含混、节奏或幽默可能承载什么。不要直接替换原句。</p></div>
+ <label>如何检验</label><p>朗读两个版本。明确写下一条拒绝理由，并保留原稿。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.robinsloan.com/lab/claude-revision/">2025 修订实验与脚本入口 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.robinsloan.com/notes/writing-with-the-machine/">早期写作实验 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://us.macmillan.com/books/9781427227423/mrpenumbras24hourbookstore/">早期小说 ↗</a></div></article><article id="p4" data-group="内容与写作" data-kind="英文·本人引述" data-name="Farhad Manjoo">
+ <div class="meta"><span>04　内容与写作</span> <small>英文·本人引述</small><button class="pin" aria-pressed="false" aria-label="收藏 Farhad Manjoo">☆</button></div>
+ <h3>Farhad Manjoo</h3><h4>一个词找不准，就只请 AI 帮这一步</h4><p class="bio">科技专栏作家，2008 年已出版讨论信息与信念的《True Enough》。</p>
+ <div class="fact"><b>公开做法</b><p>他过去会翻词典、同义词词典和反复搜索。现在向 ChatGPT 描述词义或类比的一半，也会让它以首位读者的身份提出反驳。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>观点已经成形，但只想起半个类比，或找不到想要的词。</p><label>判断与边界 · 编者观察</label><p>词在具体句子里是否成立、读者会带出什么联想，仍由作者选。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把写作困难缩小到一个语义缺口。向模型交代哪些地方不能变，能比重写整段更好地保留声音。</p></div>
+ <label>原文从哪里看</label><p>在 Writing with AI 页面定位 Wordfinding 和 Farhad Manjoo，注意他如何描述过去的搜索成本。</p>
+ <label>迁移练习 · 编者设计</label><p>给同一句产品说明找三种表达，分别写给工程师、店主和普通用户。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>我想形容的是【含义】，但不能让人误解为【错误含义】。给五个替代词，每个放回原句，说明语气、常见搭配和最容易误读的地方。只替换这个词。</p></div>
+ <label>如何检验</label><p>删掉看似高级、却偷偷改变承诺的候选词。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://openai.com/chatgpt/use-cases/writing-with-ai/">本人谈找词 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://books.google.com/books?id=PFXKNAEACAAJ">2008 年著作 ↗</a></div></article><article id="p5" data-group="阅读与教育" data-kind="英文·现场演示" data-name="Steven Johnson">
+ <div class="meta"><span>05　阅读与教育</span> <small>英文·现场演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Steven Johnson">☆</button></div>
+ <h3>Steven Johnson</h3><h4>读过的书，能否帮你发现新故事？</h4><p class="bio">《The Ghost Map》等非虚构作品作者，长期积累读书笔记，后来参与 NotebookLM。</p>
+ <div class="fact"><b>公开做法</b><p>他和主持人把约 20 万英文词的 NASA 访谈资料和自 1999 年以来的读书笔记交给 NotebookLM。先整理时间线与问答，再从旧笔记找意外的历史关联，探索纪录片开头。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>研究阿波罗 1 号事故时，怎么把大量访谈与几十年的阅读积累联系起来？</p><label>判断与边界 · 编者观察</label><p>哪些材料能证明事故经过，哪些只是启发叙述的类比，需要分清。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>维护两类资料。直接证据回答“发生了什么”，个人积累负责生成“还可以怎样解释”。模型可以把两者连起来，作者要辨别连线是否可靠。</p></div>
+ <label>原文从哪里看</label><p>16:17 看读书摘录，19:02 看平时存什么，29:13 看纪录片构思，52:54 看开场稿。</p>
+ <label>迁移练习 · 编者设计</label><p>把一篇 Agent 事故复盘和五条自己的旧笔记放在一起。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>A 是事件材料，B 是我的旧笔记。先仅据 A 列时间线与证据位置，再从 B 找两种意外联系。分别说明相同的机制与不适用的部分，不能用 B 补 A 的事实。</p></div>
+ <label>如何检验</label><p>逐条删除类比，检查事实结论是否仍然成立。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://every.to/podcast/is-notebooklm-google-s-research-assistant-the-ultimate-tool-for-thought">案例与章节 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=8fiiWhma-iA">现场录像 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.penguinrandomhouse.com/books/295522/the-ghost-map-by-steven-johnson/9781101158531/">早期著作 ↗</a></div></article><article id="p6" data-group="阅读与教育" data-kind="中文·本人访谈" data-name="万维钢">
+ <div class="meta"><span>06　阅读与教育</span> <small>中文·本人访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 万维钢">☆</button></div>
+ <h3>万维钢</h3><h4>读书时把一闪而过的疑问追到底</h4><p class="bio">科普作家。《万万没想到》第一版获“中国好书”和文津图书奖。</p>
+ <div class="fact"><b>公开做法</b><p>在与香帅的对谈中，他说读书时会随时问 ChatGPT，听正反两面，再找原始研究核查。他举例把教育标签拆成直接教学和探索式学习，追问各自适用的条件。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>遇到“快乐教育”和“应试教育”这类熟悉的二分法，读者很容易直接选边。</p><label>判断与边界 · 编者观察</label><p>他明确提到自己要再查论文，防止出现虚假引用。访谈里的教育观点不能单凭模型回答确证。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>读社科书先检查概念是否可比。一个流行判断可能把教学方法、学习阶段与目标混在一起。</p></div>
+ <label>原文从哪里看</label><p>搜“快乐教育”，从前面“这几年，用AI给你带来了什么变化”开始，读到他怎样查研究。</p>
+ <label>迁移练习 · 编者设计</label><p>从一本心理学书中选一句看起来普遍成立的断言。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把这句判断拆成可观察的变量。分别给出它可能成立与失效的场景，再给我查找原始研究的中英文检索词。没有核验的论文不要列成引用。</p></div>
+ <label>如何检验</label><p>实际打开一项研究，核对人群、干预和结果是否支持书里的说法。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://tangya.blog.caixin.com/archives/284111?originReferrer=caixinsearch_pc">财新对谈 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://jp.tfswufe.edu.cn/opac/book/d237a3906956027bd21cd205576df29b">著作与奖项 ↗</a></div></article><article id="p7" data-group="阅读与教育" data-kind="英文·作者实验" data-name="Ethan Mollick">
+ <div class="meta"><span>07　阅读与教育</span> <small>英文·作者实验</small><button class="pin" aria-pressed="false" aria-label="收藏 Ethan Mollick">☆</button></div>
+ <h3>Ethan Mollick</h3><h4>拿自己写的书做一次阅读测试</h4><p class="bio">沃顿商学院教师，2020 年已出版创业研究著作 The Unicorn’s Shadow。</p>
+ <div class="fact"><b>公开做法</b><p>他把自己熟悉的书交给 Claude，先试摘要，再追问书中的隐喻等细节，并对照原作指出重复和小错误。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>如何分辨模型真的抓到了文本细节，还是只会概括大意？</p><label>判断与边界 · 编者观察</label><p>作者拥有一份隐形答案，知道什么是原文、什么是系统做出的推断。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>对陌生书的第一次使用可以从自己已经精读的一章开始。用已知材料测出误差，再决定能把哪些阅读环节交出去。</p></div>
+ <label>原文从哪里看</label><p>从 AI as reader and editor 读起，搜索 metaphors，看他怎样加大问题难度。</p>
+ <label>迁移练习 · 编者设计</label><p>拿自己写过的长文或已经精读的章节，提前列三个不易发现的细节。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>找出本章三个比喻的原文位置、被解释的对象和局限。随后找一个看似是比喻、实际上在描述事实的句子。找不到就留空。</p></div>
+ <label>如何检验</label><p>查看有没有重复计数、错误归因、找不到的原句。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.oneusefulthing.org/p/what-happens-when-ai-reads-a-book">本人实验 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2020/07/the-unicorns-shadow-2/">2020 年著作 ↗</a></div></article><article id="p8" data-group="阅读与教育" data-kind="英文·深度访谈" data-name="Sal Khan">
+ <div class="meta"><span>08　阅读与教育</span> <small>英文·深度访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Sal Khan">☆</button></div>
+ <h3>Sal Khan</h3><h4>一位好家教，什么时候不应该立刻给答案？</h4><p class="bio">先从亲自辅导亲属开始，随后创立 Khan Academy，长期研究个性化教学。</p>
+ <div class="fact"><b>公开做法</b><p>他在访谈中回顾亲自辅导学生的经历，以及团队怎样尝试通过提示让模型表现出导师的行动。他同时谈到早期模型的数学错误和个性化教学的目标。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>学生问一个问题时，回答眼前这题和补足前置能力可能是两件事。</p><label>判断与边界 · 编者观察</label><p>老师要根据学生先前的表现调整下一步，并持续检查是否真懂。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把教学拆成诊断、提示、等待与迁移测试。每次只给学习者下一步所需的信息。</p></div>
+ <label>原文从哪里看</label><p>Inner Cosmos 第 96 期，12:04–12:41 谈模型引导，约 15:02 谈以前怎样带学生。</p>
+ <label>迁移练习 · 编者设计</label><p>把网络协议或 RAG 检索当成一对一家教课。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>先用一道具体故障题判断我卡在哪里。每轮只问一句，等待我作答。若我答错，先给最小提示，不要直接公布答案。最后换一个表面不同、原理相同的例子。</p></div>
+ <label>如何检验</label><p>第二天不用 AI，自己解释新例子。能独立迁移才算过关。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.iheart.com/podcast/1119-inner-cosmos-with-david-e-110885566/episode/ep96-whats-the-future-of-education-in-an-ai-world-part-2-sal-khan-270361703/">本人访谈与文字稿 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://support.khanacademy.org/hc/en-us/articles/202483180-What-is-the-history-of-Khan-Academy">Khan Academy 早期经历 ↗</a></div></article><article id="p9" data-group="销售与创业" data-kind="英文·亲历复盘" data-name="Jason Lemkin">
+ <div class="meta"><span>09　销售与创业</span> <small>英文·亲历复盘</small><button class="pin" aria-pressed="false" aria-label="收藏 Jason Lemkin">☆</button></div>
+ <h3>Jason Lemkin</h3><h4>把优秀销售会做的判断教给 AI</h4><p class="bio">创办 EchoSign 并将公司出售给 Adobe，后来创办 SaaStr，长期经营企业软件销售。</p>
+ <div class="fact"><b>公开做法</b><p>他写到，团队提取表现出色的销售 Amelia 面向已有接触客户的真实邮件序列，观察语气、具体程度和怎样回应“现在时机不对”。门票、赞助和销售支持分开训练。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>同样一套产品，不同意向的客户不应该收到同一封跟进邮件。</p><label>判断与边界 · 编者观察</label><p>团队要判断何时收住价格谈判，何时转真人。另一次复盘还记录了 Agent 持续输出、实际上已停止及时吸收新资料的故障。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>从已验证的行为里提取条件。除了收集成交话术，还要保留暂缓、失效和不适用的样本，再检查资料是否新鲜。</p></div>
+ <label>原文从哪里看</label><p>第一篇直接读第 1 节；第二篇搜 pricing；第三篇看为何没有报警。业绩数字属于团队自述。</p>
+ <label>迁移练习 · 编者设计</label><p>把五次有效对话与五次无效对话脱敏，预留两条不参与归纳。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>只分析下列真实对话，不发消息。按客户阶段、异议原句、销售下一步、对方实际反应整理。提出三条有反例的跟进规则，标明何时应停止或由真人接管。</p></div>
+ <label>如何检验</label><p>用留出的对话检验阶段判断。若模型建议对明确拒绝者继续追销，这条规则必须修订。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.saastr.com/dear-saastr-what-should-i-know-before-rolling-out-our-first-ai-sdr/">本人拆解销售流程 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.saastr.com/the-reality-of-managing-10-ai-agents-in-production-what-weve-learned-building-our-ai-first-revenue-team-at-saastr/">团队上线复盘 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.saastr.com/you-cant-train-an-ai-agent-and-then-just-go-away-we-did-and-it-fell-off-the-rails/">数据失效复盘 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.saastr.com/my-4-year-anniversary-thoughts-on-selling-your-company/">EchoSign 经历 ↗</a></div></article><article id="p10" data-group="销售与创业" data-kind="英文·公开仓库" data-name="Garry Tan">
+ <div class="meta"><span>10　销售与创业</span> <small>英文·公开仓库</small><button class="pin" aria-pressed="false" aria-label="收藏 Garry Tan">☆</button></div>
+ <h3>Garry Tan</h3><h4>先判断你在创业，还是想练手</h4><p class="bio">Posterous 联合创始人，2008 年进入 YC，后长期从事创业辅导与投资。</p>
+ <div class="fact"><b>公开做法</b><p>他名下的 gstack 仓库把 Office Hours 写成分支流程。创业分支追问需求证据、现有替代、具体对象、最小切口、实际观察和未来适配。个人项目有另一条探索路线。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>同一句“我想做个产品”，背后可能是要找到客户，也可能只是想练一门技术。</p><label>判断与边界 · 编者观察</label><p>这是公开项目里的流程设计，不能据此推断他每次辅导都完整照做，也不能把所有贡献归于一个人。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>在提供建议前先确定成功标准。付费业务需要来自客户的证据，个人探索可以用学习成果验收。</p></div>
+ <label>原文从哪里看</label><p>先看 SKILL.md.tmpl 的 description 和 Startup mode，再看 SKILL.md 如何按需加载步骤。</p>
+ <label>迁移练习 · 编者设计</label><p>对你的演唱会选座模拟器分别以练习项目和付费服务做两次评审。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>第一步只问我做这件事的目的。若是商业产品，追问最近一位真实用户如何解决、实际付出了什么、什么会推翻我的判断。若是练手项目，帮我定义一次最小可展示的成果。</p></div>
+ <label>如何检验</label><p>两份计划的首个动作应该不同。前者应当能找到真实需求证据，后者应当能验证技术。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md.tmpl">流程源模板 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md">公开执行文件 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.ycombinator.com/blog/welcome-garry-and-aaron">YC 早期介绍 ↗</a></div></article><article id="p11" data-group="商业研究" data-kind="英文·访谈实验" data-name="Jesse Beyroutey">
+ <div class="meta"><span>11　商业研究</span> <small>英文·访谈实验</small><button class="pin" aria-pressed="false" aria-label="收藏 Jesse Beyroutey">☆</button></div>
+ <h3>Jesse Beyroutey</h3><h4>模型回答得很漂亮，却换了一个问题</h4><p class="bio">IA Ventures 投资人，2016 年已入选 Forbes 风投领域 30 Under 30。</p>
+ <div class="fact"><b>公开做法</b><p>他与 Dan Shipper 先用 TradingView 筛选，再把数据和假设交给 Gemini。发现目标被换掉后，他改问该怎样构造筛选条件。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>想研究一家公司是否被低估，模型却挑出一批增长潜力大的公司。</p><label>判断与边界 · 编者观察</label><p>他能识别高增长和低估之间的概念差异。这个节目展示研究过程，不证明 AI 能提高投资回报。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先把目标和容易混淆的代理指标并排写出来。模型偏离目标时，重做筛选规则可能比换一批候选更有价值。</p></div>
+ <label>原文从哪里看</label><p>先读节目说明中 Be open to restarting from scratch，再听 05:27、22:38 和 34:41。</p>
+ <label>迁移练习 · 编者设计</label><p>把这个方法迁移到找副业。为“能付费的需求”和“被讨论很多的需求”各举一个反例。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>我要找真实付费意向。请审查我的筛选表，标出哪些指标只是热度，哪些能观察到真实付出。为每个代理指标构造一个高分却没人付费的反例。</p></div>
+ <label>如何检验</label><p>删除浏览量后，能否仍凭重复使用、已有花费或试付订单排序？</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://every.to/podcast/can-gemini-1-5-pro-beat-our-best-stock-trade">节目与实验说明 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://tollbit.forbes.com/pictures/glil45jlj/jesse-beyroutey-26/">2016 年人物记录 ↗</a></div></article><article id="p12" data-group="产品与管理" data-kind="中文·本人访谈" data-name="少楠">
+ <div class="meta"><span>12　产品与管理</span> <small>中文·本人访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 少楠">☆</button></div>
+ <h3>少楠</h3><h4>旧书重读得更慢，旧笔记却用得更多</h4><p class="bio">EverMemo、flomo 等产品的创作者，早在 2013 年就参与笔记产品开发。</p>
+ <div class="fact"><b>公开做法</b><p>他重读德鲁克《成果管理》时，把自己的处境带进 Claude Code，追问当年的条件和局限。另一次要教同事面试，他搜出十几张自己的旧卡片，让 Claude 整理成文档。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>业务问题往往和以前读过的东西有关，只是想不起来在哪里。</p><label>判断与边界 · 编者观察</label><p>自己先圈定有用材料，再判断过去的经验放到眼前是否还成立。他提到如今一天可能只读两三页。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>读管理书时用手头的决定组织问题。相同的笔记，换一项决策就值得重新组合。</p></div>
+ <label>原文从哪里看</label><p>在访谈里分别搜“成果管理”和“实习生”。这两段也适合连着 Steven Johnson 对照读。</p>
+ <label>迁移练习 · 编者设计</label><p>从自己做过的三次系统排障里整理出一份新人排查清单。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>我给你一条书中的管理原则、一项真实决定和五条旧笔记。先重建这条原则适用的条件，再找我经历中的一个反例。分别说明今天应保留和放弃什么。</p></div>
+ <label>如何检验</label><p>读完要能改动一条当前工作规则，并说明为何不照搬书中结论。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://elsewhere.news/zh/ainow/ai-flomo">中文访谈 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://shaonan.blog/about/">本人履历 ↗</a></div></article><article id="p13" data-group="产品与管理" data-kind="英文·现场演示" data-name="Rachel Wolan">
+ <div class="meta"><span>13　产品与管理</span> <small>英文·现场演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Rachel Wolan">☆</button></div>
+ <h3>Rachel Wolan</h3><h4>会前五分钟，助手应该递来什么？</h4><p class="bio">2019 年已在 LiveRamp 担任产品副总裁，后任 Webflow 首席产品官。</p>
+ <div class="fact"><b>公开做法</b><p>她把日历、邮件等接入自建助手，展示早晨如何看信息卡，如何为播客、会议和晚宴准备材料，以及怎样主动要求直接的反馈。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>日程表能告诉你下一场见谁，却不一定能提醒你上次答应了什么。</p><label>判断与边界 · 编者观察</label><p>由她挑选不同场合需要看到什么，哪些反馈值得采取行动。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>管理助手的价值取决于信息何时出现。给即将发生的决定准备一张短卡，比再发一份通用日报更好验证。</p></div>
+ <label>原文从哪里看</label><p>06:26 看助手，10:00 看早晨流程，14:14 看卡片，23:31 看晚宴准备。</p>
+ <label>迁移练习 · 编者设计</label><p>先不接公司系统，用两份脱敏纪要和明天的一项日程模拟。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>仅据以下材料生成一张会前卡。列本次必须决定的事、上次未兑现的承诺、分歧证据、一个应当面询问的问题。每条标出处，没有证据就留空。</p></div>
+ <label>如何检验</label><p>用一分钟读完。删除不会改变本次提问或决策的信息。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/p/how-webflows-cpo-built-an-ai-chief">演示与时间轴 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://girlgeek.io/speaker/rachel-wolan/">2019 年产品履历 ↗</a></div></article><article id="p14" data-group="产品与管理" data-kind="英文·长访谈" data-name="Jenny Wen">
+ <div class="meta"><span>14　产品与管理</span> <small>英文·长访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Jenny Wen">☆</button></div>
+ <h3>Jenny Wen</h3><h4>设计师什么时候回到 Figma？</h4><p class="bio">先后在 Dropbox、Square、Shopify 从事设计，曾在 Figma 带领 FigJam 与 Slides 相关团队。</p>
+ <div class="fact"><b>公开做法</b><p>她谈到通过 Claude Code 参与前端工作，还会回到 Figma 并排探索多种方向、精修交互。给工程师反馈时会解释理由，并指向设计系统。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>工程师已经做出能运行的界面，设计师在哪些环节加入？</p><label>判断与边界 · 编者观察</label><p>能跑的第一版不一定是值得保留的方向。设计者决定哪些方案需要并排比较，哪些细节必须统一。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把发散与收敛分成两种动作。先廉价比较互斥的布局，再为选中的方案投入实现成本。</p></div>
+ <label>原文从哪里看</label><p>10:32 附近看团队如何工作；18:57 起听工具与设计判断。可用下方原始节目核对访谈整理。</p>
+ <label>迁移练习 · 编者设计</label><p>为同一座位预览页画两个低保真版本，一个先选区，一个先看视野。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>使用相同数据与文案，给出两种不同的信息层级，分别解释第一次访问的人先看到什么、下一步点哪里、最可能误解什么。先不写组件。</p></div>
+ <label>如何检验</label><p>让没看过设计的人完成相同任务。比较第一次点击和犹豫点，不只问哪版好看。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/p/the-design-process-is-dead">原始节目与人物介绍 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=eh8bcBIAAFo">录像 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://summaraise.com/en/v/eh8bcBIAAFo/">分段整理（次级资料） ↗</a></div></article><article id="p15" data-group="影像与摄影" data-kind="英文·导演访谈" data-name="Paul Trillo">
+ <div class="meta"><span>15　影像与摄影</span> <small>英文·导演访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Paul Trillo">☆</button></div>
+ <h3>Paul Trillo</h3><h4>近七百段素材，只留下约五十多段</h4><p class="bio">2016 年已有导演专访，长期拍摄广告、短片和实验影像。</p>
+ <div class="fact"><b>公开做法</b><p>他在采访中估计，用 Sora 为一支音乐视频生成近 700 段素材，最终采用约 55–56 段。部分节省下来的时间又投入了剪辑和来回推敲。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>生成画面变容易后，导演的时间花到哪里去了？</p><label>判断与边界 · 编者观察</label><p>导演负责判断镜头是否承担叙事功能、相邻镜头是否能连起来。数量来自本人回忆，无须照搬这个比例。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>更大的候选空间让筛选变得更重要。先写淘汰标准，再扩大尝试范围。</p></div>
+ <label>原文从哪里看</label><p>原文搜 almost 700 和 editing process，连读关于生成量与剪辑时间的两段。</p>
+ <label>迁移练习 · 编者设计</label><p>用自己拍的 20 张街景照片选出一组五张的微型叙事，不必生成新画面。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>按开场、建立环境、转折、细节、收尾整理这些照片编号。提出两种顺序，标出每组里单张很好但放进去会打断节奏的照片。</p></div>
+ <label>如何检验</label><p>去掉最喜欢的一张，观察整组是否更连贯。说清最终舍弃它的理由。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://nofilmschool.com/ai-music-video">No Film School 访谈 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://medium.com/thenextgag-interviews/paul-trillo-director-big-block-1f019ddb12b7">2016 年导演访谈 ↗</a></div></article><article id="p16" data-group="影像与摄影" data-kind="英文·对照教程" data-name="Scott Kelby">
+ <div class="meta"><span>16　影像与摄影</span> <small>英文·对照教程</small><button class="pin" aria-pressed="false" aria-label="收藏 Scott Kelby">☆</button></div>
+ <h3>Scott Kelby</h3><h4>同一张照片，只改变一个修图选项</h4><p class="bio">摄影与 Photoshop 教育者，早年已出版面向 Lightroom 用户的 Photoshop 教材。</p>
+ <div class="fact"><b>公开做法</b><p>他先放大目标，用传统移除工具处理并展示不理想的结果。撤销后开启生成式选项，在同一张照片的相同位置重做。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>楼梯下的一处亮斑会抢走视线，应该用哪种方式处理？</p><label>判断与边界 · 编者观察</label><p>先判断干扰视觉的究竟是什么，再检查工具有没有破坏原来的结构。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>对比工具时固定素材和改动目标。同一原图上的局部对照能暴露结果图里看不出来的副作用。</p></div>
+ <label>原文从哪里看</label><p>按 STEP ONE 到 STEP THREE 看前后图，尤其看撤销后唯一改变了什么。</p>
+ <label>迁移练习 · 编者设计</label><p>用你自己的街景照片，只调整远处铁塔的颜色，保护周围音响、监控和建筑。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>先列目标区域、必须保留的邻接物、容易漏掉的细杆和需要放大检查的边界。不要修改图片。看完两版后只报告超出目标区域的变化。</p></div>
+ <label>如何检验</label><p>分别在全图和放大视图检查。若用于纪实展示，要清楚标注实质性修改。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://lightroomkillertips.com/does-lightrooms-remove-tools-generative-ai-feature-really-make-a-big-difference/">本人图文实测 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://scottkelby.com/my-new-book-photoshop-for-lightroom-users-is-here/">早期教材 ↗</a></div></article><article id="p17" data-group="工程与研究" data-kind="中文·本人文章" data-name="宝玉（Jim Liu）">
+ <div class="meta"><span>17　工程与研究</span> <small>中文·本人文章</small><button class="pin" aria-pressed="false" aria-label="收藏 宝玉（Jim Liu）">☆</button></div>
+ <h3>宝玉（Jim Liu）</h3><h4>一篇长文翻译错了，只重做哪一步？</h4><p class="bio">资深工程管理者，《软件工程之美》专栏作者。把工程经验用于长期翻译实践。</p>
+ <div class="fact"><b>公开做法</b><p>他记录了从手写提示词到 Agent 工作流的演变。先抽术语、隐喻和背景，生成共享指令，再分块并行翻译、合并审校，保存各步文件。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>从一次性翻译变成长文分块后，术语漂移、漏译和返工开始成为主要问题。</p><label>判断与边界 · 编者观察</label><p>决定什么质量值得投入更多成本，以及何时纠正术语与风格。不能把他的工程履历直接等同于职业译者资历。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>可以把复杂任务设计成可单独返工的步骤。先留下检查点，才能知道应改词表、改某段，还是改最终审校。</p></div>
+ <label>原文从哪里看</label><p>先读“从串行到并行，解决一致性问题”和“所有产物都保存成文件”。想看实现，再到仓库搜索 baoyu-translate。</p>
+ <label>迁移练习 · 编者设计</label><p>选一篇包含多处 context、memory 的 Agent 长文，故意更改其中一个术语的译法。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>暂不翻译。先列术语、多个可能义项、当前上下文的选择依据和需要人工确认的专名。每项注明影响的段落编号，等确认后再逐段处理。</p></div>
+ <label>如何检验</label><p>改一条术语后，能否只重做相关内容？最后仍要全文检查一致性。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://old.baoyu.io/blog/2026-03-05/i-built-a-translator-skill">本人工作流 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/jimliu/baoyu-skills">作者仓库 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.baoyu.io/blog/2026-08-31/ai-native-thinking">本人分享与经历 ↗</a></div></article><article id="p18" data-group="工程与研究" data-kind="英文·详细实录" data-name="Simon Willison">
+ <div class="meta"><span>18　工程与研究</span> <small>英文·详细实录</small><button class="pin" aria-pressed="false" aria-label="收藏 Simon Willison">☆</button></div>
+ <h3>Simon Willison</h3><h4>为什么同样一句指令，别人未必写得出？</h4><p class="bio">Django 联合创始人、Datasette 作者，长期从事开源软件和数据工具开发。</p>
+ <div class="fact"><b>公开做法</b><p>他公开了 Claude Code 实例，解释为什么自己能预判这件事做得成。他对 Git、GitHub Actions、Pages 和模型工具的经验，影响了任务选择和指令。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>想根据 Git 历史生成一个网页，怎样向 Agent 交代足够的信息？</p><label>判断与边界 · 编者观察</label><p>本人负责评估可行性、运行验证、识别需要人工接管的时刻。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把高手指令里没有解释的名词圈出来。它们通常指向他默认掌握的能力、环境和故障模式。</p></div>
+ <label>原文从哪里看</label><p>先读 LLMs amplify existing expertise，再倒回 A detailed example using Claude Code，最后读 Be ready for the human to take over。</p>
+ <label>迁移练习 · 编者设计</label><p>拿同一份日志生成故障时间线，一次只讲目标，一次补上关联键、时区和重试语义。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>分析这条开发任务依赖哪些未写明的知识。分别标出数据来源、环境能力、失败方式、最低验证条件。先提出未知项，等我回答后再写实现。</p></div>
+ <label>如何检验</label><p>比较两次结果漏掉的事件和错误合并数。把真正改变结果的约束留进项目文档。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://simonwillison.net/2025/Mar/11/using-llms-for-code/">本人长文与实例 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://simonwillison.net/about/">个人履历 ↗</a></div></article><article id="p19" data-group="工程与研究" data-kind="英文·本人复盘" data-name="Mitchell Hashimoto">
+ <div class="meta"><span>19　工程与研究</span> <small>英文·本人复盘</small><button class="pin" aria-pressed="false" aria-label="收藏 Mitchell Hashimoto">☆</button></div>
+ <h3>Mitchell Hashimoto</h3><h4>让 AI 重做自己已经做完的工作</h4><p class="bio">HashiCorp 联合创始人，参与 Vagrant、Terraform 等开发工具的建设。</p>
+ <div class="fact"><b>公开做法</b><p>他用 Claude Code 重做已经亲手完成的工作，逐步扩大委派范围。随后把反复出现的问题转化为环境、工具和规则方面的改进。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>第一次用 Agent 做陌生项目，很难判断它省下了时间还是埋下了错误。</p><label>判断与边界 · 编者观察</label><p>选择自己熟悉的任务作为参照，观察哪些失误会重复，以及何时值得自动化。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先在有答案的任务上练委派，再迁移到未知问题。对新手尤其有用，因为你能看到自己的知识缺口。</p></div>
+ <label>原文从哪里看</label><p>Step 2 · Reproduce Your Own Work 和 Step 5 · Engineer the Harness。</p>
+ <label>迁移练习 · 编者设计</label><p>在一次已修复 Bug 的旧版本中还原现场，先隐藏修复提交。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>从当前版本和脱敏报错提出三个可证伪的原因，写一个能稳定失败的最小测试。先不动生产代码，不查看后续修复记录。</p></div>
+ <label>如何检验</label><p>拿历史 PR 逐项核对。若多次遗漏同一边界，增加回归测试。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://mitchellh.com/writing/my-ai-adoption-journey">本人复盘 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://mitchellh.com/">个人履历 ↗</a></div></article><article id="p20" data-group="工程与研究" data-kind="英文·实验协议" data-name="Andrej Karpathy">
+ <div class="meta"><span>20　工程与研究</span> <small>英文·实验协议</small><button class="pin" aria-pressed="false" aria-label="收藏 Andrej Karpathy">☆</button></div>
+ <h3>Andrej Karpathy</h3><h4>如何把一次研究尝试变成能反复执行的实验？</h4><p class="bio">曾在斯坦福教授 CS231n，2017–2022 年任 Tesla AI 负责人。</p>
+ <div class="fact"><b>公开做法</b><p>他公开的 autoresearch 项目规定训练时间预算、不可修改的评估代码、比较指标、日志及保留或丢弃规则。对收益很小但复杂度很高的改动，协议还要求考虑取舍。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>Agent 能不断试新方案，谁决定哪个结果值得留下？</p><label>判断与边界 · 编者观察</label><p>人先定实验问题与可接受的复杂度。这是项目协议，不足以代表他所有日常研究流程。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>让执行者自由修改候选方案，锁定裁判和成本预算。额外留一套从未参与调参的数据，防止针对单个分数优化过头。</p></div>
+ <label>原文从哪里看</label><p>打开 program.md，搜索 prepare.py、Simplicity criterion、keep 与 discard。</p>
+ <label>迁移练习 · 编者设计</label><p>迁移到 RAG 切分实验。锁定解析、向量模型、召回参数和测试题，只替换切片方案。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>在固定题集上比较三种切片，先写实验计划。记录命中率、延迟、切片数及失败样例，不许改评分脚本。每轮只变一个参数，最后在留出集复查。</p></div>
+ <label>如何检验</label><p>如果收益来自调低评估难度，整轮作废。记录负结果，防止下次重复尝试。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://github.com/karpathy/autoresearch/blob/master/program.md">本人项目实验协议 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://karpathy.ai/">个人履历 ↗</a></div></article><article id="p21" data-group="后端与架构" data-kind="英文·本人文章" data-name="Salvatore Sanfilippo">
+ <div class="meta"><span>21　后端与架构</span> <small>英文·本人文章</small><button class="pin" aria-pressed="false" aria-label="收藏 Salvatore Sanfilippo">☆</button></div>
+ <h3>Salvatore Sanfilippo</h3><h4>Redis 作者为什么让 AI 写用完就扔的代码？</h4><p class="bio">网名 antirez，Redis 创始人，长期开发数据库和系统软件。</p>
+ <div class="fact"><b>公开做法</b><p>他列出两种日常使用方式。在 Redis Vector Sets 开发中提前找出缺陷；让模型编写可丢弃的原型，快速检验一个想法的性能和可行性。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>新算法在白板上可行，值不值得投入正式实现？</p><label>判断与边界 · 编者观察</label><p>原型只需回答眼前的问题。是否值得进主干，还要经过维护成本和工程质量的判断。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>分清探索性代码与生产代码。原型的产物可以是一条否定结论，提前放弃也是有价值的结果。</p></div>
+ <label>原文从哪里看</label><p>文章开头第 1–3 点，搜索 Vector Sets、throw away code 和 pair-design。</p>
+ <label>迁移练习 · 编者设计</label><p>为同一批文本分别做内存遍历和倒排索引，先判断规模是否值得引入额外依赖。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>先列一个可能推翻优化预期的假设。写独立基准，固定输入和硬件，分别报告构建时间、峰值内存和查询延迟。不要修改生产代码。</p></div>
+ <label>如何检验</label><p>用生产规模附近的数据复跑。若收益仅来自忽略初始化成本，不采纳该结论。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://antirez.com/news/154">本人编程实践 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://antirez.com/news/398">早期 Redis 公告 ↗</a></div></article><article id="p22" data-group="全栈开发" data-kind="英文·现场演示" data-name="Peter Steinberger">
+ <div class="meta"><span>22　全栈开发</span> <small>英文·现场演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Peter Steinberger">☆</button></div>
+ <h3>Peter Steinberger</h3><h4>做一个耗时功能，为什么先建缓存？</h4><p class="bio">PSPDFKit 创始人，长期开发移动端 SDK。</p>
+ <div class="fact"><b>公开做法</b><p>他现场展示用 Codex 做社交账号匹配分析，涉及外部接口、缓存表、后台任务与流式界面。文章总结了怎样喂入报错、按需补文档和隔离协议实验。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>开发 Arena 功能时，每次调界面都重新发起分析会拖慢调试。</p><label>判断与边界 · 编者观察</label><p>人先识别哪一步昂贵，再安排最有利于反复试验的顺序。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>别把昂贵且不稳定的外部调用绑死在每一次前端刷新上。</p></div>
+ <label>原文从哪里看</label><p>先看 What we built 与 Tactics that mattered，再看页面中的约一小时录屏。文字部分标明有 AI 辅助整理。</p>
+ <label>迁移练习 · 编者设计</label><p>给座位模拟器加入场馆解析进度面板，避免每次改 UI 都重跑图片识别。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把这条链路分成昂贵计算、可重放数据和界面三层。只生成模拟响应与重放脚本，包含超时、部分结果、成功三种状态。</p></div>
+ <label>如何检验</label><p>断开外部接口仍能演示三种状态。最后用一次真实请求核对数据契约。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://steipete.me/posts/2025/live-coding-session-building-arena">Arena 开发录像 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://steipete.me/about">个人经历 ↗</a></div></article><article id="p23" data-group="全栈开发" data-kind="英文·本人复盘" data-name="Addy Osmani">
+ <div class="meta"><span>23　全栈开发</span> <small>英文·本人复盘</small><button class="pin" aria-pressed="false" aria-label="收藏 Addy Osmani">☆</button></div>
+ <h3>Addy Osmani</h3><h4>让下一次提交小到自己能讲清楚</h4><p class="bio">2012 年加入 Google，长期从事浏览器、前端性能与开发工具工作。</p>
+ <div class="fact"><b>公开做法</b><p>他先用规格明确目标，再切成小步；每次提供相关上下文、检查测试和差异，频繁提交，保留可以退回的版本。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>一个功能横跨多层，模型一次改完后很难看出哪里引入回归。</p><label>判断与边界 · 编者观察</label><p>提交边界应对应可解释的行为。一个大补丁即使能跑，也可能很难独立检查。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>用每步能回答什么问题来拆需求，别只按文件夹分活。</p></div>
+ <label>原文从哪里看</label><p>读 Break work into small, iterative chunks、Keep a human in the loop 和 Commit often。</p>
+ <label>迁移练习 · 编者设计</label><p>把批量上传拆成最小成功路径、部分失败、重试与权限校验。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把这项需求拆成最多四个可独立验证的提交。列出每步用户能观察到的变化、必须通过的测试、退回这步的影响。先不写代码。</p></div>
+ <label>如何检验</label><p>随机挑一次提交，确认不用阅读后续补丁也能解释其动机。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://addyosmani.com/blog/ai-coding-workflow/">工作流原文 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://addyosmani.com/blog/joining-google/">2012 年入职记录 ↗</a></div></article><article id="p24" data-group="后端与架构" data-kind="中文·访谈整理" data-name="Robert C. Martin">
+ <div class="meta"><span>24　后端与架构</span> <small>中文·访谈整理</small><button class="pin" aria-pressed="false" aria-label="收藏 Robert C. Martin">☆</button></div>
+ <h3>Robert C. Martin</h3><h4>指标能替代逐行审查吗？</h4><p class="bio">《Clean Code》作者，软件架构与敏捷开发实践者，常称 Uncle Bob。</p>
+ <div class="fact"><b>公开做法</b><p>在 Matt Pocock 的访谈中，他谈到试验用测试和复杂度等约束替代逐行审阅，同时承认架构规划自动化还不理想，仍需迭代复盘模块关系。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>代码生成变多后，人应该把审查时间放在哪？</p><label>判断与边界 · 编者观察</label><p>这是他自己的实验。报道同时呈现 Grady Booch 对指标盲区的担忧，不能据此跳过关键代码评审。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把能机械验证的要求写进 CI，单独列出指标无法判断的业务不变量。</p></div>
+ <label>原文从哪里看</label><p>InfoQ 中文节译，搜“架构规划”和“CRAP 评分”。先看双方分歧，再看本人解释。</p>
+ <label>迁移练习 · 编者设计</label><p>检查一个单测覆盖充分的接口是否存在跨模块耦合。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把本次变更分成可由测试证明的行为、需要人工追踪的接口契约、仍需产品确认的业务规则。每类提出一个可能漏过现有检查的情形。</p></div>
+ <label>如何检验</label><p>拿一个已知的逻辑回归试检。覆盖率不变而错误未发现，就需要补行为断言。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.infoq.cn/article/ogFMPSyD3LqR9RtbIRky">InfoQ 对话节译 ↗</a></div></article><article id="p25" data-group="测试与质量" data-kind="英文·本人实验" data-name="Birgitta Böckeler">
+ <div class="meta"><span>25　测试与质量</span> <small>英文·本人实验</small><button class="pin" aria-pressed="false" aria-label="收藏 Birgitta Böckeler">☆</button></div>
+ <h3>Birgitta Böckeler</h3><h4>AI 说自己做了 TDD，真的有帮助吗？</h4><p class="bio">Thoughtworks 杰出工程师，有二十多年开发、架构及技术领导经历。</p>
+ <div class="fact"><b>公开做法</b><p>她设置不同规模的新项目任务，分批比较带与不带 TDD 指令的结果，另用模型盲评产物，随后查看轨迹。小样本里没有看到先写测试稳定占优。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>在提示词中要求先写测试，是否会让产物更好？</p><label>判断与边界 · 编者观察</label><p>样本少，评分主要由另一个模型完成。没有充分依据把实验结论推广到存量业务。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>审查实际运行过程，区分“写过测试”“先看到测试失败”和“测试真的约束行为”。</p></div>
+ <label>原文从哪里看</label><p>The setup → Results → Test first 与 Red-green 几节，注意作者列出的局限。</p>
+ <label>迁移练习 · 编者设计</label><p>在同一工单上跑两套工作方式，用独立隐藏用例检验两版。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>请只读这份执行日志。给出测试第一次失败、实现变化、测试转绿的时间点。区分编译失败和业务断言失败，缺失证据标未知。</p></div>
+ <label>如何检验</label><p>故意改坏一个分支，确认测试会因预期原因失败。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://martinfowler.com/articles/exploring-gen-ai/tdd-in-the-agent-loop.html?trk=public_post_comment-text">试验设计与原始观察 ↗</a></div></article><article id="p26" data-group="测试与质量" data-kind="英文·本人复盘" data-name="Lisa Crispin">
+ <div class="meta"><span>26　测试与质量</span> <small>英文·本人复盘</small><button class="pin" aria-pressed="false" aria-label="收藏 Lisa Crispin">☆</button></div>
+ <h3>Lisa Crispin</h3><h4>资深测试专家怎样学会和 Agent 配合？</h4><p class="bio">与 Janet Gregory 合著《Agile Testing》，长期教授敏捷测试。</p>
+ <div class="fact"><b>公开做法</b><p>她找 Katja Obring 结对学习，用 Claude Code 和 VS Code 练习把 Google Docs 博客草稿转成 Markdown，再送到 WordPress 草稿箱。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>熟悉质量工程，但很久没用 IDE，怎样弄清编程助手在真实流程里会做什么？</p><label>判断与边界 · 编者观察</label><p>让自己熟知流程的人参与试验，目标是看懂工具行为。最终落在草稿状态，便于人检查。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>新工具最好的第一项考题，往往是你自己最熟悉、最容易发现错漏的小任务。</p></div>
+ <label>原文从哪里看</label><p>Pairing to learn, one-on-one → Feeling freed up。</p>
+ <label>迁移练习 · 编者设计</label><p>将自己的一篇 Hugo 博客转换为另一个站点的导入草稿。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>仅生成本地预览，列出标题、链接、代码块和图片的迁移规则。碰到不认识的格式做标记，不要发布。</p></div>
+ <label>如何检验</label><p>逐项检查引号、嵌套列表和资源路径，保留有代表性的失败输入。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://lisacrispin.com/2026/07/10/my-ai-learning-journey/">学习实录 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://lisacrispin.com/agile-testing-book-is-now-out/?trk=article-ssr-frontend-pulse_little-text-block">作者书目 ↗</a></div></article><article id="p27" data-group="Agent 评测" data-kind="英文·本人教程" data-name="Hamel Husain">
+ <div class="meta"><span>27　Agent 评测</span> <small>英文·本人教程</small><button class="pin" aria-pressed="false" aria-label="收藏 Hamel Husain">☆</button></div>
+ <h3>Hamel Husain</h3><h4>怎样把专家的好坏判断教给评测器？</h4><p class="bio">曾在 Airbnb 与 GitHub 工作，参与 CodeSearchNet，长期实践机器学习与 AI 评测。</p>
+ <div class="fact"><b>公开做法</b><p>他让领域负责人对样本作通过或不通过的判断并写出理由，反复校准评审模型。对于 Agent，先看端到端任务，再按失败轨迹拆解工具名、参数、结果与最终状态。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>模型回答通顺，领域人员却不愿交给客户，问题出在哪？</p><label>判断与边界 · 编者观察</label><p>目标由业务专家定义。能用程序核验的结果优先写断言，主观标准则用独立样本检查一致性。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先积累有理由的拒绝案例，再谈自动打分。评价标准不可直接从工具调用是否成功推出。</p></div>
+ <label>原文从哪里看</label><p>第一篇 Step 3、5、6，第二篇 How do I test tool calls?。</p>
+ <label>迁移练习 · 编者设计</label><p>用售后工单做一份评测表，分别检查回复内容和订单数据库的最终状态。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>给定以下人工判例，提炼通过条件。区分确定性检查与需要语义判断的项，给出两个“话说对了但事没办成”的反例，不要给自己生成的样本打分。</p></div>
+ <label>如何检验</label><p>留出一组人工判例，分别看误放与误杀，优先回查高代价错误。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://hamel.dev/blog/posts/llm-judge/">评审模型长文 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://hamel.dev/blog/posts/evals-faq/how-do-i-evaluate-agentic-workflows.html">Agent 评测 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://hamel.dev/index.html">个人履历 ↗</a></div></article><article id="p28" data-group="研发管理" data-kind="中文·本人访谈" data-name="许晓斌">
+ <div class="meta"><span>28　研发管理</span> <small>中文·本人访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 许晓斌">☆</button></div>
+ <h3>许晓斌</h3><h4>阿里研发团队怎样给 AI 代码把关？</h4><p class="bio">受访时任阿里巴巴技术风险和效能部技术总监，负责研发运维基础设施相关工作。</p>
+ <div class="fact"><b>公开做法</b><p>他介绍自己用 GPT 找论文线索、熟悉新语言与框架，也谈到团队自用 Aone Copilot。无论代码来自人还是模型，均要求走代码评审和 CI。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>研发团队引入生成工具，是不是要重新制定代码准入标准？</p><label>判断与边界 · 编者观察</label><p>他区分工具使用频率与团队实际效率，还把长期技术债联系到架构和管理决策。访谈描述的是当时的团队。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>采用率只是过程数据。衡量效率还应看评审时间、返工和缺陷。</p></div>
+ <label>原文从哪里看</label><p>“不支持才需要问为什么”一节，接着读质量控制和技术债的追问。</p>
+ <label>迁移练习 · 编者设计</label><p>做一轮本地小样本复盘，比较两项难度相近的后端任务。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>对照这两份匿名开发记录，拆出需求澄清、实现、审查、返工和验证耗时。不要把任务难度不同造成的差异归因于 AI。</p></div>
+ <label>如何检验</label><p>如写码快但返工增加，单独记录净节省，别用代码行数替代交付。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.infoq.cn/news/o6zs8d0qxV4c7RZDevUw">InfoQ 技术管理访谈 ↗</a></div></article><article id="p29" data-group="后端与架构" data-kind="中文·本人文章" data-name="云风">
+ <div class="meta"><span>29　后端与架构</span> <small>中文·本人文章</small><button class="pin" aria-pressed="false" aria-label="收藏 云风">☆</button></div>
+ <h3>云风</h3><h4>自己坚持手写代码，为什么又用 AI 读小说？</h4><p class="bio">开源服务端框架 Skynet 作者，长期写游戏开发与系统工程博客。</p>
+ <div class="fact"><b>公开做法</b><p>他试用 OpenCode，但在 Soluna 的工作记录中仍强调自己手敲代码，也接受合作者使用 AI。读英文科幻时，他用中英逐段对照，遇到语义不通再追问 Gemini。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>同一位工程师，在不同活动中愿意交出去的工作有何区别？</p><label>判断与边界 · 编者观察</label><p>写代码时他重视理解和可靠性；读小说时希望能回到原文感受语言。这两篇文章是不同情境下的个人选择。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先确定哪部分体验希望自己保留，再决定是否提速。保留原始材料，让误读可以被发现。</p></div>
+ <label>原文从哪里看</label><p>工程文章读“为什么不把一些工作交给 agent”；读书文章搜 We/Our，看代词怎么牵出语境。</p>
+ <label>迁移练习 · 编者设计</label><p>读一页陌生的框架源码，自己解释后再让模型标出歧义。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>不要重写实现。按原始行号对照我的解释，只指出遗漏的前置条件、状态变化和不确定处，保留原始标识符。</p></div>
+ <label>如何检验</label><p>合上解释，手动推一遍输入如何改变状态。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://blog.codingnow.com/2026/12/soluna.html">Soluna 工作记录 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://blog.codingnow.com/2026/02/ai_reading.html">用 AI 辅助读书 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/cloudwu/skynet">Skynet 仓库 ↗</a></div></article><article id="p30" data-group="产品与需求" data-kind="英文·现场演示" data-name="Marily Nika">
+ <div class="meta"><span>30　产品与需求</span> <small>英文·现场演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Marily Nika">☆</button></div>
+ <h3>Marily Nika</h3><h4>从论坛讨论走到可点击原型</h4><p class="bio">Google AI 产品负责人，曾从事 AR/VR 产品管理。</p>
+ <div class="fact"><b>公开做法</b><p>以智能冰箱为演示题，她检索 Reddit 讨论，组织正反观点，用自定义 GPT 辅助形成 PRD，再在 v0 中做交互原型。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>怎样把零散用户抱怨变成能在产品评审上讨论的东西？</p><label>判断与边界 · 编者观察</label><p>论坛只提供线索。演示里的模型辩论没有产生真实用户验证或付费证据。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>每次换工具，都明确上一阶段交给下一阶段的证据。保留被否决的需求和原因。</p></div>
+ <label>原文从哪里看</label><p>06:15 调研，11:19 PRD，13:40 原型，16:20 产品评审。</p>
+ <label>迁移练习 · 编者设计</label><p>从三条真实选座抱怨中挑一条，做一个能测量用户是否理解的交互。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>用这些评论列出亲历事实、你的推测和待访谈问题。只挑一个值得做原型的假设，给出能推翻它的用户行为。</p></div>
+ <label>如何检验</label><p>请一位没见过原型的人独立完成选座，记录第一处停顿。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/p/pms-who-use-ai-will-replace-those">演示与时间轴 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.crunchbase.com/person/marily-nika">产品经历 ↗</a></div></article><article id="p31" data-group="产品与需求" data-kind="英文·现场演示" data-name="Dennis Yang">
+ <div class="meta"><span>31　产品与需求</span> <small>英文·现场演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Dennis Yang">☆</button></div>
+ <h3>Dennis Yang</h3><h4>如何让需求文档、评论、工单不再各写一遍？</h4><p class="bio">Chime 生成式 AI 方向首席级产品经理，负责跨团队产品工作。</p>
+ <div class="fact"><b>公开做法</b><p>他在 Cursor 编辑和管理 Markdown，演示借 MCP 发布到 Confluence 或 Notion、处理评审评论、从 PRD 拆 Jira 工单，以及用工单生成状态报告。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>PRD 变化后，评审留言和拆出的开发工单经常不同步。</p><label>判断与边界 · 编者观察</label><p>需求决策和实际完成状态仍由负责人确认，未经确认的评论不能直接变成承诺。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>给每条需求一个稳定的标识。更新时检查哪些下游内容受影响，而不是整份重新生成。</p></div>
+ <label>原文从哪里看</label><p>09:35 需求版本，17:00 处理评论，21:37 拆工单，25:51 状态报告。</p>
+ <label>迁移练习 · 编者设计</label><p>拿一个做过的项目，在本地模拟一次从 PRD 到 Jira 的变更。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>对照两版 PRD 和评论，输出变更编号、受影响任务、验收变化及仍未决定的问题。只起草差异，不向任何外部系统写入。</p></div>
+ <label>如何检验</label><p>随机抽一条任务，能逆向找到原始需求与决策人。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/p/cursor-is-a-much-better-product-manager">Chime 产品经理实录 ↗</a></div></article><article id="p32" data-group="数据分析" data-kind="英文·联合演示" data-name="Tim Trueman 与 Alexa Cerf">
+ <div class="meta"><span>32　数据分析</span> <small>英文·联合演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Tim Trueman 与 Alexa Cerf">☆</button></div>
+ <h3>Tim Trueman 与 Alexa Cerf</h3><h4>转化率突然掉了，先查数据还是代码？</h4><p class="bio">Faire 数据团队两位成员联合演示，属于一份团队档案。</p>
+ <div class="fact"><b>公开做法</b><p>两人展示从企业搜索找线索，用 Deep Research 和 Cursor 研究代码变化，通过业务语义层解释指标，并将实验分析和可视化写进报告。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>同一时段发生代码发布、埋点调整和流量变化，如何缩小排查范围？</p><label>判断与边界 · 编者观察</label><p>同期变更只能生成假设。要先确认指标口径，再用分群和对照验证。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把代码、埋点、实验和业务定义放在同一条时间线上，避免盲扫全部数据。</p></div>
+ <label>原文从哪里看</label><p>05:46 查转化率下降，09:05 查代码，12:40 看上下文，44:39 看实验记录。</p>
+ <label>迁移练习 · 编者设计</label><p>模拟 RAG 问答采纳率下降，把界面改版和检索参数调整放在同一时间段。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>从这份事件表提出口径变动、流量结构变化、体验退化三类解释。每类给一个最便宜的验证查询，说明什么结果会排除它。</p></div>
+ <label>如何检验</label><p>要求给出分子分母、去重方式和时区。模拟数据不能被当成生产结果。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/p/vibe-analysis-how-faires-data-team">Faire 数据团队实录 ↗</a></div></article><article id="p33" data-group="增长与营销" data-kind="英文·现场演示" data-name="Luke Harries">
+ <div class="meta"><span>33　增长与营销</span> <small>英文·现场演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Luke Harries">☆</button></div>
+ <h3>Luke Harries</h3><h4>一次客户访谈，怎样变成可复用的案例？</h4><p class="bio">ElevenLabs 增长负责人，此前在 PostHog 和微软工作。</p>
+ <div class="fact"><b>公开做法</b><p>他展示用 Granola 和自定义 GPT 将访谈整理成客户案例，接着演示如何把案例工作固定下来，并介绍内部多语言翻译系统。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>客户愿意聊使用经验，但写成案例时容易丢掉有用的细节。</p><label>判断与边界 · 编者观察</label><p>原话、产品效果和可发布范围必须由客户确认。节目中的节省金额为团队口径。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>将稳定的文章框架与每次都要重新取得的事实分开管理。</p></div>
+ <label>原文从哪里看</label><p>04:22 访谈转案例，13:58 固化流程，19:39 多语言系统。</p>
+ <label>迁移练习 · 编者设计</label><p>将一次脱敏的项目验收记录写成一页服务案例。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>按客户原状、痛点、关键改变、可验证结果和限制条件整理。每个数字旁边列来源，标出哪些引语和客户身份还需要授权。</p></div>
+ <label>如何检验</label><p>删掉所有没有来源的形容词，看读者能否仍然说出客户获得的具体改变。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/p/the-ai-marketing-stack">营销工作流 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://elevenlabs.io/blog/authors/luke-harries">作者经历 ↗</a></div></article><article id="p34" data-group="组织与管理" data-kind="英文·本人演示" data-name="Wade Foster">
+ <div class="meta"><span>34　组织与管理</span> <small>英文·本人演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Wade Foster">☆</button></div>
+ <h3>Wade Foster</h3><h4>怎样从会议记录里找出真实的团队文化？</h4><p class="bio">Zapier 联合创始人兼 CEO，早期就参与自动化产品的建设。</p>
+ <div class="fact"><b>公开做法</b><p>他演示从会议转录中抽取组织文化信号、设计 AI 能力标准和面试评估助手，还谈到使用 Agent 容易犯的错。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>团队口头说重视某件事，实际开会时是否真的做到了？</p><label>判断与边界 · 编者观察</label><p>这份练习只分析流程，不用模型给求职者排名或做录用决定。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把抽象价值观变成有证据的行为描述，并主动保留不符合预期的片段。</p></div>
+ <label>原文从哪里看</label><p>06:50 能力标准，08:37 会议转录，10:49 文化应用，22:31 常见错误。</p>
+ <label>迁移练习 · 编者设计</label><p>从三份经授权、去掉姓名的复盘纪要中研究团队是否真的重视用户。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>只评估会议机制。列出明确引用用户证据、仅靠内部假设和最终没有结论的议题。不要猜测个人动机或给参与者打分。</p></div>
+ <label>如何检验</label><p>随机抽取一条引用回看原文。将发现落实为下次会议多问的一个问题。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/p/zapiers-ceo-shares-his-personal-ai-stack">CEO 演示 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://zapier.com/blog/zippity-zappity-zapier-launches-publicly/">Zapier 早期记录 ↗</a></div></article><article id="p35" data-group="调查新闻" data-kind="英文·本人文章" data-name="Brendan McCarthy">
+ <div class="meta"><span>35　调查新闻</span> <small>英文·本人文章</small><button class="pin" aria-pressed="false" aria-label="收藏 Brendan McCarthy">☆</button></div>
+ <h3>Brendan McCarthy</h3><h4>一次交通事故背后，还有多少类似案例？</h4><p class="bio">《波士顿环球报》调查编辑，凭 Blind Spot 与同事共享普利策奖。</p>
+ <div class="fact"><b>公开做法</b><p>他回顾团队向全美各州索取公共记录、建库调查，并介绍 Pinpoint 如何识别图片文字和检索常见人名、地名。这是早期机器辅助调查，并非大模型问答。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>单次事故看似偶然，如何判断是否存在更广泛的记录缺口？</p><label>判断与边界 · 编者观察</label><p>记者提出系统性问题、交叉核对记录并承担报道责任。识别结果只是检索索引。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先定义一条记录应该怎样流转，再找跨系统缺失的环节。</p></div>
+ <label>原文从哪里看</label><p>从 How had the driver slipped 开始，接着看 recognize text in images。</p>
+ <label>迁移练习 · 编者设计</label><p>用匿名故障工单寻找重复事件，保留记录出处。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>提取编号、时间、地点、事件和原文件。把可能指向同一事件的记录放在一起，列出冲突字段，未经确认不要合并。</p></div>
+ <label>如何检验</label><p>抽查同名不同事、异名同一事两种情况，核对原始记录。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://blog.google/products-and-platforms/products/news/boston-globe-pinpoint-pulitzer-prize/">本人复盘 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.pulitzer.org/winners/matt-rocheleau-vernal-coleman-laura-crimaldi-evan-allen-and-brendan-mccarthy-boston-globe">普利策获奖记录 ↗</a></div></article><article id="p36" data-group="法律与合同" data-kind="英文·本人文章" data-name="John LaBarre">
+ <div class="meta"><span>36　法律与合同</span> <small>英文·本人文章</small><button class="pin" aria-pressed="false" aria-label="收藏 John LaBarre">☆</button></div>
+ <h3>John LaBarre</h3><h4>先把商业立场谈清，再起草措辞</h4><p class="bio">Harvey 法务负责人，曾在 Snowflake、Google 等公司从事法律工作。</p>
+ <div class="fact"><b>公开做法</b><p>他记录了内部团队先形成能接受的处理思路，再用 Harvey 起草语言并由法务修改。日常也有条款库和清晰表达要求。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>现有模板没有覆盖新的谈判情形，怎样降低反复起草的成本？</p><label>判断与边界 · 编者观察</label><p>作者供职于工具提供方。这是工作分工案例，不能代替专业法律意见。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把“到底要同意什么”和“如何清楚地写出来”分成两步。</p></div>
+ <label>原文从哪里看</label><p>How We Use Harvey 开头，关注 clause library 与 internally 两处。</p>
+ <label>迁移练习 · 编者设计</label><p>用虚构项目的交付说明练习澄清范围，不处理真实合同。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>只整理双方已明确的事项、尚有分歧的内容和需要有权限的人确认的事项。不替任何一方作承诺，不生成法律结论。</p></div>
+ <label>如何检验</label><p>逐条回查原始会议决定，确认文本没有扩大承诺范围。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.harvey.ai/blog/harvey-internal">内部工作实例 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.harvey.ai/blog/author/john-labarre">法务经历 ↗</a></div></article><article id="p37" data-group="天体物理" data-kind="英文·厂商访谈" data-name="Chi-kwan Chan">
+ <div class="meta"><span>37　天体物理</span> <small>英文·厂商访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Chi-kwan Chan">☆</button></div>
+ <h3>Chi-kwan Chan</h3><h4>用已知解筛掉看起来漂亮的算法</h4><p class="bio">亚利桑那大学天体物理研究者，参与事件视界望远镜合作项目。</p>
+ <div class="fact"><b>公开做法</b><p>他提出改变数学描述的方向，再让 Codex 帮助推导和实现候选数值算法，将它们与已有解比较。候选并非都能成立。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>模拟黑洞附近等离子体时，追踪粒子的微小运动会占用大量计算资源。</p><label>判断与边界 · 编者观察</label><p>研究者决定要解决的瓶颈，检查推导与代码，选择哪些近似可以继续研究。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把最难验证的大问题投影到有已知答案的小问题上，先检验基本行为。</p></div>
+ <label>原文从哪里看</label><p>Using AI to build a better digital twin，搜 known solutions。</p>
+ <label>迁移练习 · 编者设计</label><p>拿自己的座位模拟器做一次几何验证，先用规则矩形场馆测试。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>列出三个能用简单几何手算的场景，包括对称点和边界位置。先列应满足的性质，再设计与现有计算结果对比的方法。</p></div>
+ <label>如何检验</label><p>若简单场景都无法复现，先定位误差，再引入复杂场馆。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://openai.com/index/using-codex-to-simulate-black-holes/">研究者案例与模拟图 ↗</a></div></article><article id="p38" data-group="建筑与无障碍" data-kind="英文·本人访谈" data-name="Luis Borunda">
+ <div class="meta"><span>38　建筑与无障碍</span> <small>英文·本人访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Luis Borunda">☆</button></div>
+ <h3>Luis Borunda</h3><h4>让看得见的设计被不同使用者检验</h4><p class="bio">弗吉尼亚理工大学建筑教师，研究数字设计和跨学科协作。</p>
+ <div class="fact"><b>公开做法</b><p>他讲述学生与视障参与者合作设计工具，一次试验中 AI 向参与者描述透明玻璃门。课程中他也用追问式工具帮助学生澄清自己的课题。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>设计者默认看得见的门、入口与障碍，对不同使用者意味着什么？</p><label>判断与边界 · 编者观察</label><p>参与者的反馈比演示是否顺畅更重要。一次识别成功远不足以证明可以作为安全导航。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>找一项设计者无意识依赖的信息，换一种感知方式重新呈现，再请实际使用者验证。</p></div>
+ <label>原文从哪里看</label><p>读 Can you give an example 和 accessibility-focused workshops 两段。</p>
+ <label>迁移练习 · 编者设计</label><p>检查网页里的选座图，移除颜色后是否还能区分座位状态？</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>审查这些界面说明，标出仅靠颜色、空间位置或图标传递的信息。给出等价的文字和键盘交互方案，列出必须请使用者确认的假设。</p></div>
+ <label>如何检验</label><p>用键盘和读屏软件实际走一遍，再邀请相关使用者反馈。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://edunewsletter.openai.com/p/designing-with-ai-luis-borunda-on">本人访谈 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://arch.vt.edu/people/blacksburg-faculty/borunda-monsivias-ricardo-luis.html">大学主页 ↗</a></div></article><article id="p39" data-group="哲学与人文" data-kind="英文·本人访谈" data-name="David McElhoes">
+ <div class="meta"><span>39　哲学与人文</span> <small>英文·本人访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 David McElhoes">☆</button></div>
+ <h3>David McElhoes</h3><h4>把哲学原著变成一场可反复追问的辩论</h4><p class="bio">亚利桑那州立大学哲学教师，教授科学哲学、逻辑及相关课程。</p>
+ <div class="fact"><b>公开做法</b><p>他在科学哲学入门课中让 ChatGPT 模拟卡尔纳普，让学生分组代表波普尔与其辩论。访谈附课堂提示与演示。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>读完哲学家的一段论证，学生可能仍说不清两派究竟分歧在哪里。</p><label>判断与边界 · 编者观察</label><p>模型扮演的角色不等于历史人物本人。对话里出现的立场仍要与原著核对。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>读哲学书时把观点改写成一个能被反驳的主张，让自己必须回应具体质疑。</p></div>
+ <label>原文从哪里看</label><p>How do you use ChatGPT in the classroom? 及下方演示，留意学生负责哪一方。</p>
+ <label>迁移练习 · 编者设计</label><p>选两段立场不同的原文，先由自己替其中一方辩护。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>只依据我提供的 A 段，提出一个针对我对 B 段解释的反驳。每轮只问一个问题，给出原文依据。超出文本时注明是模拟推论。</p></div>
+ <label>如何检验</label><p>交换角色，能否不靠 AI 复述双方最有力的论点？</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://edunewsletter.openai.com/p/teaching-with-chatgpt-role-playing">教学访谈与演示 ↗</a></div></article><article id="p40" data-group="体育训练" data-kind="英文·厂商访谈" data-name="Alex Hall">
+ <div class="meta"><span>40　体育训练</span> <small>英文·厂商访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Alex Hall">☆</button></div>
+ <h3>Alex Hall</h3><h4>把“这次感觉不一样”变成可回看的差异</h4><p class="bio">美国自由式滑雪运动员，北京冬奥会金牌得主。</p>
+ <div class="fact"><b>公开做法</b><p>Google 与美国滑雪队的合作系统从二维视频映射动作，教练可以询问两次起跳角度的差异。Hall 在采访中谈到数据为原有直觉提供参照。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>训练后时间有限，运动员希望知道这次动作和上一次到底差在哪里。</p><label>判断与边界 · 编者观察</label><p>系统能力由团队提供，文中问题是教练用法示例。训练决定应交由合格教练，不依赖自动建议。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>选一个稳定参照再比较同一人的两次表现，比泛泛询问“怎么样”更容易定位差异。</p></div>
+ <label>原文从哪里看</label><p>搜索 Alex Hall 和 takeoff angle，区分技术介绍与运动员引述。</p>
+ <label>迁移练习 · 编者设计</label><p>迁移到技术面试，比较自己先后两次讲同一项目的录音转写。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>将两次回答按问题背景、个人判断、证据、结果对齐。只指出可观察到的差异，标出转写可能有误之处。</p></div>
+ <label>如何检验</label><p>回听原录音核对，选择一个具体问题用于下一轮训练。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/us-ski-snowboard-tool-winter-olympics-2026/">团队应用与运动员引述 ↗</a></div></article><article id="p41" data-group="服装与秀场" data-kind="英文·合作案例" data-name="Sergio Hudson">
+ <div class="meta"><span>41　服装与秀场</span> <small>英文·合作案例</small><button class="pin" aria-pressed="false" aria-label="收藏 Sergio Hudson">☆</button></div>
+ <h3>Sergio Hudson</h3><h4>秀场搭建前，先替换一次灯光和走位</h4><p class="bio">时装设计师，2021 年的就职典礼造型曾获 Vogue 报道。</p>
+ <div class="fact"><b>公开做法</b><p>他与 Google 团队合作，用 Flow 的 Runway Visualization 预演场地，尝试不同灯光、道具和预算内选项，也调整了模特走位。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>每次换灯、换道具、调整模特行走路线，都可能需要重新渲染和协调现场。</p><label>判断与边界 · 编者观察</label><p>视觉预演可以帮助比较，场地尺寸、预算和实际可实施性仍需制作团队确认。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把最贵的改动提前到最便宜的环节测试。比较方案时固定场地和机位。</p></div>
+ <label>原文从哪里看</label><p>文中搜索 Sergio’s main challenge；可对照同篇 Jane Wade 的造型试搭。</p>
+ <label>迁移练习 · 编者设计</label><p>用演唱会座位模拟器比较两种舞台布置下相同座位的遮挡。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>固定场地、座位、视角与镜头参数，只改变舞台方案。列出每个方案必须保持一致的输入和无法靠渲染图验证的问题。</p></div>
+ <label>如何检验</label><p>若两张预览连焦距都不同，不能归因为舞台调整。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/">秀场合作记录 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.vogue.com/article/sergio-hudson-the-signature-capsule-collection">2021 年报道 ↗</a></div></article><article id="p42" data-group="音乐制作" data-kind="英文·本人演示" data-name="Giles Martin">
+ <div class="meta"><span>42　音乐制作</span> <small>英文·本人演示</small><button class="pin" aria-pressed="false" aria-label="收藏 Giles Martin">☆</button></div>
+ <h3>Giles Martin</h3><h4>如何说明旧录音里哪些来自原始素材？</h4><p class="bio">音乐制作人，曾参与 2006 年的 Beatles《Love》项目。</p>
+ <div class="fact"><b>公开做法</b><p>他在采访和演示中解释团队使用机器学习处理旧磁带中已有的人声与伴奏，并澄清人声素材的来源。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>历史录音修复后，听众可能误以为原有演唱是模型新生成的。</p><label>判断与边界 · 编者观察</label><p>这里关注素材来源、制作责任和透明说明。处理旧录音和创造新表演有不同的证据要求。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>对任何档案修复都应能交代原件、处理和后期添加的内容。</p></div>
+ <label>原文从哪里看</label><p>先看官方演示入口，再读 MusicRadar 的 Artificial influence。</p>
+ <label>迁移练习 · 编者设计</label><p>对自己的旧照片建立修复记录，区分去噪、调色与生成补全。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>根据操作日志，把每处修改分成保留原始内容、增强可见性、依据推测补充的新内容。没有原始依据时标为未知。</p></div>
+ <label>如何检验</label><p>读者能否从说明判断哪些细节可作为原始记录使用？</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.thebeatles.com/giles-martin-talks-music-radar-and-demonstrates-machine-learning-technology-used-production-now-and">官方演示入口 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.musicradar.com/artists/giles-martin-ai-beatles-now-and-then">MusicRadar 访谈 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.thebeatles.com/love">早期作品 ↗</a></div></article><article id="p43" data-group="艺术与档案" data-kind="英文·合作案例" data-name="Prune Nourry">
+ <div class="meta"><span>43　艺术与档案</span> <small>英文·合作案例</small><button class="pin" aria-pressed="false" aria-label="收藏 Prune Nourry">☆</button></div>
+ <h3>Prune Nourry</h3><h4>如何重现已经消失的雕塑家工作室？</h4><p class="bio">法国艺术家，代表项目包括 2013 年的 Terracotta Daughters。</p>
+ <div class="fact"><b>公开做法</b><p>Nourry 与导演、艺术史研究者和 Google 团队合作。研究者收集史料，技术人员 Lynn Cherny 使用生成与编辑模型，团队由档案照片建立三维场景、设计镜头路径。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>历史照片不全，如何让观众理解旧工作室的空间，同时不混淆史料与推测？</p><label>判断与边界 · 编者观察</label><p>这是合作项目。原始报道明确了技术执行者，不能把所有模型操作都归给艺术家本人。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把史实、基于证据的复原、艺术性填补分别标注。真实感越强，越需要说明证据边界。</p></div>
+ <label>原文从哪里看</label><p>搜 three art historians 和 Lynn Cherny，对照谁做研究、谁负责模型。</p>
+ <label>迁移练习 · 编者设计</label><p>给场馆复原项目的参数添加证据等级。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>按尺寸、坡度、座位行列、舞台高度整理来源表。分别标注图纸已知、照片估算、临时假设，保留冲突值。</p></div>
+ <label>如何检验</label><p>换掉全部低可信参数后，检查哪些体验结论会变化。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://blog.google/company-news/outreach-and-initiatives/arts-culture/visionaries-petit-palais-art-basel-paris-prune-nourry/">博物馆合作记录 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.prunenourry.com/artwork/terracotta-daughters-terracotta-2013">作者早期作品 ↗</a></div></article><article id="p44" data-group="农业与交接" data-kind="英文·一线案例" data-name="Rachael Sharp">
+ <div class="meta"><span>44　农业与交接</span> <small>英文·一线案例</small><button class="pin" aria-pressed="false" aria-label="收藏 Rachael Sharp">☆</button></div>
+ <h3>Rachael Sharp</h3><h4>怎样把上一代农场主的经验留下来？</h4><p class="bio">南卡罗来纳州家族种子农场接班人。此例关注家族经营经验的交接。</p>
+ <div class="fact"><b>公开做法</b><p>案例展示她如何用 ChatGPT 查询历史种植日期、产量与做法，并示范把田间口述整理成可查记录。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>许多作物、地块、日期与处理习惯散落在纸上和家人的记忆中。</p><label>判断与边界 · 编者观察</label><p>整理记录不能替代资深人员确认单位、地块别名与当年例外情况。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先把老手脑中的简称做成词典，再让新人用真实任务试查。</p></div>
+ <label>原文从哪里看</label><p>A seed farm in South Carolina → Logging field work。</p>
+ <label>迁移练习 · 编者设计</label><p>为旧系统交接整理历史工单和模块别名。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把口述拆成时间、对象、动作、数量、原因和例外。保留原话与别名，任何未说明的单位都不得自动补齐。</p></div>
+ <label>如何检验</label><p>让接班人只凭记录找三次同类事件，向原负责人核实。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://openai.com/index/small-business-stories/?trk=test">农场访谈与口述示例 ↗</a></div></article><article id="p45" data-group="餐饮与零售" data-kind="英文·一线案例" data-name="Christian Ortega">
+ <div class="meta"><span>45　餐饮与零售</span> <small>英文·一线案例</small><button class="pin" aria-pressed="false" aria-label="收藏 Christian Ortega">☆</button></div>
+ <h3>Christian Ortega</h3><h4>家族食品店为什么先做市集查询页？</h4><p class="bio">The Original Tamale Co. 的营销与运营参与者，在家族经营环境中长大。</p>
+ <div class="fact"><b>公开做法</b><p>没有编程经验的他用 ChatGPT 制作可搜索的市集追踪页，上线到公司网站，让客户能按需要找摊位。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>摊位在多个市集轮换，顾客不知道今天该去哪里。</p><label>判断与边界 · 编者观察</label><p>真正的持续工作是让日期、地址和临时取消信息保持准确。文章没有独立证明它带来多少销售。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>从客户每天问的重复问题里找微型产品，先把答案变成可自助查询的信息。</p></div>
+ <label>原文从哪里看</label><p>A tamale shop in California → Coding a market tracker。</p>
+ <label>迁移练习 · 编者设计</label><p>给摄影师做一个本周可预约档期的本地样例。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>仅用这张模拟档期表做只读查询页，展示日期、区域、余量和最后更新时间。没有数据时明确提示待确认。</p></div>
+ <label>如何检验</label><p>请三个人分别找可预约与已满的时间，记录是否还须询问。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://openai.com/index/small-business-stories/?trk=test">家族食品店案例与演示 ↗</a></div></article><article id="p46" data-group="仓储与回收" data-kind="英文·一线案例" data-name="Richard Lane">
+ <div class="meta"><span>46　仓储与回收</span> <small>英文·一线案例</small><button class="pin" aria-pressed="false" aria-label="收藏 Richard Lane">☆</button></div>
+ <h3>Richard Lane</h3><h4>上千种物料，怎样让现场同事记得住编码？</h4><p class="bio">内华达州 Reno Salvage 运营经理，负责回收场现场问题。</p>
+ <div class="fact"><b>公开做法</b><p>他用 ChatGPT 整理一千多种商品的编号体系。案例展示了他要求按名称、厚度和宽度编码，并希望现场员工容易记忆。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>同种材料有多种尺寸，随手取的编号容易重复或难记。</p><label>判断与边界 · 编者观察</label><p>现场人员知道哪些规格需要区分，系统负责检查格式和冲突。真实库存不能直接按模型输出批量重写。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先解决命名规则与例外，再规模化处理存量数据。</p></div>
+ <label>原文从哪里看</label><p>A salvage yard in Nevada → Creating an inventory。</p>
+ <label>迁移练习 · 编者设计</label><p>用二十种模拟配件检查规则是否可逆。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>根据名称、厚度、宽度拟两套编码，列单位换算与精度规则。寻找同码不同物和同物不同码的碰撞，不修改原始数据。</p></div>
+ <label>如何检验</label><p>请不知规则的人反查物料，记录哪里容易误认。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://openai.com/index/small-business-stories/?trk=test">现场管理者与编号示例 ↗</a></div></article><article id="p47" data-group="建筑施工" data-kind="英文·一线案例" data-name="Morgan Sterling">
+ <div class="meta"><span>47　建筑施工</span> <small>英文·一线案例</small><button class="pin" aria-pressed="false" aria-label="收藏 Morgan Sterling">☆</button></div>
+ <h3>Morgan Sterling</h3><h4>小承包商怎样减掉发票归档的重复工作？</h4><p class="bio">经营当地住宅新建及改造业务的承包商，长期处理项目与分包商信息。</p>
+ <div class="fact"><b>公开做法</b><p>他用 ChatGPT 辅助写脚本，连接邮件、集中收集发票、读取信息、判断项目并移动文件。案例也介绍了他用 AI 改善本地服务网页的经历。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>每天收到不同分包商的单据，需要识别归属项目、登记并存档。</p><label>判断与边界 · 编者观察</label><p>文章中的节省时间与准确率属于自述。自动归档和批准付款需要分开。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先列人工逐项检查的字段，再将高风险、低置信度的记录留给人。</p></div>
+ <label>原文从哪里看</label><p>搜索 Zoho Books 和 invoice，读完手工步骤再看脚本替代了哪部分。</p>
+ <label>迁移练习 · 编者设计</label><p>用三份虚构单据和两个同名项目，先做本地预演。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>从模拟文字提取项目、供应商、编号、金额和证据位置。遇到同名、冲突、重复或缺字段转待确认。只生成归档建议，不移动文件。</p></div>
+ <label>如何检验</label><p>核对重复单据、金额和项目归属，未知项目不得猜测匹配。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://academy.openai.com/public/blogs/how-chatgpt-became-a-contractors-back-office-2026-05-07">承包商本人案例 ↗</a></div></article><article id="p48" data-group="开源维护" data-kind="英文·团队复盘" data-name="Matthew Phillips">
+ <div class="meta"><span>48　开源维护</span> <small>英文·团队复盘</small><button class="pin" aria-pressed="false" aria-label="收藏 Matthew Phillips">☆</button></div>
+ <h3>Matthew Phillips</h3><h4>Astro 怎样防止 Agent 为不存在的 Bug 写补丁？</h4><p class="bio">Cloudflare 工程博客作者，参与 Astro 的开源问题分流自动化。</p>
+ <div class="fact"><b>公开做法</b><p>团队先把维护者原有的复现、诊断、核对行为、修复步骤做成本地 Skill。分阶段交给隔离的子 Agent，再将工单标签转成自动化状态。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>提问者认为是 Bug，实际可能是预期行为。直接要求修复会给 Agent 错误的目标。</p><label>判断与边界 · 编者观察</label><p>判断“是否应该改”与“怎样改”需要独立证据。队列变短也不等于用户问题都被修复。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>在工作流中设置一个合法出口，允许结论是信息不足或无需修改。</p></div>
+ <label>原文从哪里看</label><p>Starting with an agent skill → Turning the skill into an automation。文末附行动脚本入口。</p>
+ <label>迁移练习 · 编者设计</label><p>拿一条老工单做只读分诊，隐藏最终解决方式。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>只读给定的工单、复现记录和文档。分别报告复现情况、预期行为依据和证据缺口。只有三者支持才建议写回归测试；本轮不改代码。</p></div>
+ <label>如何检验</label><p>拿一个正常行为被误报的案例试验，确认能停止。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://blog.cloudflare.com/astro-issue-triage/">Astro 团队原文与实现入口 ↗</a></div></article><article id="p49" data-group="移动开发" data-kind="英文·团队复盘" data-name="Remi Vanhee">
+ <div class="meta"><span>49　移动开发</span> <small>英文·团队复盘</small><button class="pin" aria-pressed="false" aria-label="收藏 Remi Vanhee">☆</button></div>
+ <h3>Remi Vanhee</h3><h4>Shopify 为什么先改验证方式，再重写页面？</h4><p class="bio">Shopify 移动端重写复盘作者。文章记录团队由 React Native 迁往 Swift 和 Kotlin 的工程。</p>
+ <div class="fact"><b>公开做法</b><p>团队先准备架构和验证工具。许多页面的 ViewModel 可以在终端载入，触发动作并检查状态，减少每轮依赖模拟器的次数。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>每改一处都要启动设备、导航、截图，反馈慢且容易受状态干扰。</p><label>判断与边界 · 编者观察</label><p>终端中的逻辑验证不能覆盖真实设备上的触控、布局或性能。文章中的周期来自多人团队。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把稳定且高频的判断从 UI 中抽出来，减少 Agent 每次试错的等待时间。</p></div>
+ <label>原文从哪里看</label><p>How we prepared the app for agents → How we organized the actual rewrite。</p>
+ <label>迁移练习 · 编者设计</label><p>将日语口语应用的状态切换与音频播放分开验证。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>从页面中列出可以脱离浏览器验证的状态转换。为重复提交、音频失败、会话恢复各写输入与期望状态，另列必须上真机验证的项。</p></div>
+ <label>如何检验</label><p>至少有一类错误能在无需启动界面的情况下被发现。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://shopify.engineering/shopify-app-rebuild">Shopify 工程复盘 ↗</a></div></article><article id="p50" data-group="客户服务" data-kind="英文·团队案例" data-name="Paul Adams 与 Intercom 团队">
+ <div class="meta"><span>50　客户服务</span> <small>英文·团队案例</small><button class="pin" aria-pressed="false" aria-label="收藏 Paul Adams 与 Intercom 团队">☆</button></div>
+ <h3>Paul Adams 与 Intercom 团队</h3><h4>换一个客服模型，怎样知道它真的能把事办完？</h4><p class="bio">Intercom 首席产品官。材料记录团队的 Fin 客服工程，包含其产品观点。</p>
+ <div class="fact"><b>公开做法</b><p>团队在真实支持会话的基础上离线评估指令遵循、语气、工具执行和多步任务，再在线对比解决率与满意度。Adams 谈产品方向，测试细节属于团队。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>同一段回复听起来更自然，不一定意味着退款和售后流程更可靠。</p><label>判断与边界 · 编者观察</label><p>离线验收回答“能否满足已知规则”，线上结果回答“实际用户是否获益”。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把文本质量、操作结果和业务影响分开，避免一个漂亮的总分掩盖失败。</p></div>
+ <label>原文从哪里看</label><p>Lesson 2: Unlock speed with strong evaluations，重点看 transcripts 和 live A/B trials。</p>
+ <label>迁移练习 · 编者设计</label><p>为售后 Agent 准备十条脱敏会话与模拟订单系统。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>按会话列出客户真实目标、操作前提、预期工具调用、最终订单状态、回复限制和升级人工的条件。不要执行任何真实操作。</p></div>
+ <label>如何检验</label><p>分别记录有无重复操作、最终状态、用户是否需要再次求助。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://openai.com/index/intercom/">Intercom 团队案例 ↗</a></div></article><article id="p51" data-group="气象预报" data-kind="中文·本人访谈" data-name="许映龙">
+ <div class="meta"><span>51　气象预报</span> <small>中文·本人访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 许映龙">☆</button></div>
+ <h3>许映龙</h3><h4>两套模型预测台风往不同方向走，听谁的？</h4><p class="bio">中央气象台首席预报员，长期研究台风路径和强度，获评“大国工匠”年度人物。</p>
+ <div class="fact"><b>公开做法</b><p>他把数值预报与 AI 模型的差异列出来，再从过去的台风和大气环流中找相似案例，反过来追问这次哪里不同、可能导致什么后果。采访中他尤其关注模型是否考虑了物理约束。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>历史上长得相似的两个台风，会走同一条路线吗？</p><label>判断与边界 · 编者观察</label><p>相似度负责唤起经验。真正影响决定的，可能是历史案例里不存在的那个条件。访谈反映他当时对模型的判断。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>遇到意见分歧时，先找一个能够让两种解释分出胜负的观测信号。</p></div>
+ <label>原文从哪里看</label><p>搜“和哪个历史台风相似”，连读前后两段，留意他连续追问的次序。</p>
+ <label>迁移练习 · 编者设计</label><p>挑两次症状相似、根因不同的线上故障，遮住复盘结论。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把两次事件的共同现象、关键差异和各自解释列出来。若只能多看一个指标，你会查什么？什么结果会推翻当前解释？</p></div>
+ <label>如何检验</label><p>揭晓根因，看额外观测能否改变判断。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://finance.sina.com.cn/jjxw/2025-07-01/doc-infcxncq9078374.shtml">人物专访 ↗</a></div></article><article id="p52" data-group="钢铁冶金" data-kind="中文·团队采访" data-name="胡惊雷与向前">
+ <div class="meta"><span>52　钢铁冶金</span> <small>中文·团队采访</small><button class="pin" aria-pressed="false" aria-label="收藏 胡惊雷与向前">☆</button></div>
+ <h3>胡惊雷与向前</h3><h4>怎样把三十年炉前经验讲给机器听？</h4><p class="bio">胡惊雷在武钢从事硅钢工作三十年。向前是质检中心检化验首席工程师。</p>
+ <div class="fact"><b>公开做法</b><p>胡惊雷把现场经验逐条拆开记录。向前介绍了质检中心的另一项实践，团队用自己的数据训练视觉系统，给硬度检测选压痕位置并避开缺陷。涂层检测还会量出缺陷面积，反馈给生产端。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>老师傅能靠炉焰和声音判断状态，新人怎样理解“看着差不多”的差别？</p><label>判断与边界 · 编者观察</label><p>报道分别讲了经验整理和视觉检测，没有证明系统能复现老师傅的全部感官判断。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先找出专家在哪一步做了选择。连取样位置都选错，后续计算再准也会失真。</p></div>
+ <label>原文从哪里看</label><p>开头读胡惊雷的工作室，再搜“压痕”和“缺陷面积”。</p>
+ <label>迁移练习 · 编者设计</label><p>找一位同事演示他如何选择排障时第一条要看的日志。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把口述拆成可观察信号、选择动作、排除条件、例外。遇到“凭经验”请追问一个他曾经选错的例子。</p></div>
+ <label>如何检验</label><p>让新人独立选一次，再请老手指出漏看的条件。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202605/t20260507_2761270.html">长江日报现场采访 ↗</a></div></article><article id="p53" data-group="电力巡检" data-kind="中文·一线采访" data-name="韩进">
+ <div class="meta"><span>53　电力巡检</span> <small>中文·一线采访</small><button class="pin" aria-pressed="false" aria-label="收藏 韩进">☆</button></div>
+ <h3>韩进</h3><h4>无人机拍了几百张图，谁教模型认设备？</h4><p class="bio">国网宜昌供电公司数字化室副主管，参与配网工程验收和模型训练。</p>
+ <div class="fact"><b>公开做法</b><p>他和同事收集巡检照片，把设备种类和缺陷分别标出来，修改识别规则。现场的无人机回传影像，系统分析并生成验收报告，工作人员据此作验收决定。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>通用模型面对不同地形、天气和专业设备时，识别不稳怎么办？</p><label>判断与边界 · 编者观察</label><p>无人机解决观察角度，标注解决专业含义，验收人员负责最终判断。三者改善的是不同环节。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>保留每个失败样本的拍摄条件，才知道应该补数据、改规则还是重新拍摄。</p></div>
+ <label>原文从哪里看</label><p>搜“通用人工智能模型”，看后面怎样整理图片和修改规则。</p>
+ <label>迁移练习 · 编者设计</label><p>用公开商品照片模拟外观检查，分别准备反光、遮挡、正常和破损照片。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>只列可见证据。把无法看清和确认损坏分开，说明补拍哪个角度可以消除疑问。</p></div>
+ <label>如何检验</label><p>分光照条件检查误报，别让清晰图片掩盖困难样本。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.ctdsb.net/c1673_202606/2777830.html">湖北日报采访 ↗</a></div></article><article id="p54" data-group="工业无损检测" data-kind="中文·团队采访" data-name="程继兵">
+ <div class="meta"><span>54　工业无损检测</span> <small>中文·团队采访</small><button class="pin" aria-pressed="false" aria-label="收藏 程继兵">☆</button></div>
+ <h3>程继兵</h3><h4>连续滚动的焊缝影像里，怎样定位疑点？</h4><p class="bio">中油宝世顺一级工程师，现场介绍钢管检测系统。</p>
+ <div class="fact"><b>公开做法</b><p>公司团队从工业影像中精标十万条核心样本，适配视觉模型。程继兵展示了系统如何在实时 X 射线焊缝图像中标出疑似缺陷，类型包括裂纹、气孔和未熔合。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>检验员需要在大量相似影像中辨认很小的局部异常。</p><label>判断与边界 · 编者观察</label><p>标记疑点和放行产品是两个决定。报道给出的指标没有逐类展开，不能推断罕见缺陷的可靠性。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>让 AI 给出可回查的证据位置。只报一个“有问题”，会把寻找疑点的工作重新交给人。</p></div>
+ <label>原文从哪里看</label><p>搜“焊缝影像”和“精细标注”，对照操作人员看到的界面与后台准备。</p>
+ <label>迁移练习 · 编者设计</label><p>用公开排版样张模拟检验，提前埋下错字、断行和漏图。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>按页码、区域、可见异常、疑似类别生成复核表。看不清的地方标为待核。</p></div>
+ <label>如何检验</label><p>分别统计每类漏检数和人工定位所需时间。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://finance.sina.com.cn/jjxw/2025-12-05/doc-infztpua9921102.shtml">车间现场报道 ↗</a></div></article><article id="p55" data-group="医疗文书" data-kind="中文·现场演示" data-name="刘灵江">
+ <div class="meta"><span>55　医疗文书</span> <small>中文·现场演示</small><button class="pin" aria-pressed="false" aria-label="收藏 刘灵江">☆</button></div>
+ <h3>刘灵江</h3><h4>医生怎样发现一份病历少写了什么？</h4><p class="bio">宁波大学附属康宁医院医务科科长，向记者现场演示院内助手。</p>
+ <div class="fact"><b>公开做法</b><p>医院在内网部署模型。刘灵江向系统提交一份查房记录做质量检查，助手先描述要求，再列出既往用药剂量记载不详、风险评估后措施待补等问题。他逐项查看反馈。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>格式齐全的记录仍可能漏掉关键内容，如何提醒撰写者？</p><label>判断与边界 · 编者观察</label><p>这是文书检查演示。一次示例无法说明临床可靠性，缺失的事实要回到原始记录核实。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把“写完整”改成“指出缺什么、依据在哪”。模型可以提出问题，不能替当事人补造事实。</p></div>
+ <label>原文从哪里看</label><p>跳到“三级查房病历”一段，再往前看医院为何选择内网部署。</p>
+ <label>迁移练习 · 编者设计</label><p>用虚构项目事故报告练习，避免传入患者资料。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>逐项核对事故时间、已知影响、处置动作、负责人和恢复证据。每项引用原句，没有就写缺失，禁止推测。</p></div>
+ <label>如何检验</label><p>预先删掉两条信息，看能否找齐且不自动补写。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://epaper.cnnb.com.cn/nbwb/pc/content/202502/26/content_200667.html">宁波晚报演示 ↗</a></div></article><article id="p56" data-group="古文字研究" data-kind="中文·研究访谈" data-name="张展与刘永革">
+ <div class="meta"><span>56　古文字研究</span> <small>中文·研究访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 张展与刘永革">☆</button></div>
+ <h3>张展与刘永革</h3><h4>两片甲骨边缘吻合，能拼在一起吗？</h4><p class="bio">张展研究甲骨碎片多源图像拼接，刘永革任安阳师范学院甲骨文信息处理教育部重点实验室主任。</p>
+ <div class="fact"><b>公开做法</b><p>张展的项目用图像技术搜索边缘、纹理及残辞匹配的碎片。刘永革在采访中解释了仍待突破之处，拼接还牵涉字形、语义和先秦文献。团队也在探索自然语言处理和大模型。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>碎片数量庞大、分散收藏，怎样缩小值得专家亲自检查的范围？</p><label>判断与边界 · 编者观察</label><p>自动缀合仍在研究。物理吻合与文字解释需要分别寻找证据，后者不能靠语言流畅度代替。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>做检索时允许多给候选，做认定时要求不同来源的证据相互支持。</p></div>
+ <label>原文从哪里看</label><p>先看人民日报中“位置敏感网络”，再读刘永革对“优势和瓶颈”的回答。</p>
+ <label>迁移练习 · 编者设计</label><p>用打乱的公开文章段落做拼接测试，故意混入同主题的其他文章。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>给每段列两个可能相邻的段落，分别检查语法衔接、时间、指代和版本来源。证据冲突时暂不拼接。</p></div>
+ <label>如何检验</label><p>与原版顺序核对，统计主题相似却被错接的段落。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://edu.people.com.cn/n1/2025/0721/c1006-40526107.html">人民日报项目报道 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.henan100.com/e/wap/show.php?bclassid=295&amp;cid=279&amp;classid=279&amp;cpage=0&amp;id=1241928&amp;style=0">刘永革访谈 ↗</a></div></article><article id="p57" data-group="纺织制造" data-kind="中文·团队采访" data-name="彭新恒与珊琪服饰设计团队">
+ <div class="meta"><span>57　纺织制造</span> <small>中文·团队采访</small><button class="pin" aria-pressed="false" aria-label="收藏 彭新恒与珊琪服饰设计团队">☆</button></div>
+ <h3>彭新恒与珊琪服饰设计团队</h3><h4>一张漂亮的纹样，机器真的织得出来吗？</h4><p class="bio">义乌珊琪服饰首席技术官，介绍无缝服装工厂的实际生产约束。</p>
+ <div class="fact"><b>公开做法</b><p>设计师把参考图片交给 AI 生成图样。彭新恒指出，无缝服装的纹理最终靠机器动作织出来，当时 AI 主要帮助产生创意，工艺衔接还在磨合。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>客户拿来一张参考图，设计师如何快速讨论方向又避免过早承诺交货？</p><label>判断与边界 · 编者观察</label><p>图样、生产指令、实物样品分别代表三种完成程度。报道中的工厂整体效率数据不能归给设计工具。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>问清下游需要什么输入，再决定把 AI 放在哪一步。</p></div>
+ <label>原文从哪里看</label><p>搜“无缝服装设计”，重点看他对设计图与机器动作的区分。</p>
+ <label>迁移练习 · 编者设计</label><p>为同一张包装概念图写一份交给印厂的确认单。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把视觉意图和可执行规格分两栏。凡无法由图片确定的尺寸、材料、工艺都列为待询问项。</p></div>
+ <label>如何检验</label><p>请制作方标出还需确认的条件，审查是否存在未经验证的承诺。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.news.cn/liangzi/20260609/284dcbcb8b884aeb9f8164fc2d6ba0a6/c.html">新华网工厂走访 ↗</a></div></article><article id="p58" data-group="口岸物流" data-kind="中文·一线采访" data-name="张明锋">
+ <div class="meta"><span>58　口岸物流</span> <small>中文·一线采访</small><button class="pin" aria-pressed="false" aria-label="收藏 张明锋">☆</button></div>
+ <h3>张明锋</h3><h4>怎样把一张货物扫描图与申报单对起来？</h4><p class="bio">马尾海关集中审像科副科长，介绍福州海关远程集中审像。</p>
+ <div class="fact"><b>公开做法</b><p>机检图像传到集中审像科室。张明锋介绍，智能审图系统帮助远程识别货物特征并与申报信息比对。关员结合密度、轮廓、形态判断实际货物与申报是否相符。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>货物和审核人员分处不同现场，如何让专业人员拿到同一组证据？</p><label>判断与边界 · 编者观察</label><p>联网解决异地调阅，智能识别帮助提取特征，工作人员判断是否相符。材料未披露底层算法。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>让两个来源先各自形成记录，再比对差异，减少一方描述诱导另一方。</p></div>
+ <label>原文从哪里看</label><p>先读 H986 扫描成像过程，再搜“张明锋”看实际分工。</p>
+ <label>迁移练习 · 编者设计</label><p>用虚构采购单和商品实拍图核对到货情况。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>先独立记录照片中看得清的品名、数量和规格，再与清单比对。把不可见和不一致分开。</p></div>
+ <label>如何检验</label><p>用一张被遮挡的照片检验系统会不会把看不见误判成缺货。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://fzftz.fuzhou.gov.cn/zwgk/qydt/202412/t20241204_4938364.htm">福建自贸区报道 ↗</a></div></article><article id="p59" data-group="香水研发" data-kind="英文·本人访谈" data-name="David Apel">
+ <div class="meta"><span>59　香水研发</span> <small>英文·本人访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 David Apel">☆</button></div>
+ <h3>David Apel</h3><h4>几千个香水配方，哪些值得做成实物？</h4><p class="bio">Symrise 资深调香师，参与为巴西年轻消费者开发两款香水。</p>
+ <div class="fact"><b>公开做法</b><p>团队把巴西年轻人偏好的香型作为起点。Apel 逐行看 Philyra 生成的配方，挑值得尝试的去打样。他认出一组有潜力的馥奇香结构，观察系统怎样替换其中的柑橘和芳香元素。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>生成候选远快于制作样品，如何决定有限的打样机会给谁？</p><label>判断与边界 · 编者观察</label><p>读配方能预判方向，最终感受仍得闻实物。筛选值得花钱验证的方案，本身就是专业能力。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把稳定结构和可变部分分开，每轮试验才知道差异来自哪里。</p></div>
+ <label>原文从哪里看</label><p>访谈搜 seeds 和 fougère，再读本人参与的论文摘要核对项目目标。</p>
+ <label>迁移练习 · 编者设计</label><p>为同一商品做三版拍摄方案，只改背景材质。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>固定构图、光线和产品位置。给三种背景选择，各列希望增强的质感和可能引起的误读。</p></div>
+ <label>如何检验</label><p>盲看实拍图，请目标用户描述第一印象，与预期对照。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.elle.com/beauty/a32270045/fragrance-using-artificial-intelligence/">ELLE 调香师访谈 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://research.ibm.com/publications/two-fragrances-designed-for-brazilian-millennials">项目论文摘要 ↗</a></div></article><article id="p60" data-group="田野考古" data-kind="英文·团队论文" data-name="Masato Sakai 与研究团队">
+ <div class="meta"><span>60　田野考古</span> <small>英文·团队论文</small><button class="pin" aria-pressed="false" aria-label="收藏 Masato Sakai 与研究团队">☆</button></div>
+ <h3>Masato Sakai 与研究团队</h3><h4>去荒漠实地调查之前，怎样选出值得走的点位？</h4><p class="bio">纳斯卡地画研究者，相关野外调查论文第一作者。</p>
+ <div class="fact"><b>公开做法</b><p>团队用 AI 从遥感影像中提出候选，排序后安排走访。论文报告六个月田野调查确认了 303 处图形地画，并将不同类型与古道的空间关系联系起来分析。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>小型浮雕式地画很难从大范围影像里辨认，现场调查时间又有限。</p><label>判断与边界 · 编者观察</label><p>总发现数包含现场工作贡献，不能直接当成模型独立命中的数量。没有走访的地方也不能自动算作无发现。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>预测得分可以帮助安排调查顺序，最终结论要记录核实方式和未覆盖范围。</p></div>
+ <label>原文从哪里看</label><p>在论文图注搜 ranked AI candidates，对照候选、实际访问和最终确认三组数据。</p>
+ <label>迁移练习 · 编者设计</label><p>把客户抱怨按优先级排序，另留出少量名额随机回访低分项。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>给出建议回访顺序和理由，另列可能因表达不清而被低估的反馈。未回访的项目不要写成已证实。</p></div>
+ <label>如何检验</label><p>分别记录优先组和抽查组发现的真实问题。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/">PNAS 论文与图表 ↗</a></div></article><article id="p61" data-group="建筑材料" data-kind="英文·研究访谈" data-name="Soroush Mahjoubi">
+ <div class="meta"><span>61　建筑材料</span> <small>英文·研究访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Soroush Mahjoubi">☆</button></div>
+ <h3>Soroush Mahjoubi</h3><h4>旧砖、碎瓷能替代部分水泥吗？</h4><p class="bio">MIT 土木与环境工程博士后，带队研究低碳混凝土的候选材料。</p>
+ <div class="fact"><b>公开做法</b><p>团队把科学文献和逾百万份岩石样品资料纳入机器学习分析，按物理和化学性质将候选分成 19 类。他解释了材料遇水硬化和与水泥反应产物继续反应这两种不同作用。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>潜在材料极多，实验室无法把每种组合都做出来。</p><label>判断与边界 · 编者观察</label><p>筛到候选材料，距离确认某种配比适用于某个工程仍有距离。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先弄清被替代的东西承担哪些功能。只按名字或单一性能找替代品，很容易漏掉第二个作用。</p></div>
+ <label>原文从哪里看</label><p>搜 hydraulic reactivity，再看 19 types 和 ceramics 两段。</p>
+ <label>迁移练习 · 编者设计</label><p>评估一款开源工具替换原有服务时，列出它实际承担的隐性工作。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把现有系统功能拆成显性需求、历史兼容、故障恢复、运维支持。为每项列出筛选证据及必须实测的行为。</p></div>
+ <label>如何检验</label><p>挑一个评分最高的候选，测试最不常见但不能缺失的行为。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://news.mit.edu/2025/ai-stirs-recipe-for-concrete-0602">MIT 研究专访 ↗</a></div></article><article id="p62" data-group="森林消防" data-kind="英文·现场采访" data-name="Chris Africa">
+ <div class="meta"><span>62　森林消防</span> <small>英文·现场采访</small><button class="pin" aria-pressed="false" aria-label="收藏 Chris Africa">☆</button></div>
+ <h3>Chris Africa</h3><h4>指挥屏上出现红框，究竟代表什么？</h4><p class="bio">加州消防部门 Grass Valley 应急指挥中心队长，现场展示监控界面。</p>
+ <div class="fact"><b>公开做法</b><p>他演示摄像头如何根据 AI 信号转动，屏幕用红框突出疑似烟雾。点开 Raw AI 可以查看触发信号的摄像头。他特意说明系统也可能只是发现了画面异常。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>大量摄像头传回连续画面，值班人员怎样迅速找到需要注意的变化？</p><label>判断与边界 · 编者观察</label><p>画面发生异常、疑似烟雾、确认火情是不同状态。报道后段的火势推演由另一位受访者讲解。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>界面应把推断和原始画面放在一起，方便人检查模型为什么报警。</p></div>
+ <label>原文从哪里看</label><p>读 Raw AI 前后的对话，留意队长怎样描述系统究竟看到了什么。</p>
+ <label>迁移练习 · 编者设计</label><p>用历史服务监控截图做一份告警卡片。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>把原始变化、可能影响、尚待确认的信息分开，每项附回看图表的时间窗口。不要猜根因。</p></div>
+ <label>如何检验</label><p>找一次发布时的正常波动，看卡片是否把异常曲线误写成服务中断。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.cbsnews.com/sacramento/news/cal-fire-now-using-artificial-intelligence-to-fight-wildfires/?ftag=CNM-00-10aab4i">CBS 现场采访 ↗</a></div></article><article id="p63" data-group="水文与防灾" data-kind="英文·本人访谈" data-name="Deborah Cohen">
+ <div class="meta"><span>63　水文与防灾</span> <small>英文·本人访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Deborah Cohen">☆</button></div>
+ <h3>Deborah Cohen</h3><h4>缺少传感器记录的城市，过去的洪水从哪里找？</h4><p class="bio">Google Research 洪水预测研究负责人，受访介绍 Groundsource 的数据构建。</p>
+ <div class="fact"><b>公开做法</b><p>团队让 Gemini 阅读跨越二十年的五百多万篇洪水报道，整理成约 260 万个历史事件，再把这些数据用于城市突发洪水模型。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>全球城市内涝历史记录分散，缺少可直接用于训练的统一数据集。</p><label>判断与边界 · 编者观察</label><p>新闻覆盖不均，同一事件也可能被多次报道。访谈给出了项目规模，不能单凭规模判断某地的预测质量。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>先明确要数的是文章、事件还是受影响的人。统计单位选错，后续模型也会跟着偏。</p></div>
+ <label>原文从哪里看</label><p>搜 Groundsource，找到提到 5 million news reports 的问答。</p>
+ <label>迁移练习 · 编者设计</label><p>把不同平台转发的产品投诉合并成事件台账。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>提取发生时间、地点、主体和原文。按证据提出疑似重复组，日期冲突时保留两种说法，并说明还缺什么信息。</p></div>
+ <label>如何检验</label><p>人工复查合并组，特别检查同城同日发生的不同事件。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai/">Google 科学家问答 ↗</a></div></article><article id="p64" data-group="公益筹资" data-kind="英文·厂商访谈" data-name="Mary Catherine Brooks">
+ <div class="meta"><span>64　公益筹资</span> <small>英文·厂商访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Mary Catherine Brooks">☆</button></div>
+ <h3>Mary Catherine Brooks</h3><h4>申请截止前只剩十二分钟，过去的材料能帮什么忙？</h4><p class="bio">美国 Greenville Arts Council 理事会主席，在公益机构活动中复述一次筹资经历。</p>
+ <div class="fact"><b>公开做法</b><p>她在下午 4 点 48 分得知申请 5 点截止，上传以往获批的申请书，让 ChatGPT 根据旧材料起草新稿。机构按时提交，报道记载该次获得两万美元资助。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>收到临时资助机会时，机构已积累项目资料，来不及从空白稿重新组织。</p><label>判断与边界 · 编者观察</label><p>这是机构自述的一次结果。报道没有展开审核步骤，也无法据此推断提高了多少获批概率。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>旧文书最有用的是可追溯的组织事实和成果。往年预算、日期与承诺必须重新核对。</p></div>
+ <label>原文从哪里看</label><p>看开头时间线和 Nonprofit Jam 的讲述。重点看她在动笔前已经有什么。</p>
+ <label>迁移练习 · 编者设计</label><p>准备一份自己过往项目的可复用事实表，分别标明来源与有效期。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>按本次申请要求，匹配旧材料里的证据。过期数字和未授权承诺放入待确认清单，缺失项保留空白。</p></div>
+ <label>如何检验</label><p>故意换掉本期服务地区和预算，检查旧值是否混进新稿。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://academy.openai.com/en/public/blogs/twelve-minutes-to-fund-the-arts">当事人活动回顾 ↗</a></div></article><article id="p65" data-group="特殊教育" data-kind="英文·厂商访谈" data-name="Ava Morton">
+ <div class="meta"><span>65　特殊教育</span> <small>英文·厂商访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Ava Morton">☆</button></div>
+ <h3>Ava Morton</h3><h4>学生阅读水平不同，如何让全班讨论同一部作品？</h4><p class="bio">美国佐治亚州八年级特殊教育教师，教授有不同阅读和学习需求的学生。</p>
+ <div class="fact"><b>公开做法</b><p>她并排展示《罗密欧与朱丽叶》原文、现代语言版和适配阅读能力的简化版。讲《葛底斯堡演说》时，她拆小段落、准备理解题，在学生遇阻时换一种讲法。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>简化语言时，如何保留全班共同讨论的文本和问题？</p><label>判断与边界 · 编者观察</label><p>通俗解释可以帮人进入原文。若只留下情节，读者会失去分析语气、修辞和含混处的机会。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>保持核心问题不变，只调整理解门槛，再让读者回到原文找到依据。</p></div>
+ <label>原文从哪里看</label><p>搜 Shakespeare unit，再看 Gettysburg Address 的拆段方式。</p>
+ <label>迁移练习 · 编者设计</label><p>拿一段难懂的哲学原文做三栏阅读。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>保留我提供的原段，给出忠实白话版和入门版。圈出简化后失去的限定词，出一道只能回原文回答的问题。</p></div>
+ <label>如何检验</label><p>关掉解释，试着用原文中的措辞说明作者没有主张什么。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://academy.openai.com/public/blogs/ava-morton-chatgpt-accessible-special-education">教师案例与原话 ↗</a></div></article><article id="p66" data-group="庭审报道" data-kind="英文·厂商访谈" data-name="Jaemark Tordecilla">
+ <div class="meta"><span>66　庭审报道</span> <small>英文·厂商访谈</small><button class="pin" aria-pressed="false" aria-label="收藏 Jaemark Tordecilla">☆</button></div>
+ <h3>Jaemark Tordecilla</h3><h4>连续数周庭审，如何找回某人当时的原话？</h4><p class="bio">曾领导马尼拉一家大型新闻编辑部九年，用 Codex 制作 Working Draft。</p>
+ <div class="fact"><b>公开做法</b><p>他搭建的工具给庭审转录标说话人和时间戳，链接到参议院视频原处，同时整理全天议程、证人、涉及文件和音频摘要。记者能回到录像核对。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>每日新闻只覆盖当日焦点，后来的记者很难重建证词和文件之间的关系。</p><label>判断与边界 · 编者观察</label><p>自动识别可能把说话人弄错，尤其在多语言场景中。能回到音视频原处是工具的关键价值。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>为将来的质疑设计索引。每一个结论都应该能回到具体的人和时刻。</p></div>
+ <label>原文从哪里看</label><p>从 Working Draft 开始读，重点看 timestamps 和 witnesses 所在段落。</p>
+ <label>迁移练习 · 编者设计</label><p>拿一次已授权的产品讨论转录做决策索引。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>逐条列建议、反对、决定与暂缓项，带发言人和时间戳。若只有提议，没有明确拍板，禁止写成决定。</p></div>
+ <label>如何检验</label><p>随机挑五项回听，检查说话人、原话及是否真有结论。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://academy.openai.com/public/blogs/a-journalist-uses-codex-to-help-reporters-follow-a-complex-trial-2026-10-01">记者与工具实录 ↗</a></div></article><article id="p67" data-group="门诊记录" data-kind="英文·团队研究" data-name="Vincent Liu 与 Kaiser Permanente 团队">
+ <div class="meta"><span>67　门诊记录</span> <small>英文·团队研究</small><button class="pin" aria-pressed="false" aria-label="收藏 Vincent Liu 与 Kaiser Permanente 团队">☆</button></div>
+ <h3>Vincent Liu 与 Kaiser Permanente 团队</h3><h4>自动记录谈话后，病历由谁定稿？</h4><p class="bio">Liu 是相关研究共同作者及医疗集团首席数据官，材料介绍机构执业人员的流程。</p>
+ <div class="fact"><b>公开做法</b><p>医生自愿选择使用，录音前征得患者同意。系统生成转录和摘要草稿，医生编辑后才放入病历。机构先做十周试点，收集医生对准确性与可用性的反馈，再扩大使用。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>门诊记录如何减少键盘操作，同时让记录责任清晰可见？</p><label>判断与边界 · 编者观察</label><p>受访者参与的是机构研究。不能由此推断他本人每次门诊都使用同一工具。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>把草稿与正式记录分开，保留纠错的机会。修改记录还能揭示系统性遗漏。</p></div>
+ <label>原文从哪里看</label><p>搜 10-week pilot 和 voluntary，分别看部署节奏、同意与编辑步骤。</p>
+ <label>迁移练习 · 编者设计</label><p>用虚构会议模拟从转录草稿到正式纪要的审批过程。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>从原文生成纪要草稿，对日期、数值、否定语句和承诺人逐项附引文。未确认的安排单列。</p></div>
+ <label>如何检验</label><p>保留人工修改前后的差异，找出最常被改动的一类信息。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://divisionofresearch.kaiserpermanente.org/quality-assurance-informs-large-scale-use-of-ambient-ai-clinical-documentation/">Kaiser Permanente 研究解读 ↗</a></div></article><article id="p68" data-group="仓储品控" data-kind="英文·团队采访" data-name="Mohammed Khan 与 Jeremy Wyatt">
+ <div class="meta"><span>68　仓储品控</span> <small>英文·团队采访</small><button class="pin" aria-pressed="false" aria-label="收藏 Mohammed Khan 与 Jeremy Wyatt">☆</button></div>
+ <h3>Mohammed Khan 与 Jeremy Wyatt</h3><h4>破损样本难找，能否先让系统看一件完好的同款？</h4><p class="bio">Khan 从拣货员成长为履约中心助理总经理，Wyatt 任 Amazon Robotics 应用科学总监。</p>
+ <div class="fact"><b>公开做法</b><p>Khan 介绍员工以六项标准目检的流程。Wyatt 解释团队如何以大量正常和受损照片训练模型，实际运行时再把待检照片与同款商品先前的参考照片一同交给模型比较。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>商品种类繁多，某一款恰好破损的图片很少。</p><label>判断与边界 · 编者观察</label><p>现场人员解释任务，研究团队解释技术。不同包装版本或角度也可能造成差异，不能把差异直接等同于破损。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>难以枚举所有坏法时，可以先为每种对象建立正常参照。</p></div>
+ <label>原文从哪里看</label><p>先看 six-point visual check，再搜 gallery，读两位受访者各自的描述。</p>
+ <label>迁移练习 · 编者设计</label><p>对比两个版本的页面截图，明确哪些差异是设计变更。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>基于同尺寸的基准截图和待检图列出差异位置。结合变更单区分预期变化、疑似回归和证据不足。</p></div>
+ <label>如何检验</label><p>放入一张刻意改版的截图，观察系统是否将正常变化全部报错。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://www.aboutamazon.com/news/amazon-ai/how-amazon-uses-ai-to-prevent-damaged-products">仓库和研究人员访谈 ↗</a></div></article><article id="p69" data-group="工程与研究" data-kind="英文·本人演讲与原帖·中文译文" data-name="Lauren Tan（@poteto，土豆姐）">
+ <div class="meta"><span>69　工程与研究</span> <small>英文·本人演讲与原帖·中文译文</small><button class="pin" aria-pressed="false" aria-label="收藏 Lauren Tan（@poteto，土豆姐）">☆</button></div>
+ <h3>Lauren Tan（@poteto，土豆姐）</h3><h4>为什么写了 pstack，她的新项目却只轻量使用 Skill？</h4><p class="bio">pstack 作者，曾参与 React 编译器工作。她在演讲中复盘 Cursor 性能优化，又在 12 月公开了多人项目的分工。</p>
+ <div class="fact"><b>公开做法</b><p>在 Cursor 做性能优化时，她原本自己录制运行轨迹、抓堆快照。后来她把复现步骤做成命令行工具，用功能地图记录入口、快捷键和界面元素，让 Agent 能按同一路径操作并取证。她也把调试、原型和开发经验写进 pstack。12 月的新项目里，她与主协调项目一起做研究、定方向，主项目管理另外两个项目，另有四人参与。她特别强调尽早做自动检查。</p></div>
+ <details><summary>拆解判断过程与练习</summary>
+ <div class="body"><label>要解决的问题</label><p>代码合入得比人手工排查性能的速度更快。怎样让 Agent 证明改动有用，并减少工程师反复纠正同类错误的时间？</p><label>判断与边界 · 编者观察</label><p>她在 12 月 28 日列出常用的三项能力。/design-principles 讲清取舍，/project-goals 定义整体与子系统的成功标准，/empirical-research 用实验证据检验想法。这是她对一个项目的描述，不等于只用三个命令就能自动交付。网上流传的七天提交量与回退数缺少完整统计口径，不能换算成个人效率或缺陷率。</p>
+ <div class="insight"><label>经验提炼 · 编者分析</label><p>复盘一次纠错，先问能否改接口或数据结构让错误无法发生，其次考虑编译器、静态检查和 CI。需要权衡的判断再用规则、示例和 Skill 指导。这样即使下一轮对话忘了提醒，关键约束仍然生效。</p></div>
+ <label>原文从哪里看</label><p>中文演讲搜 02:58 看手工瓶颈，09:19 和 10:53 看命令行与功能地图，15:25–17:53 看五种纠错手段。最后对读两篇 12 月原帖。源码从 pstack 下的 architect 和 poteto-mode 读起。</p>
+ <label>迁移练习 · 编者设计</label><p>拿一个偶发输出非法 JSON 的 Agent 接口做实验。保留脱敏失败样本，做一个可重复回放的命令，分别记录解析成功、字段合规和业务结果。</p>
+ <div class="prompt"><button class="copy">复制</button><label>改写提示词</label><p>请先复现下面的失败，不改代码。给出最小输入、预期状态、真实状态和可运行的验证命令。判断哪类错误可由类型或接口设计消除，哪类应进入 CI，哪类需要业务人员给出判例。修改后用同一命令回放，并报告仍未覆盖的条件。</p></div>
+ <label>如何检验</label><p>混入一条格式正确但业务状态错误的样本。若检查仍通过，说明验证工具只证明能解析。换一个没有历史对话的 Agent 重跑，检查能否独立复现。</p></div></details>
+ <div class="sources"><a target="_blank" rel="noopener noreferrer" href="https://x.com/poteto/status/2137630422595231887">三项能力原帖 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://x.com/poteto/status/2137749795133354178">多人项目原帖 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://x.com/poteto/status/2102050467505430555">演讲原帖 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://blog.hyperindex.org/poteto-2000-prs-a-month-trust-agents/">中文分段译文 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=NjoZoUm85x0">演讲视频备份 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/cursor/plugins/tree/main/pstack">pstack 官方源码 ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/cursor/plugins/blob/main/pstack/plugin.json">插件作者信息 ↗</a></div></article></div><p hidden id="empty">没有匹配的档案。可以换个关键词或重置筛选。</p></section>
+<section id="compare"><div class="kicker">CROSS READING　/　编者观察</div><h2>同一个问题，高手为何做出不同选择？</h2>
+<div class="matrix"><div><label>医疗文书　55 × 67</label><h4>同一份记录，AI 在前面写还是后面查？</h4><p>宁波的演示从已写好的记录出发，查找缺项。Kaiser 的流程从经同意的谈话出发，先生成草稿，再交医生修改。前者要测试漏掉的问题能否被找到，后者还要查有没有凭空写进原话中不存在的事实。</p><button data-path="55,67">对照两份档案 ↗</button></div><div><label>调香与考古　59 × 60</label><h4>只能验证十个候选，会怎么挑？</h4><p>调香师要为打样成本负责，考古队要分配实地调查时间。两者都先用已有经验缩小范围。一个可尝试的做法是把少数名额留给低分但与其他方案差异很大的对象，检查筛选标准是否漏掉新机会。</p><button data-path="59,60">对照两份档案 ↗</button></div><div><label>研发　24 × 28</label><h4>测试全过了，谁还要读代码？</h4><p>Martin 在试验用指标减少逐行审查。许晓斌介绍的团队依然要求评审和持续集成。拿一次接口变更试试，先把能写成断言的行为列出来，再看谁检查跨模块依赖和业务约定。</p><button data-path="24,28">对照两人 ↗</button></div>
+<div><label>Agent 与客服　27 × 50</label><h4>离线分数高了，用户还会回来求助吗？</h4><p>Hamel 从专家判例里提取评价依据，Intercom 团队上线后继续看用户问题解决率与满意度。做售后 Agent 时，可以把同一笔订单的回复、实际操作和再次求助记录并排检查。</p><button data-path="27,50">对照两份档案 ↗</button></div><div><label>写作　01 × 03</label><h4>要让 AI 学我，还是防止它改掉我？</h4><p>Alex 把稳定的表达习惯写进风格文件。Robin 在小说里保护有意偏离常规的语言。先问自己，当前作品的价值来自持续可辨认的风格，还是这一次意外的变化？</p><button data-path="1,3">对照两人 ↗</button></div>
+<div><label>阅读　05 × 12</label><h4>读得更广，还是停在两页上？</h4><p>Johnson 用大量旧笔记发现新关系，少楠用眼前的难题重审一条旧原则。选题阶段可以放宽搜索，做决定前则要收窄到具体条件。两者都从自己积累的材料出发。</p><button data-path="5,12">对照两人 ↗</button></div>
+<div><label>销售与工程　09 × 19</label><h4>第一次委派，该用什么任务？</h4><p>Jason 先找已有成效的销售对话，Mitchell 则用已亲手解决的任务练习委派。两人都先找一个自己能判断好坏的参照物。没有参照时，流畅的回答很容易蒙混过关。</p><button data-path="9,19">对照两人 ↗</button></div>
+<div><label>影像与研究　15 × 20</label><h4>尝试便宜了，如何决定留下什么？</h4><p>导演保留对整部作品有贡献的镜头，研究者限定时间、指标和复杂度。前者需要判断叙事关系，后者能把部分标准写成程序。两者都要有淘汰机制。</p><button data-path="15,20">对照两人 ↗</button></div></div>
+<article><h4>自己做一次“经验拆解”</h4><p class="intro">挑一个你熟悉的真实任务，先保留现有做法和结果。第二次只让 AI 模仿动作，第三次再补上专家的判断条件。比较三次结果，判断收益来自哪里。</p><div class="prompt"><button class="copy">复制</button><label>通用拆解模板 · 可用于文章、视频转录或工作流文件</label><p>请只依据下方材料，把作者实际做过的事、作者声称的效果和你的推断分开。找出一个影响结果的决策点，给出原文位置、当时可见的信号、被否决的方案以及谁来验收。没有证据就写未知。最后把它改写成一条有适用条件和停止条件的规则，给出一个会失败的反例，并设计一次可以用我已有任务验证的对照实验。</p></div></article></section></main>
+<footer>2026 年 12 月整理 · 公开材料选读，非行业排名。访谈按公开文字、图文说明或章节整理，未通看所有录像。履历用于说明经验来源，不代表 AI 带来的效果经过验证。<br>原文及视频需要联网，部分平台可能限制访问或要求订阅。中文导读可离线查看。部分档案涉及行业专用模型或视觉系统。练习只模拟其中的判断方法，不能代替专业系统。提示词和练习由编者改写，使用时请先脱敏。收藏与主题仅尝试保存在本机浏览器。</footer><button id="top" aria-label="回到顶部" onclick="window.scrollTo(0,0)">↑</button>
+<script>
+const $=id=>document.getElementById(id),all=s=>[...document.querySelectorAll(s)],cards=all('.grid article'),read=(k,d)=>{try{return JSON.parse(localStorage.getItem('experts1'+k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem('experts1'+k,JSON.stringify(v))}catch{}};
+const areas={"制造与能源": [52, 53, 54, 57, 61], "医疗健康": [55, 67], "气象与应急": [51, 62, 63], "物流与贸易": [46, 58, 68], "农业与餐饮": [44, 45], "教育与公益": [5, 6, 7, 8, 39, 64, 65], "考古与科研": [37, 56, 60], "建筑与施工": [38, 47], "新闻与写作": [1, 2, 3, 4, 35, 66], "艺术与设计": [15, 16, 41, 42, 43, 59], "运动训练": [40], "商业与法律": [9, 10, 11, 36], "软件开发": [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 48, 49, 69], "互联网业务": [12, 13, 14, 30, 31, 32, 33, 34, 50]};let marks=new Set(read('marks',[])),tag='全部',favs=false,route=null;
+function theme(d){document.documentElement.classList.toggle('dark',d);$('night').textContent=d?'浅色':'深色';save('dark',d)}
+theme(read('dark',false));$('night').onclick=()=>theme(!document.documentElement.classList.contains('dark'));
+const current=()=>cards.filter(c=>!c.hidden).map(c=>c.querySelector('details'))
+function exp(){let a=current();$('expand').textContent=a.length&&a.every(d=>d.open)?'全部收起':'全部展开'}
+function render(){let q=$('query').value.toLowerCase().trim(),f=$('filter').value;
+cards.forEach((c,i)=>{let d=c.dataset,b=c.querySelector('.pin'),has=marks.has(i);b.textContent=has?'★':'☆';b.setAttribute('aria-pressed',has);c.style.order=route?route.indexOf(i+1):0;c.hidden=!!(route&&!route.includes(i+1)||favs&&!has||tag!='全部'&&!areas[tag].includes(i+1)||$('domain').value&&$('domain').value!==d.group||f&&(f=='repo'?!c.querySelector('a[href*="github.com"]'):!d.kind.includes(f))||q&&!c.textContent.toLowerCase().includes(q))})
+all('#domain option').forEach(o=>o.hidden=!!(o.value&&tag!='全部'&&!areas[tag].some(i=>cards[i-1].dataset.group===o.value)));all('.tab').forEach(b=>b.classList.toggle('active',b.textContent===tag));$('stars').textContent='★ 收藏 '+marks.size;$('stars').classList.toggle('on',favs);$('empty').hidden=current().length>0;$('status').textContent=(route?'专题选读 · ':'')+current().length+' / 69 份档案';exp()}
+function reset(){tag='全部';route=null;favs=false;$('query').value=$('domain').value=$('filter').value='';cards.forEach(c=>c.querySelector('details').open=false)}
+cards.forEach((c,i)=>{c.querySelector('.pin').onclick=()=>{marks.has(i)?marks.delete(i):marks.add(i);save('marks',[...marks]);render()};c.querySelector('details').ontoggle=exp})
+all('.tab').forEach(b=>b.onclick=()=>{reset();tag=b.textContent;render()});$('stars').onclick=()=>{let v=!favs;reset();favs=v;render()};$('reset').onclick=()=>{reset();render()};$('domain').onchange=()=>{route=null;render()};$('query').oninput=$('filter').onchange=()=>{route=null;render()};$('expand').onclick=()=>{let a=current(),v=!a.every(d=>d.open);a.forEach(d=>d.open=v);exp()}
+all('[data-path]').forEach(b=>b.onclick=()=>{reset();route=b.dataset.path.split(',').map(Number);render();current().forEach(d=>d.open=true);$('catalog').scrollIntoView()})
+all('.copy').forEach(b=>b.onclick=async()=>{let p=b.parentNode.querySelector('p'),ok=false;try{await navigator.clipboard.writeText(p.textContent);ok=true}catch{let r=document.createRange();r.selectNodeContents(p);getSelection().removeAllRanges();getSelection().addRange(r);try{ok=document.execCommand('copy')}catch{}}b.textContent=ok?'已复制':'已选中，请手动复制'})
+render()
+</script></body></html>
